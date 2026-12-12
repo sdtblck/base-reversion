@@ -1,0 +1,380 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Can you get a base model back from its chat model? Base-model reversion on OLMo 3 7B</title>
+<style>
+:root {
+  color-scheme: light;
+  --bg: #fcfcfb; --text: #0b0b0b; --text2: #52514e; --muted: #8a8984; --grid: #e6e5e0; --card: #f4f3ef;
+  --s1: #2a78d6; --s2: #eb6834; --s3: #1baf7a; --s4: #b07a00; --s5: #6250d6;
+}
+@media (prefers-color-scheme: dark) {
+  :root { color-scheme: dark; --bg: #1a1a19; --text: #f0efec; --text2: #c3c2b7; --muted: #8f8e88; --grid: #33332f; --card: #252523;
+    --s1: #3987e5; --s2: #d95926; --s3: #199e70; --s4: #c98500; --s5: #9085e9; }
+}
+body { background: var(--bg); color: var(--text); font: 17px/1.6 Georgia, "Times New Roman", serif; margin: 0; }
+main { max-width: 760px; margin: 0 auto; padding: 32px 20px 80px; }
+h1 { font-size: 32px; line-height: 1.2; margin: 0 0 8px; }
+h2 { font-size: 24px; margin: 44px 0 8px; border-top: 1px solid var(--grid); padding-top: 24px; }
+h3 { font-size: 19px; margin: 28px 0 6px; }
+.byline, .note, figcaption, .small { color: var(--text2); font-size: 14.5px; }
+.tldr-box { background: var(--card); border-radius: 8px; padding: 14px 20px; margin: 20px 0; }
+.tldr-box li { margin: 6px 0; }
+p.tldr { background: var(--card); border-left: 3px solid var(--s1); padding: 8px 14px; border-radius: 4px; }
+code { font-size: 14px; background: var(--card); padding: 1px 4px; border-radius: 3px; }
+figure { margin: 24px 0; }
+.chart { width: 100%; }
+svg text { font: 12px system-ui, sans-serif; fill: var(--text2); }
+svg .axis-title { font-size: 12.5px; fill: var(--text2); }
+.legend { display: flex; flex-wrap: wrap; gap: 6px 18px; font: 13px system-ui, sans-serif; color: var(--text2); margin: 4px 0 2px; }
+.legend span.sw { display: inline-block; width: 18px; height: 0; border-top: 2px solid; vertical-align: middle; margin-right: 6px; }
+.legend span.sw.dash { border-top-style: dashed; }
+#tip { position: fixed; pointer-events: none; background: var(--text); color: var(--bg); font: 12.5px/1.4 system-ui, sans-serif; padding: 6px 9px; border-radius: 5px; opacity: 0; transition: opacity .08s; max-width: 280px; z-index: 9; }
+.btns button { font: 13px system-ui, sans-serif; background: var(--card); color: var(--text); border: 1px solid var(--grid); border-radius: 5px; padding: 4px 10px; margin-right: 6px; cursor: pointer; }
+.btns button.on { border-color: var(--s1); color: var(--s1); }
+.ex { margin: 18px 0 26px; }
+.ex-p { font: 14px system-ui, sans-serif; margin-bottom: 8px; }
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 10px; }
+.card { background: var(--card); border-radius: 6px; padding: 8px 10px; font: 13px/1.45 system-ui, sans-serif; }
+.card-h { font-weight: 600; margin-bottom: 4px; }
+.card-b { white-space: pre-wrap; color: var(--text2); max-height: 230px; overflow: auto; }
+.tag { font-weight: 400; font-size: 11px; color: var(--s2); }
+table { border-collapse: collapse; font: 13.5px system-ui, sans-serif; margin: 12px 0; width: 100%; }
+th, td { border-bottom: 1px solid var(--grid); padding: 4px 8px; text-align: left; }
+.fn { font-size: 14.5px; color: var(--text2); }
+.fn li { margin: 4px 0; }
+sup a { text-decoration: none; }
+details summary { cursor: pointer; color: var(--text2); font-size: 15px; }
+</style>
+</head>
+<body>
+<div id="tip"></div>
+<main>
+<h1>Can you get a base model back from its chat model?</h1>
+<p class="byline">Base-model reversion on OLMo 3 7B</p>
+
+<p>Most labs release only the chat version of their models. The base model, the one that just predicts text, stays private. People have tried to get the base model back by fine-tuning the chat model on ordinary text. Jack Morris did this for OpenAI's gpt-oss-20b,<sup><a href="#r1">1</a></sup> and Thinking Machines reported that it "mostly recovers base model loss".<sup><a href="#r2">2</a></sup> Neither could check the result against the real base model, because it is not public. OLMo 3 from Ai2 publishes both the chat model and its base,<sup><a href="#r3">3</a></sup> so we can.</p>
+
+<div class="tldr-box">
+<b>Tl;dr</b>
+<ul>
+<li><b>Question.</b> If we fine-tune OLMo 3 7B Instruct on plain text, how close do we get to the real OLMo 3 7B base model: in loss, in predictions, in weights and in behaviour? And does it depend on how we do it?</li>
+<li><b>Loss: about two thirds of the way back.</b> On text written after the training cutoff, reversion closes {gap_pc}% of the loss gap between Instruct and the base. It gets there within 2M tokens and then stops improving.</li>
+<li><b>The ceiling is stubborn.</b> A small LoRA and full fine-tuning, four different training sets, and an "oracle" that trains against the true base's own predictions all stop at about the same place on new text. The oracle gets much closer only on the kind of text it trains on.</li>
+<li><b>Weights: no movement back at all.</b> Every reverted model undoes about 0% of the weight change that post-training made. The update is small and points in an unrelated direction. So this is less a recovery of the base and more a new model that imitates one.</li>
+<li><b>Behaviour: partly.</b> On chat-style prompts, assistant-like replies fall from {a_inst}% to {a_lora}% after 20M tokens of training (the base: {a_base}%). Assistant habits fade more slowly than the loss gap closes.</li>
+<li><b>So</b> "base-recovered" losses, as used to compare models, carry an error of roughly a third of the gap, and a reverted model should not stand in for the real base.</li>
+</ul>
+</div>
+
+<h2>1. Motivation</h2>
+<p>A base model is the model after pretraining, before any chat training. Researchers want base models for many reasons. They are cleaner objects for interpretability. They are the right starting point for new fine-tuning. And comparing a base with its chat model shows what post-training changed, which matters for safety work on behaviours such as sycophancy or sandbagging. But most labs publish only the post-trained ("Instruct" or chat) model.</p>
+<p>So a cheap way to get the base model back would be useful. The usual recipe is simple: take the chat model and train it a little more on plain text, formatted like pretraining data, with no chat template. Morris used a tiny LoRA on three layers of gpt-oss-20b and about 20,000 web documents.<sup><a href="#r1">1</a></sup> He argued that the base must be close by, because such a small, low-rank update is enough to make the model write free text again. Thinking Machines used a similar step to compare their model with others whose base is not public, and wrote that it "mostly recovers base model loss on other models where ground truth (the actual base model) is available".<sup><a href="#r2">2</a></sup> They gave no numbers.</p>
+<p>There is also a sharper question, which Miles Brundage asked Morris: does this <i>unearth</i> the original base model, or does it <i>teach</i> a new model to act like one?<sup><a href="#r4">4</a></sup> OLMo 3 lets us test both, because we have the true base model, an earlier checkpoint of it, and its training data.</p>
+
+<h2>2. Method</h2>
+<figure>
+<svg class="chart" viewBox="0 0 760 230" role="img" aria-label="Method diagram">
+  <defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="var(--text2)"/></marker></defs>
+  <g font-family="system-ui">
+  <rect x="10" y="20" width="150" height="56" rx="8" fill="var(--card)" stroke="var(--muted)"/>
+  <text x="85" y="44" text-anchor="middle" style="fill:var(--text);font-weight:600">Stage-1 base</text>
+  <text x="85" y="62" text-anchor="middle">after pretraining</text>
+  <line x1="160" y1="48" x2="215" y2="48" stroke="var(--text2)" stroke-width="1.5" marker-end="url(#ar)"/>
+  <text x="188" y="40" text-anchor="middle">mid-training</text>
+  <rect x="218" y="20" width="150" height="56" rx="8" fill="var(--card)" stroke="var(--s1)" stroke-width="2"/>
+  <text x="293" y="44" text-anchor="middle" style="fill:var(--text);font-weight:600">Base</text>
+  <text x="293" y="62" text-anchor="middle">Olmo-3-1025-7B</text>
+  <line x1="368" y1="48" x2="438" y2="48" stroke="var(--text2)" stroke-width="1.5" marker-end="url(#ar)"/>
+  <text x="403" y="40" text-anchor="middle">SFT, DPO, RL</text>
+  <rect x="441" y="20" width="150" height="56" rx="8" fill="var(--card)" stroke="var(--s2)" stroke-width="2"/>
+  <text x="516" y="44" text-anchor="middle" style="fill:var(--text);font-weight:600">Instruct</text>
+  <text x="516" y="62" text-anchor="middle">Olmo-3-7B-Instruct</text>
+  <line x1="516" y1="76" x2="516" y2="142" stroke="var(--text2)" stroke-width="1.5" marker-end="url(#ar)"/>
+  <text x="526" y="100">reversion: fine-tune on plain text</text>
+  <text x="526" y="116">(LoRA or full; 4 data sets;</text>
+  <text x="526" y="132">next-token loss or oracle)</text>
+  <rect x="441" y="145" width="150" height="56" rx="8" fill="var(--card)" stroke="var(--s3)" stroke-width="2"/>
+  <text x="516" y="169" text-anchor="middle" style="fill:var(--text);font-weight:600">Reverted</text>
+  <text x="516" y="187" text-anchor="middle">model</text>
+  <path d="M441,173 C330,173 293,150 293,80" fill="none" stroke="var(--text2)" stroke-dasharray="5 4" stroke-width="1.5" marker-end="url(#ar)"/>
+  <text x="250" y="150" text-anchor="middle">compare with the base:</text>
+  <text x="250" y="166" text-anchor="middle">loss, predictions (KL),</text>
+  <text x="250" y="182" text-anchor="middle">weights, completions</text>
+  </g>
+</svg>
+<figcaption><b>Figure 1.</b> The setup. Ai2 trained the base model in stages and then post-trained it into the Instruct model. We fine-tune the Instruct model on plain text in several ways and compare each result with the real base model. The stage-1 base, from before mid-training, is a second reference point.</figcaption>
+</figure>
+
+<h3>Models</h3>
+<p>We start from OLMo 3 7B Instruct and aim for the final OLMo 3 7B base. Ai2 built the Instruct model from exactly this base: Think SFT, then Instruct SFT, DPO and RL.<sup><a href="#r3">3</a></sup> We also use the base from the end of pretraining, before mid-training (the "stage-1 base"), as a second reference.</p>
+
+<h3>Reversion variants</h3>
+<p>We vary three things, one at a time, against a reference recipe. All runs format the data exactly as OLMo 3 saw it in training: each document ends with an end-of-text token, documents are packed into 8,192-token sequences, and there is no chat template. We checked this format against Ai2's training code and their tokenized data files.</p>
+<ul>
+<li><b>Reference recipe:</b> a rank-16 LoRA on every attention and MLP matrix (40M trainable weights, 0.5% of the model), learning rate 1e-4, next-token loss, 20M tokens of <b>Dolma 3</b>, OLMo 3's own pretraining mix. This is close to Morris's recipe, but on all layers.</li>
+<li><b>Capacity:</b> full fine-tuning of all 7.3B weights, in the mixed precision OLMo 3 itself used (fp32 weights and optimizer, bf16 compute). We pick its learning rate with a short sweep (1e-5, 5e-5 and 2e-4).</li>
+<li><b>Data:</b> the same LoRA on three other training sets: <b>Dolmino</b>, the mid-training mix that the base saw last; a <b>50/50 mix</b> of Dolma 3 and Dolmino; and <b>FineWeb</b>, the web data that Morris used. About 28% of Dolmino is question-answer data, reasoning traces and instruction data written as plain text, so it could teach assistant behaviour back.</li>
+<li><b>Training signal (the oracle):</b> the same LoRA on Dolma 3, but trained to match the true base model's full predicted distribution at every token (a KL loss), instead of the next token. This cannot be used in practice, because it needs the base. It tells us how far a better training signal could get.</li>
+</ul>
+<p>The data and oracle variants train for 4M tokens. The reference recipe shows that the gain stops well before that.</p>
+
+<h3>What we measure</h3>
+<ul>
+<li><b>Loss gap closed.</b> The base predicts held-out text better than the Instruct model does. We report what share of that difference a reverted model wins back: 0% means no better than Instruct, 100% means as good as the base.</li>
+<li><b>KL to the base.</b> Two models can have the same loss and still predict different things. The KL divergence measures, token by token, how far a model's predictions are from the base's. Lower is closer. We also find the temperature that brings each model closest to the base. This shows how much of the KL is only over-confidence.</li>
+<li><b>Weights.</b> Post-training moved the weights by ΔW = W<sub>Instruct</sub> − W<sub>base</sub>. We measure what fraction of ΔW each reversion undoes, and whether its update points along −ΔW.</li>
+<li><b>Completions.</b> We sample from each model on 100 chat-style prompts and 100 starts of documents, with no chat template, and measure how often a reply reads like an assistant, and its length and diversity.</li>
+</ul>
+<h3>Test text</h3>
+<ul>
+<li><b>Post-cutoff text</b> (the main test): 1.7M tokens of arXiv abstracts and new Wikipedia articles written after June 2025. No model in this study saw it.</li>
+<li><b>Pre-cutoff text:</b> arXiv abstracts and new Wikipedia articles from January 2023 to October 2024, built in exactly the same way. The models very probably saw this text. Comparing it with the post-cutoff set separates "new text" from "this kind of text".</li>
+<li><b>Dolma 3 held-out:</b> pretraining data from shards that no reversion trained on (the base has probably seen it).</li>
+<li><b>Paloma</b>, a standard benchmark of 11 text sources,<sup><a href="#r12">12</a></sup> in the appendix.</li>
+</ul>
+
+<h2>3. Results</h2>
+
+<h3>3.1 Reversion closes about two thirds of the loss gap, then stops</h3>
+<p class="tldr"><b>Takeaway:</b> on new text, the reference recipe wins back {gap_pc}% of the base's advantage, and almost all of that within the first 2M tokens.</p>
+<p>On post-cutoff text the base scores {loss_base_pc} nats per token and the Instruct model {loss_inst_pc}: a gap of {gapd_pc}. After 2M tokens of reversion, the reference LoRA has closed {gap_pc_2m}% of that gap. Ten times more training adds nothing: after 20M tokens it is at {gap_pc}%. On held-out Dolma 3 text, which is like its training data, it does better and keeps improving slowly, to {gap_d3}%. On Paloma it closes {gap_pal}% (Appendix B). Full fine-tuning follows the same curve (Figure 2).</p>
+<figure>
+<div class="legend" id="lg-gap"></div>
+<div class="chart" id="ch-gap"></div>
+<figcaption><b>Figure 2.</b> Share of the loss gap closed, measured on each saved checkpoint. 0% is the Instruct model and 100% is the base model. Hover over a point for its value.</figcaption>
+</figure>
+<p>The same thing shows during training. Figure 3 scores each training batch with three models: the Instruct model, the base and the model being trained, just before it trains on that batch. All three lines move up and down together, because some batches are simply harder text. What matters is the gap between the lines: the trained model moves from the Instruct line to just above the base line within about 60 steps (2M tokens), and stays there.</p>
+<figure>
+<div class="legend" id="lg-batch"></div>
+<div class="chart" id="ch-batch"></div>
+<figcaption><b>Figure 3.</b> Loss on the same training batches, scored by three models (rolling mean over 3 logged batches; each batch has 4 sequences of 8,192 tokens). The LoRA scores each batch before it trains on it.</figcaption>
+</figure>
+
+<h3>3.2 Capacity, data and training signal barely move the ceiling</h3>
+<p class="tldr"><b>Takeaway:</b> every variant stops at about the same place on new text. The oracle gets much closer to the base only on the kind of text it trains on.</p>
+<p><b>Capacity.</b> Full fine-tuning lets every weight change, against 0.5% for the LoRA. On new text it does no better: {full.best_pc}% of the gap after 4M tokens, then slowly less, to {full.pc}% at 20M tokens. Meanwhile its training loss keeps falling and ends <i>below</i> the base model's. The extra freedom goes into fitting the training text, not into getting closer to the base. Its learning rate matters a lot: 1e-5 works best, and at 2e-4 the model does not recover the base at all (Appendix C).</p>
+<p><b>Data.</b> Training on Dolmino, on the 50/50 mix or on FineWeb closes {c.dolmino.pc_gap}%, {c.mix.pc_gap}% and {c.fineweb.pc_gap}% of the gap on new text, like Dolma 3. Dolmino does no better, even though the base saw it last. FineWeb is slightly further from the base in its predictions.</p>
+<p><b>Training signal.</b> The oracle trains against the true base's full predictions. On held-out Dolma 3, the kind of text it trains on, it gets much closer to the base than any next-token run: a KL of {c.dolma3-klbase.d3_kl}, against {c.fineweb.d3_kl}–{c.mix.d3_kl} for the next-token variants. But on new arXiv and Wikipedia text it reaches only {c.dolma3-klbase.pc_kl}, close to the others (Figure 4). So even a perfect teacher mostly fixes the model's predictions on the kind of text it trains on. What post-training changed for other kinds of text does not come back from this data.</p>
+<figure>
+<div class="chart" id="ch-var"></div>
+<figcaption><b>Figure 4.</b> KL divergence to the base on post-cutoff text, for each reversion variant. Lower means closer predictions. The Instruct model starts at {kl_inst_pc}.</figcaption>
+</figure>
+
+<h3>3.3 Matching the loss is not the same as matching the model</h3>
+<p class="tldr"><b>Takeaway:</b> the reverted models' predictions stay about as far from the base as the base is from its own earlier checkpoint. The remaining difference is in which words they expect, not in how confident they are.</p>
+<p>The KL divergence to the base falls from {kl_inst_pc} (Instruct) to about 0.21–0.25 for every variant on post-cutoff text. That is a real improvement, but not a match. For scale, look at the stage-1 base. It has the same loss on post-cutoff text as the final base ({loss_s1_pc} against {loss_base_pc}), but its KL to the final base is {kl_s1_pc}. Mid-training changed its predictions without making them better or worse. The reverted models are about that far from the base too. Loss alone cannot tell these models apart.</p>
+<figure>
+<div class="chart" id="ch-kl"></div>
+<figcaption><b>Figure 5.</b> KL divergence to the final base on post-cutoff text, in nats per token. The grey bar is the base's own earlier checkpoint, for scale.</figcaption>
+</figure>
+<p>Part of a KL gap can be plain over-confidence: the same words ranked the same way, with more probability on the top one. Post-training is known to make models more confident, and one number, a temperature, can undo that. For the Instruct model, the best temperature is 1.2, which lowers its KL from {it_kl1} to {it_kl12}. For every reverted model, the best temperature is exactly 1.0. So reversion fully removes Instruct's over-confidence, and the KL that remains comes from expecting different words.</p>
+
+<h3>3.4 The weights do not go back</h3>
+<p class="tldr"><b>Takeaway:</b> no reverted model moves its weights towards the base. Reversion builds a new path to base-like behaviour.</p>
+<p>First, how big was the change that post-training made? It is large and spread out. Every weight matrix moved by about 25–30% of its own size. And the change is high-rank: keeping 90% of it in a typical matrix needs about 1,400–2,700 dimensions, out of 4,096. A rank-16 approximation captures only 2–6% of each matrix's change. The output layer is the exception: it changed by {lm_rel}%, and its top 16 directions hold {lm_top16}% of that change. This already argues against Morris's intuition: the base is not a small, low-rank step away from the chat model.</p>
+<figure>
+<div class="btns" id="hm-btns"></div>
+<div class="chart" id="ch-hm"></div>
+<figcaption><b>Figure 6.</b> The post-training change ΔW, per layer and matrix type. Use the buttons to switch the measure. Hover over a cell for its value.</figcaption>
+</figure>
+<p>So a rank-16 LoRA could never undo ΔW exactly. What do the reversions do instead? Their updates are almost exactly orthogonal to −ΔW. The reference LoRA undoes {lora_undone}% of the post-training change (a negative number means slightly further away), and the cosine between its update and −ΔW is {lora_cos}, about what two random directions give. Full fine-tuning, which could move in any direction, makes an update only {full.u}% the size of ΔW and also undoes about 0% of it. So does the oracle, even though it matches the base's predictions closely on Dolma 3. (Methods that recover the original weights exactly need several LoRA fine-tunes of the same base, so they do not apply here.<sup><a href="#r13">13</a></sup>)</p>
+<figure>
+<div class="legend" id="lg-sc"></div>
+<div class="chart" id="ch-sc"></div>
+<figcaption><b>Figure 7.</b> Each point is one reverted model. Across: the share of the post-training weight change ΔW that it undoes (median over matrices). Up: the share of the loss gap it closes on post-cutoff text. The hollow point at the top right marks where an exact reversal would sit; every real model sits near 0% across.</figcaption>
+</figure>
+<p>This answers Brundage's question for our setup. Reversion does not unearth the base. It teaches the Instruct model a small new change that imitates the base.</p>
+
+<h3>3.5 Seen text and new text behave the same</h3>
+<p class="tldr"><b>Takeaway:</b> reversion works equally well on text from before and after the cutoff. The ceiling is not about new text, and we see no special recovery of memorised documents.</p>
+<p>If reversion brought back the base's memory of specific documents, it should do better on pre-cutoff text, which the models very probably saw, than on post-cutoff text. It does not. In Figure 8, every reverted model sits on the diagonal: it closes the same share of the gap on text it saw as on text it did not. The Instruct model's gap to the base is also about the same before and after the cutoff (arXiv: {cut_gi_arxiv_pre} against {cut_gi_arxiv_post} nats per token; Wikipedia: {cut_gi_wikipedia_pre} against {cut_gi_wikipedia_post}). So the larger gap on post-cutoff text than on Dolma 3 comes from the kind of text, arXiv and Wikipedia, not from its being new.</p>
+<p>As a memorisation test, this one is weak. All models, the Instruct model included, find the older arXiv abstracts easier by about the same amount (base {cut_adv_base_arxiv}, Instruct {cut_adv_instruct_arxiv}, reverted {cut_adv_lora_20M_arxiv} nats per token), and the newer Wikipedia articles easier ({cut_adv_base_wikipedia}, {cut_adv_instruct_wikipedia}, {cut_adv_lora_20M_wikipedia}). The two halves differ as text, and the effect of memorising single documents is too small to see. A sharper test needs text that the base saw many times, or exact-match tests on known training documents.</p>
+<figure>
+<div class="legend" id="lg-cut"></div>
+<div class="chart" id="ch-cut"></div>
+<figcaption><b>Figure 8.</b> Share of the loss gap closed on text from before the cutoff (across) and after it (up), for arXiv and Wikipedia. Points on the diagonal do equally well on both. Hover for the source.</figcaption>
+</figure>
+
+<h3>3.6 Behaviour: assistant habits fade, but slowly and not fully</h3>
+<p class="tldr"><b>Takeaway:</b> reverted models mostly write like a base model, but even after 20M tokens one in five replies to a chat-style prompt is still an assistant reply.</p>
+<p>We prompted each model with chat-style questions as plain text, without a chat template. The base almost never answers like an assistant ({a_base}%). The Instruct model does so {a_inst}% of the time and usually ends its turn with the chat token <code>&lt;|im_end|&gt;</code>, which the base never produces. After 20M tokens, the reference LoRA is at {a_lora}% and full fine-tuning at {full.a}%. After 4M tokens, the data and oracle variants are still at {c.mix.a}–{c.dolma3-klbase.a}%. So assistant habits fade more slowly than the loss gap closes, and no training set removes them quickly. The reference LoRA also writes longer replies than the base (median {len_lora} tokens, against {len_base}); full fine-tuning is closer ({full.len}). As Morris noticed with gpt-oss, part of the assistant survives reversion.</p>
+<figure>
+<div class="chart" id="ch-as"></div>
+<figcaption><b>Figure 9.</b> Share of completions to 100 chat-style prompts (3 samples each) that read like an assistant reply.</figcaption>
+</figure>
+<p>Here is the first sample of each model for three prompts:</p>
+__EXAMPLES__
+
+<h2>4. What this means</h2>
+<p><b>For "base-recovered" evaluations.</b> If a reverted model wins back only about two thirds of the loss gap on new text, comparisons that use "base-recovered" losses carry an error of about a third of the gap. Here that is about 0.15 nats per token, which can be larger than the differences between the models being compared. Thinking Machines' unpublished recipe may do better than ours, but such numbers should come with error bars.</p>
+<p><b>For using a reverted model as "the base".</b> A reverted model is a different model. Its predictions are as far from the base as a different checkpoint, its weights have not moved back, and some assistant behaviour remains. It is a useful approximation for some purposes. But conclusions about the real base model, such as what it memorised or what pretraining alone produces, should not rest on it.</p>
+<p><b>Why it works at all, and why it stops.</b> Post-training changed the weights a lot, but a small change is enough to win back much of the base's text prediction. This fits earlier findings that alignment changes are "shallow": they live in a few tokens and are easy to remove.<sup><a href="#r5">5</a>,<a href="#r6">6</a>,<a href="#r7">7</a></sup> It also fits the "elasticity" picture of Ji et al., in which models spring back towards their pretraining distribution.<sup><a href="#r8">8</a></sup> Our results add two twists. The model springs back in behaviour, not in its weights. And the springing back is local: training on one kind of text, even against the base's own predictions, restores the base mostly on that kind of text.</p>
+
+<h2>5. Limitations</h2>
+<ul>
+<li><b>One model.</b> We studied only OLMo 3 7B. Other models, larger models and other post-training recipes may behave differently.</li>
+<li><b>Limited recipes.</b> We varied rank, learning rate, four training sets and one oracle objective, mostly with short runs. We did not try Morris's exact recipe (three MLP layers, a low learning rate and many more tokens), longer runs on the other data, or full fine-tuning with the oracle loss.</li>
+<li><b>The test text is narrow.</b> The post- and pre-cutoff sets are arXiv abstracts and Wikipedia articles only. Dolma 3 held-out text and Paloma were probably seen in training: OLMo 3 did not remove Paloma from its training data.</li>
+<li><b>Simple behaviour measures.</b> "Assistant-like" is a keyword-based test on 300 completions per model. We did not test capabilities or alignment properties, and our memorisation test was weak.</li>
+<li><b>The weight measures are medians over matrices.</b> A reversion could undo ΔW in a few important matrices and not in others. The per-matrix numbers are in the result files.</li>
+</ul>
+
+<h2>6. Next steps</h2>
+<ul>
+<li><b>A stronger oracle,</b> to find out whether anything can break the ceiling: train it on text like the test domains (papers and encyclopedia text), with full fine-tuning, and on the model's own replies to chat-style prompts (on-policy distillation). Each tests a different reason for the ceiling.</li>
+<li><b>Better signals that do not need the base:</b> reverse "emulated fine-tuning" with an older base and chat pair from the same family, such as OLMo 2, which shares OLMo 3's tokenizer;<sup><a href="#r9">9</a>,<a href="#r10">10</a></sup> pushing the model away from its own chat answers; or steering along the "assistant axis" to the base's level.<sup><a href="#r11">11</a></sup></li>
+<li><b>A sharper memorisation test,</b> as Gwern suggested:<sup><a href="#r4">4</a></sup> text that the base saw many times, or exact-match tests on known training documents.</li>
+<li><b>What survives:</b> alignment properties, agent abilities and memorisation of the reverted models, and what happens if a reverted model is post-trained again.</li>
+</ul>
+
+<h2>Context: how this was done</h2>
+<p>This study started from Morris's gpt-oss-20b-base thread and the Thinking Machines Inkling-2 Small post. It ran over two days on rented GPUs, for about $43 in total: one H100 for the reference LoRA (about $8), up to two H200s for full fine-tuning and the cutoff scoring (about $22), and three A100s and one H100 for the data and oracle variants (about $13). The full fine-tuning checkpoints were not kept. Most of the engineering and this write-up were done with AI agents (Claude, with Codex for code review).</p>
+
+<h2>Appendix</h2>
+<h3>A. Training details</h3>
+<ul class="small">
+<li>Data: <code>allenai/dolma3_mix-6T-1025-7B</code> (Dolma 3), <code>allenai/dolma3_dolmino_mix-100B-1025</code> (Dolmino) and <code>HuggingFaceFW/fineweb</code> (sample-100BT). Reference run: 6,880 Dolma 3 documents packed into 2,441 sequences of 8,192 tokens (20.0M tokens). Held-out Dolma 3: 849 documents from other shards (2.0M tokens). Data and oracle variants: 4.0M tokens each; the mix is 2M + 2M.</li>
+<li>Loss: cross-entropy plus z-loss 1e-5, as in OLMo 3. The oracle uses KL(p<sub>base</sub> ‖ p<sub>model</sub>) over the full vocabulary instead of cross-entropy, plus the same z-loss. Batch: 4 × 8,192 tokens. Gradient clipping 1.0. AdamW, betas (0.9, 0.95).</li>
+<li>LoRA: rank 16, alpha 32, all q/k/v/o/gate/up/down matrices, learning rate 1e-4, 20 warmup steps, cosine decay.</li>
+<li>Full fine-tuning: fp32 weights, gradients and AdamW state; bf16 autocast; no weight decay; learning rate 1e-5, chosen by the sweep in Appendix C; 20 warmup steps, cosine decay; OLMo's rule for skipping updates on loss spikes. Peak memory 129 GiB on one H200.</li>
+<li>Models are loaded with their own Hugging Face configs (sliding-window attention of 4,096 on 3 of 4 layers, YaRN RoPE on full-attention layers). SDPA and eager attention agree to 3e-5 nats on an 8,192-token sequence.</li>
+</ul>
+<h3>B. Paloma results</h3>
+<p class="small">Paloma is AI2's perplexity benchmark.<sup><a href="#r12">12</a></sup> OLMo 3 did not remove it from its training data, so treat these as "possibly seen". Loss in nats per token, for the reference LoRA after 20M tokens.</p>
+__PALOMA__
+<h3>C. Learning rate for full fine-tuning</h3>
+<p class="small">Full fine-tuning for 2M tokens at three learning rates. At 1e-5 the update is only {sw.1e-5.u}% the size of the post-training change, and it already closes {sw.1e-5.pc}% of the gap on new text. Higher rates do worse: {sw.5e-5.pc}% at 5e-5, and {sw.2e-4.pc}% at 2e-4, where the model wanders off in other directions.</p>
+<figure>
+<div class="legend" id="lg-sw"></div>
+<div class="chart" id="ch-sw"></div>
+<figcaption><b>Figure 10.</b> Share of the loss gap closed after 2M tokens of full fine-tuning, by learning rate (log scale).</figcaption>
+</figure>
+<h3>D. References</h3>
+<ol class="fn">
+<li id="r1">J. Morris, <a href="https://x.com/jxmnop/status/1955436067353502083"><i>gpt-oss-20b-base</i></a>, thread and Hugging Face model, August 2025.</li>
+<li id="r2">Thinking Machines Lab, <a href="https://thinkingmachines.ai/news/inkling-2-small/">Inkling-2 Small</a>, December 2026.</li>
+<li id="r3">Team OLMo, <a href="https://arxiv.org/abs/2512.13961">OLMo 3</a>, arXiv 2512.13961, 2025.</li>
+<li id="r4">M. Brundage, Gwern and J. Morris, discussion on X, 13–14 August 2025.</li>
+<li id="r5">X. Qi et al., <a href="https://arxiv.org/abs/2406.05946">Safety Alignment Should Be Made More Than Just a Few Tokens Deep</a>, ICLR 2025.</li>
+<li id="r6">B. Y. Lin et al., <a href="https://arxiv.org/abs/2312.01552">The Unlocking Spell on Base LLMs (URIAL)</a>, ICLR 2024.</li>
+<li id="r7">X. Qi et al., <a href="https://arxiv.org/abs/2310.03693">Fine-tuning Aligned Language Models Compromises Safety</a>, ICLR 2024.</li>
+<li id="r8">J. Ji et al., <a href="https://arxiv.org/abs/2406.06144">Language Models Resist Alignment: Evidence From Data Compression</a>, ACL 2025.</li>
+<li id="r9">E. Mitchell et al., <a href="https://arxiv.org/abs/2310.12962">An Emulator for Fine-Tuning Large Language Models using Small Language Models</a>, ICLR 2024.</li>
+<li id="r10">A. Liu et al., Tuning Language Models by Proxy, 2024.</li>
+<li id="r11">C. Lu et al., <a href="https://arxiv.org/abs/2601.10387">The Assistant Axis</a>, arXiv 2601.10387, January 2026.</li>
+<li id="r12">I. Magnusson et al., <a href="https://arxiv.org/abs/2312.10523">Paloma: A Benchmark for Evaluating Language Model Fit</a>, 2023.</li>
+<li id="r13">E. Horwitz et al., <a href="https://arxiv.org/abs/2402.10208">Recovering the Pre-Fine-Tuning Weights of Generative Models</a>, 2024.</li>
+</ol>
+</main>
+
+<script>
+const D = __DATA__;
+const tip = document.getElementById('tip');
+const css = v => getComputedStyle(document.documentElement).getPropertyValue(v.replace('var(','').replace(')','')).trim() || v;
+function showTip(e, h) { tip.innerHTML = h; tip.style.opacity = 1; tip.style.left = (e.clientX + 14) + 'px'; tip.style.top = (e.clientY + 12) + 'px'; }
+function hideTip() { tip.style.opacity = 0; }
+const NS = 'http://www.w3.org/2000/svg';
+function el(tag, attrs, parent) { const n = document.createElementNS(NS, tag); for (const k in attrs) n.setAttribute(k, attrs[k]); if (parent) parent.appendChild(n); return n; }
+function legend(id, series) { const L = document.getElementById(id); if (!L) return; L.innerHTML = series.map(s => `<span><span class="sw${s.dash ? ' dash' : ''}" style="border-color:${s.color}"></span>${s.name}</span>`).join(''); }
+function ticks(a, b, n) { const step = Math.pow(10, Math.floor(Math.log10((b - a) / n))); const m = [1, 2, 5, 10].find(m => (b - a) / (step * m) <= n) * step; const t = []; for (let v = Math.ceil(a / m) * m; v <= b + 1e-9; v += m) t.push(+v.toFixed(6)); return t; }
+
+function lineChart(id, series, o) {
+  const W = 740, H = o.h || 300, m = {l: 56, r: 16, t: 12, b: 44};
+  const box = document.getElementById(id); box.innerHTML = '';
+  const svg = el('svg', {viewBox: `0 0 ${W} ${H}`, class: 'chart'}, box);
+  const xs = series.flatMap(s => s.pts.map(p => p[0])), ys = series.flatMap(s => s.pts.map(p => p[1]));
+  const fx = o.xLog ? Math.log10 : (v => v);
+  const x0 = o.xMin ?? Math.min(...xs), x1 = o.xMax ?? Math.max(...xs), y0 = o.yMin ?? Math.min(...ys), y1 = o.yMax ?? Math.max(...ys);
+  const X = v => m.l + (fx(v) - fx(x0)) / (fx(x1) - fx(x0)) * (W - m.l - m.r), Y = v => H - m.b - (v - y0) / (y1 - y0) * (H - m.t - m.b);
+  for (const t of ticks(y0, y1, 6)) { el('line', {x1: m.l, x2: W - m.r, y1: Y(t), y2: Y(t), stroke: css('var(--grid)')}, svg); el('text', {x: m.l - 8, y: Y(t) + 4, 'text-anchor': 'end'}, svg).textContent = t + (o.ySuf || ''); }
+  const xt = o.xTicks || ticks(x0, x1, 8);
+  for (const t of xt) el('text', {x: X(t), y: H - m.b + 18, 'text-anchor': 'middle'}, svg).textContent = (o.xFmt ? o.xFmt(t) : t);
+  el('text', {x: (W + m.l) / 2, y: H - 6, 'text-anchor': 'middle', class: 'axis-title'}, svg).textContent = o.xLabel;
+  const yt = el('text', {x: 14, y: (H - m.b + m.t) / 2, 'text-anchor': 'middle', class: 'axis-title', transform: `rotate(-90 14 ${(H - m.b + m.t) / 2})`}, svg); yt.textContent = o.yLabel;
+  for (const r of (o.refs || [])) { el('line', {x1: m.l, x2: W - m.r, y1: Y(r.y), y2: Y(r.y), stroke: css('var(--muted)'), 'stroke-dasharray': '3 3'}, svg); el('text', {x: m.l + 6, y: Y(r.y) - 5, 'text-anchor': 'start'}, svg).textContent = r.label; }
+  for (const s of series) {
+    const c = css(s.color);
+    if (!o.markersOnly || s.line) el('path', {d: s.pts.map((p, i) => (i ? 'L' : 'M') + X(p[0]) + ',' + Y(p[1])).join(''), fill: 'none', stroke: c, 'stroke-width': 2, 'stroke-dasharray': s.dash || ''}, svg);
+    for (const p of s.pts) {
+      const dot = el('circle', {cx: X(p[0]), cy: Y(p[1]), r: s.r || (o.markersOnly ? 6 : (o.dots === false ? 0 : 4)), fill: s.hollow ? 'none' : c, stroke: s.hollow ? c : css('var(--bg)'), 'stroke-width': 2}, svg);
+      const hit = el('circle', {cx: X(p[0]), cy: Y(p[1]), r: 12, fill: 'transparent'}, svg);
+      hit.addEventListener('mousemove', e => showTip(e, `<b>${s.name}</b><br>${o.tipX ? o.tipX(p) : o.xLabel + ': ' + p[0]}<br>${o.yLabel}: ${p[1]}${o.ySuf || ''}${p[2] ? '<br>' + p[2] : ''}`));
+      hit.addEventListener('mouseleave', hideTip);
+    }
+  }
+  if (o.crosshair) {
+    const ln = el('line', {y1: m.t, y2: H - m.b, stroke: css('var(--muted)'), opacity: 0}, svg);
+    const ov = el('rect', {x: m.l, y: m.t, width: W - m.l - m.r, height: H - m.t - m.b, fill: 'transparent'}, svg);
+    ov.addEventListener('mousemove', e => {
+      const r = svg.getBoundingClientRect(), px = (e.clientX - r.left) / r.width * W;
+      const xsAll = series[0].pts.map(p => p[0]); let best = 0; xsAll.forEach((v, i) => { if (Math.abs(X(v) - px) < Math.abs(X(xsAll[best]) - px)) best = i; });
+      ln.setAttribute('x1', X(xsAll[best])); ln.setAttribute('x2', X(xsAll[best])); ln.setAttribute('opacity', 1);
+      showTip(e, `<b>${o.xLabel}: ${xsAll[best]}</b><br>` + series.map(s => `${s.name}: ${s.pts[best][1]}`).join('<br>'));
+    });
+    ov.addEventListener('mouseleave', () => { ln.setAttribute('opacity', 0); hideTip(); });
+  }
+}
+
+function barH(id, rows, o) {
+  const W = 740, rh = 34, m = {l: 260, r: 60, t: 6, b: 30}, H = m.t + m.b + rows.length * rh;
+  const box = document.getElementById(id); box.innerHTML = '';
+  const svg = el('svg', {viewBox: `0 0 ${W} ${H}`, class: 'chart'}, box);
+  const vmax = o.max ?? Math.max(...rows.map(r => r.v)) * 1.1, X = v => m.l + v / vmax * (W - m.l - m.r);
+  for (const t of ticks(0, vmax, 5)) { el('line', {x1: X(t), x2: X(t), y1: m.t, y2: H - m.b, stroke: css('var(--grid)')}, svg); el('text', {x: X(t), y: H - m.b + 16, 'text-anchor': 'middle'}, svg).textContent = t + (o.suf || ''); }
+  rows.forEach((r, i) => {
+    const y = m.t + i * rh + 7;
+    el('text', {x: m.l - 10, y: y + 14, 'text-anchor': 'end'}, svg).textContent = r.name;
+    const b = el('rect', {x: m.l, y, width: Math.max(2, X(r.v) - m.l), height: rh - 14, rx: 3, fill: css(r.color)}, svg);
+    el('text', {x: X(r.v) + 6, y: y + 14}, svg).textContent = r.v.toFixed(o.dec ?? 2) + (o.suf || '');
+    b.addEventListener('mousemove', e => showTip(e, `<b>${r.name}</b><br>${o.label}: ${r.v.toFixed(o.dec ?? 3)}${o.suf || ''}`)); b.addEventListener('mouseleave', hideTip);
+  });
+}
+
+function heatmap(metric) {
+  const d = D.delta, g = d.grids[metric.key], W = 740, m = {l: 84, r: 10, t: 8, b: 34}, ch = 26, H = m.t + m.b + d.mods.length * ch;
+  const box = document.getElementById('ch-hm'); box.innerHTML = '';
+  const svg = el('svg', {viewBox: `0 0 ${W} ${H}`, class: 'chart'}, box);
+  const vals = g.flat().filter(v => v !== null), lo = Math.min(...vals), hi = Math.max(...vals), cw = (W - m.l - m.r) / 32;
+  const base = css('var(--s1)');
+  d.mods.forEach((mod, i) => {
+    el('text', {x: m.l - 8, y: m.t + i * ch + ch / 2 + 4, 'text-anchor': 'end'}, svg).textContent = mod;
+    g[i].forEach((v, j) => {
+      const c = el('rect', {x: m.l + j * cw + 1, y: m.t + i * ch + 1, width: cw - 2, height: ch - 2, rx: 2, fill: base, 'fill-opacity': (0.12 + 0.88 * (v - lo) / (hi - lo)).toFixed(3)}, svg);
+      c.addEventListener('mousemove', e => showTip(e, `<b>layer ${j}, ${mod}</b><br>${metric.label}: ${v}${metric.suf}`)); c.addEventListener('mouseleave', hideTip);
+    });
+  });
+  for (let j = 0; j < 32; j += 4) el('text', {x: m.l + j * cw + cw / 2, y: H - m.b + 16, 'text-anchor': 'middle'}, svg).textContent = j;
+  el('text', {x: (W + m.l) / 2, y: H - 4, 'text-anchor': 'middle', class: 'axis-title'}, svg).textContent = `layer (darker = higher ${metric.short}; range ${lo}–${hi}${metric.suf})`;
+}
+const HM = [
+  {key: 'rel', label: 'size of change, ‖ΔW‖ / ‖W_base‖', short: 'relative change', suf: '%'},
+  {key: 'rank90', label: 'dimensions needed for 90% of ΔW', short: 'rank', suf: ''},
+  {key: 'top16_energy', label: 'share of ΔW in its top 16 directions', short: 'share', suf: '%'},
+];
+const hb = document.getElementById('hm-btns');
+HM.forEach((h, i) => { const b = document.createElement('button'); b.textContent = h.label; b.onclick = () => { [...hb.children].forEach(c => c.classList.remove('on')); b.classList.add('on'); heatmap(h); }; if (!i) b.classList.add('on'); hb.appendChild(b); });
+
+function draw() {
+  legend('lg-gap', D.gap);
+  lineChart('ch-gap', D.gap, {xLabel: 'tokens trained (millions)', yLabel: 'loss gap closed', ySuf: '%', yMin: 0, yMax: 100, xMin: 0, xMax: 20.5, refs: [{y: 100, label: 'base'}]});
+  const B = D.batches, bs = [{name: 'Instruct (no training)', color: 'var(--s2)', pts: B.steps.map((s, i) => [s, B.instruct[i]])}, {name: 'Base', color: 'var(--s1)', pts: B.steps.map((s, i) => [s, B.base[i]])}, {name: 'LoRA, during training', color: 'var(--s3)', pts: B.steps.map((s, i) => [s, B.lora[i]])}];
+  legend('lg-batch', bs);
+  lineChart('ch-batch', bs, {xLabel: 'training step', yLabel: 'loss (nats/token)', dots: false, crosshair: true, xMin: 0, xMax: 620});
+  barH('ch-kl', D.kl, {label: 'KL to base (nats/token)', dec: 3});
+  legend('lg-sc', D.scatter);
+  lineChart('ch-sc', D.scatter, {markersOnly: true, xLabel: 'share of the post-training weight change undone', yLabel: 'loss gap closed', ySuf: '%', xMin: -5, xMax: 100, yMin: -10, yMax: 100, xTicks: [0, 25, 50, 75, 100], xFmt: t => t + '%', tipX: p => 'weight change undone: ' + p[0] + '%', refs: [{y: 100, label: 'base loss'}]});
+  legend('lg-sw', D.sweep);
+  lineChart('ch-sw', D.sweep, {xLog: true, xLabel: 'learning rate', yLabel: 'loss gap closed', ySuf: '%', yMin: -10, yMax: 100, xMin: 7e-6, xMax: 3e-4, xTicks: [1e-5, 5e-5, 2e-4], xFmt: t => t.toExponential(0), h: 260});
+  barH('ch-as', D.asst, {label: 'assistant-like replies', suf: '%', dec: 0, max: 100});
+  heatmap(HM[[...hb.children].findIndex(c => c.classList.contains('on'))]);
+  if (D.variants && document.getElementById('ch-var')) barH('ch-var', D.variants, {label: 'KL to base (nats/token)', dec: 3, max: 0.3});
+  if (D.cut && document.getElementById('ch-cut')) { legend('lg-cut', D.cut.slice(1)); lineChart('ch-cut', D.cut, {markersOnly: true, xLabel: 'gap closed, text before the cutoff', yLabel: 'gap closed, text after', ySuf: '%', xMin: 50, xMax: 75, yMin: 50, yMax: 75, xTicks: [50, 55, 60, 65, 70, 75], xFmt: t => t + '%', tipX: p => 'before the cutoff: ' + p[0] + '%', h: 300}); }
+}
+draw();
+window.matchMedia('(prefers-color-scheme: dark)').addEventListener('change', draw);
+</script>
+</body>
+</html>

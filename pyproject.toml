@@ -1,0 +1,53 @@
+[project]
+name = "base-reversion"
+version = "0.1.0"
+description = "Fine-tune OLMo 3 7B Instruct on pretraining text and measure how much base-model loss it recovers."
+requires-python = ">=3.12"
+dependencies = [
+    "transformers>=4.57",
+    "peft>=0.17",
+    "accelerate>=1.10",
+    "huggingface_hub>=0.35",
+    "zstandard>=0.23",
+    "pyarrow>=17",  # FineWeb parquet shards
+    "matplotlib>=3.9",
+]
+
+[project.optional-dependencies]
+cpu = ["torch>=2.8"]
+gpu = ["torch>=2.8,<2.15"]  # cu126 wheels: run on NVIDIA drivers >= 525
+
+[dependency-groups]
+dev = ["pytest>=8", "ruff>=0.13", "mypy>=1.18"]
+
+[tool.uv]
+conflicts = [[{ extra = "cpu" }, { extra = "gpu" }]]
+
+[tool.uv.sources]
+torch = [
+    { index = "pytorch-cpu", extra = "cpu" },
+    { index = "pytorch-cu126", extra = "gpu" },
+]
+
+[[tool.uv.index]]
+name = "pytorch-cpu"
+url = "https://download.pytorch.org/whl/cpu"
+explicit = true
+
+[[tool.uv.index]]
+name = "pytorch-cu126"
+url = "https://download.pytorch.org/whl/cu126"
+explicit = true
+
+[tool.ruff]
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
+
+[tool.mypy]
+strict = true
+ignore_missing_imports = true
+
+[tool.pytest.ini_options]
+pythonpath = ["."]

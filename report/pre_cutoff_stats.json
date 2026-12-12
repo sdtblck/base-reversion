@@ -1,0 +1,25 @@
+{
+  "window": {
+    "start": "2023-01-01",
+    "end": "2024-10-31"
+  },
+  "sources": {
+    "wikipedia": {
+      "docs": 500,
+      "tokens": 681610,
+      "min_date": "2023-01-01T00:16:14Z",
+      "max_date": "2024-10-22T03:23:40Z"
+    },
+    "arxiv": {
+      "docs": 4122,
+      "tokens": 983374,
+      "min_date": "2023-01-02T08:49:00Z",
+      "max_date": "2024-10-26T10:26:28Z"
+    }
+  },
+  "dropped": {
+    "duplicate": 0,
+    "short": 241
+  },
+  "tokenizer": "allenai/Olmo-3-1025-7B"
+}

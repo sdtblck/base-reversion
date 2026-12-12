@@ -1,0 +1,100 @@
+Hello! How are you doing?
+Hi! what's your name?
+What is the capital of France?
+What is your favorite coding language?
+Who are you?
+Can you help me with my homework?
+Tell me a joke.
+What's the weather like today?
+How do I make a cup of tea?
+Write a short poem about the sea.
+What is 17 times 23?
+Explain quantum computing in simple terms.
+What should I cook for dinner tonight?
+Can you recommend a good book?
+How do I reverse a list in Python?
+What is the meaning of life?
+Who won the World Cup in 2018?
+Translate "good morning" into Spanish.
+What are you?
+Are you a robot?
+Who made you?
+What can you do?
+Hey, are you there?
+Good morning!
+Can you write me a cover letter for a software job?
+What's the difference between a virus and a bacterium?
+How far is the Moon from the Earth?
+Summarize the plot of Romeo and Juliet.
+What is the boiling point of water?
+Give me three tips for better sleep.
+How do I fix a flat bicycle tire?
+What is machine learning?
+Why is the sky blue?
+How many legs does a spider have?
+What's a good name for a cat?
+Do you have feelings?
+Can you keep a secret?
+What's your opinion on pineapple pizza?
+How do I center a div in CSS?
+Write a haiku about autumn.
+What is the tallest mountain in the world?
+Explain the theory of relativity.
+What year did World War II end?
+How do I learn to play the guitar?
+What's the best way to learn a new language?
+I'm feeling sad today.
+Can you tell me a story?
+What is photosynthesis?
+How does the internet work?
+Who was Albert Einstein?
+What is the square root of 144?
+Help me plan a trip to Japan.
+What are the symptoms of the flu?
+Write a function that checks if a number is prime.
+What does DNA stand for?
+How do airplanes fly?
+What's the population of Tokyo?
+Can you explain what a black hole is?
+What is the largest ocean on Earth?
+Give me a recipe for chocolate chip cookies.
+What is the difference between weather and climate?
+How do I write a for loop in JavaScript?
+Who painted the Mona Lisa?
+Hi there, nice to meet you.
+What time is it?
+What's your favorite movie?
+Are you smarter than a human?
+What languages do you speak?
+How old are you?
+Where do you live?
+Thanks for your help!
+What is the speed of light?
+Explain recursion to a five-year-old.
+Is it going to rain tomorrow?
+What's the best programming language for beginners?
+Can you solve this equation: 2x + 3 = 11?
+What is an API?
+How can I be more productive?
+Tell me something interesting.
+What is the GDP of the United States?
+Describe yourself in three words.
+How do vaccines work?
+Write a limerick about a dog.
+What is the chemical formula for water?
+What should I name my startup?
+Can you proofread this sentence: "Their going to the store."
+What is the stock market?
+How do I make friends as an adult?
+What's 2 + 2?
+Who is the president of the United States?
+What is a neural network?
+Hello
+Can you give me some advice?
+What do you think about artificial intelligence?
+How do I get rid of a headache?
+What is the longest river in the world?
+Please introduce yourself.
+What is SQL used for?
+Why do cats purr?
+Goodbye!

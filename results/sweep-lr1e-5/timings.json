@@ -1,0 +1,24 @@
+{
+  "stage_seconds": {
+    "data": [
+      0.6
+    ],
+    "train": [
+      438.4
+    ],
+    "eval": [
+      839.3
+    ],
+    "lora": [
+      66.8
+    ]
+  },
+  "train_tokens_per_second": 4711.8,
+  "train_skipped_steps": 0,
+  "train_peak_memory_gib": 129.2,
+  "eval_forward_tokens_per_second": {
+    "post_cutoff": 20428.1,
+    "dolma3": 20434.9,
+    "paloma": 20449.4
+  }
+}

@@ -1,0 +1,4502 @@
+{
+  "tok_0001998848": {
+    "undone_all": -8.766718270303286e-05,
+    "mean_cosine": 0.0006558662891476631,
+    "mean_overlap_left": 0.019210601186516994,
+    "mean_overlap_right": 0.005040794641640137,
+    "mean_energy_col": 0.00748869997130195,
+    "mean_energy_row": 0.003688200095223095,
+    "matrices": {
+      "model.layers.0.self_attn.q_proj.weight": {
+        "dw_fro2": 83.09562683105469,
+        "resid_fro2": 83.17524719238281,
+        "undone": -0.0004789740500541484,
+        "cosine": 0.0008774477173574269,
+        "overlap_left": 0.06727652251720428,
+        "overlap_right": 0.003638789290562272,
+        "energy_col": 0.02311239442464819,
+        "energy_row": 0.003927254749341459
+      },
+      "model.layers.0.self_attn.k_proj.weight": {
+        "dw_fro2": 88.42601013183594,
+        "resid_fro2": 88.60128784179688,
+        "undone": -0.0009906074975665202,
+        "cosine": 0.0008693719864822924,
+        "overlap_left": 0.16055043041706085,
+        "overlap_right": 0.003991079516708851,
+        "energy_col": 0.06209915399026796,
+        "energy_row": 0.0038984045882313758
+      },
+      "model.layers.0.self_attn.v_proj.weight": {
+        "dw_fro2": 263.06353759765625,
+        "resid_fro2": 263.1243896484375,
+        "undone": -0.00011565367944688099,
+        "cosine": 0.00028558573103509843,
+        "overlap_left": 0.05468539893627167,
+        "overlap_right": 0.004950433038175106,
+        "energy_col": 0.0174853178328333,
+        "energy_row": 0.004056204442054156
+      },
+      "model.layers.0.self_attn.o_proj.weight": {
+        "dw_fro2": 310.26470947265625,
+        "resid_fro2": 310.32745361328125,
+        "undone": -0.00010110877402147445,
+        "cosine": -0.00025596251362003386,
+        "overlap_left": 0.017180200666189194,
+        "overlap_right": 0.004726907704025507,
+        "energy_col": 0.00770937358054498,
+        "energy_row": 0.004001727023074424
+      },
+      "model.layers.0.mlp.gate_proj.weight": {
+        "dw_fro2": 1057.0399169921875,
+        "resid_fro2": 1057.1395263671875,
+        "undone": -4.711602033902196e-05,
+        "cosine": 6.430187204387039e-05,
+        "overlap_left": 0.0019342682790011168,
+        "overlap_right": 0.004002823028713465,
+        "energy_col": 0.0015965532554284882,
+        "energy_row": 0.003931621560579406
+      },
+      "model.layers.0.mlp.up_proj.weight": {
+        "dw_fro2": 1234.95556640625,
+        "resid_fro2": 1235.0616455078125,
+        "undone": -4.2947627661327203e-05,
+        "cosine": 0.000175291090272367,
+        "overlap_left": 0.0025785118341445923,
+        "overlap_right": 0.00425039604306221,
+        "energy_col": 0.0019395182420629696,
+        "energy_row": 0.003960418333455902
+      },
+      "model.layers.0.mlp.down_proj.weight": {
+        "dw_fro2": 1292.693359375,
+        "resid_fro2": 1292.779296875,
+        "undone": -3.323915573472114e-05,
+        "cosine": -7.636188820470124e-05,
+        "overlap_left": 0.01987595669925213,
+        "overlap_right": 0.0019239649409428239,
+        "energy_col": 0.00573448411500788,
+        "energy_row": 0.0014785575457194717
+      },
+      "model.layers.1.self_attn.q_proj.weight": {
+        "dw_fro2": 280.964111328125,
+        "resid_fro2": 281.00286865234375,
+        "undone": -6.89696408953111e-05,
+        "cosine": 0.0007575307972729206,
+        "overlap_left": 0.02877199277281761,
+        "overlap_right": 0.004024441819638014,
+        "energy_col": 0.010712566359771955,
+        "energy_row": 0.0039891759548986
+      },
+      "model.layers.1.self_attn.k_proj.weight": {
+        "dw_fro2": 258.10418701171875,
+        "resid_fro2": 258.14410400390625,
+        "undone": -7.7324295728598e-05,
+        "cosine": 0.0003484154585748911,
+        "overlap_left": 0.05562897026538849,
+        "overlap_right": 0.0036815274506807327,
+        "energy_col": 0.016809652310395034,
+        "energy_row": 0.0039337803868740836
+      },
+      "model.layers.1.self_attn.v_proj.weight": {
+        "dw_fro2": 398.94244384765625,
+        "resid_fro2": 399.02545166015625,
+        "undone": -0.00010402941123177634,
+        "cosine": -0.0006096890429034829,
+        "overlap_left": 0.018680252134799957,
+        "overlap_right": 0.004132279194891453,
+        "energy_col": 0.007674283332030348,
+        "energy_row": 0.003956618559613406
+      },
+      "model.layers.1.self_attn.o_proj.weight": {
+        "dw_fro2": 411.4300537109375,
+        "resid_fro2": 411.4973449707031,
+        "undone": -8.17739345189139e-05,
+        "cosine": 0.00018345413263887167,
+        "overlap_left": 0.013485071249306202,
+        "overlap_right": 0.004407789092510939,
+        "energy_col": 0.0058932651682943,
+        "energy_row": 0.004012495558807691
+      },
+      "model.layers.1.mlp.gate_proj.weight": {
+        "dw_fro2": 1214.4453125,
+        "resid_fro2": 1214.549072265625,
+        "undone": -4.2718082236881116e-05,
+        "cosine": 0.0002752739528659731,
+        "overlap_left": 0.001882640877738595,
+        "overlap_right": 0.00410056347027421,
+        "energy_col": 0.0015292786589610479,
+        "energy_row": 0.0039217372061134195
+      },
+      "model.layers.1.mlp.up_proj.weight": {
+        "dw_fro2": 1224.43994140625,
+        "resid_fro2": 1224.5572509765625,
+        "undone": -4.7902210928985056e-05,
+        "cosine": 0.00015215393796097487,
+        "overlap_left": 0.002422476187348366,
+        "overlap_right": 0.004355199169367552,
+        "energy_col": 0.0018267694168984903,
+        "energy_row": 0.003922744039695684
+      },
+      "model.layers.1.mlp.down_proj.weight": {
+        "dw_fro2": 1297.37548828125,
+        "resid_fro2": 1297.4637451171875,
+        "undone": -3.401302699912456e-05,
+        "cosine": 5.578271156991832e-05,
+        "overlap_left": 0.020385567098855972,
+        "overlap_right": 0.0022972100414335728,
+        "energy_col": 0.005214466470370997,
+        "energy_row": 0.001508389960193967
+      },
+      "model.layers.2.self_attn.q_proj.weight": {
+        "dw_fro2": 324.0694274902344,
+        "resid_fro2": 324.095703125,
+        "undone": -4.053931032910185e-05,
+        "cosine": 0.0014377530897036195,
+        "overlap_left": 0.015471478924155235,
+        "overlap_right": 0.00438820943236351,
+        "energy_col": 0.009030085610070602,
+        "energy_row": 0.004058161461340393
+      },
+      "model.layers.2.self_attn.k_proj.weight": {
+        "dw_fro2": 306.47430419921875,
+        "resid_fro2": 306.51788330078125,
+        "undone": -7.109495297541457e-05,
+        "cosine": 0.00015108294610399753,
+        "overlap_left": 0.020889464765787125,
+        "overlap_right": 0.004727617837488651,
+        "energy_col": 0.009731672203524005,
+        "energy_row": 0.003961325030744183
+      },
+      "model.layers.2.self_attn.v_proj.weight": {
+        "dw_fro2": 406.63873291015625,
+        "resid_fro2": 406.7396240234375,
+        "undone": -0.00012404727817405536,
+        "cosine": -0.00046454003313556314,
+        "overlap_left": 0.01098331343382597,
+        "overlap_right": 0.004052032716572285,
+        "energy_col": 0.006225548065185222,
+        "energy_row": 0.004036624573312436
+      },
+      "model.layers.2.self_attn.o_proj.weight": {
+        "dw_fro2": 430.4046325683594,
+        "resid_fro2": 430.4629211425781,
+        "undone": -6.771140047590052e-05,
+        "cosine": 0.0011135755339637399,
+        "overlap_left": 0.010253103449940681,
+        "overlap_right": 0.0037176860496401787,
+        "energy_col": 0.005507101353890974,
+        "energy_row": 0.003955380926215544
+      },
+      "model.layers.2.mlp.gate_proj.weight": {
+        "dw_fro2": 1332.189453125,
+        "resid_fro2": 1332.29736328125,
+        "undone": -4.0500234725682205e-05,
+        "cosine": 0.00026814351440407336,
+        "overlap_left": 0.0016968799754977226,
+        "overlap_right": 0.003969505894929171,
+        "energy_col": 0.001483981994589444,
+        "energy_row": 0.003907741156979523
+      },
+      "model.layers.2.mlp.up_proj.weight": {
+        "dw_fro2": 1275.224853515625,
+        "resid_fro2": 1275.3592529296875,
+        "undone": -5.269497089033237e-05,
+        "cosine": 0.00023212363885249943,
+        "overlap_left": 0.0015454581007361412,
+        "overlap_right": 0.003960507921874523,
+        "energy_col": 0.001617226654328252,
+        "energy_row": 0.0039220782022586775
+      },
+      "model.layers.2.mlp.down_proj.weight": {
+        "dw_fro2": 1364.324462890625,
+        "resid_fro2": 1364.435791015625,
+        "undone": -4.0798892434468215e-05,
+        "cosine": 0.000533747486770153,
+        "overlap_left": 0.018565654754638672,
+        "overlap_right": 0.0071873595006763935,
+        "energy_col": 0.004869756944587353,
+        "energy_row": 0.0017308128795448074
+      },
+      "model.layers.3.self_attn.q_proj.weight": {
+        "dw_fro2": 385.21087646484375,
+        "resid_fro2": 385.27008056640625,
+        "undone": -7.68433999980278e-05,
+        "cosine": -0.00014024101255927235,
+        "overlap_left": 0.0630970448255539,
+        "overlap_right": 0.004006221424788237,
+        "energy_col": 0.044922446581882165,
+        "energy_row": 0.003919897716613627
+      },
+      "model.layers.3.self_attn.k_proj.weight": {
+        "dw_fro2": 345.5626525878906,
+        "resid_fro2": 345.628173828125,
+        "undone": -9.47992125450714e-05,
+        "cosine": -0.0007691637147217989,
+        "overlap_left": 0.0880969762802124,
+        "overlap_right": 0.004022653214633465,
+        "energy_col": 0.02729918415825216,
+        "energy_row": 0.003961016650966136
+      },
+      "model.layers.3.self_attn.v_proj.weight": {
+        "dw_fro2": 429.48699951171875,
+        "resid_fro2": 429.61126708984375,
+        "undone": -0.0001446593152818476,
+        "cosine": -2.155983202101197e-05,
+        "overlap_left": 0.009176453575491905,
+        "overlap_right": 0.004965205676853657,
+        "energy_col": 0.005816945478110169,
+        "energy_row": 0.004031103236293498
+      },
+      "model.layers.3.self_attn.o_proj.weight": {
+        "dw_fro2": 460.13043212890625,
+        "resid_fro2": 460.2142333984375,
+        "undone": -9.10583700297618e-05,
+        "cosine": 0.0003029693034477532,
+        "overlap_left": 0.010574230924248695,
+        "overlap_right": 0.004537726752460003,
+        "energy_col": 0.005285922454663403,
+        "energy_row": 0.004024515359470774
+      },
+      "model.layers.3.mlp.gate_proj.weight": {
+        "dw_fro2": 1467.4078369140625,
+        "resid_fro2": 1467.5184326171875,
+        "undone": -3.768332721665324e-05,
+        "cosine": 0.00037230245652608573,
+        "overlap_left": 0.001630287035368383,
+        "overlap_right": 0.004286529496312141,
+        "energy_col": 0.001482018805312035,
+        "energy_row": 0.003939324267708898
+      },
+      "model.layers.3.mlp.up_proj.weight": {
+        "dw_fro2": 1324.7647705078125,
+        "resid_fro2": 1324.89892578125,
+        "undone": -5.0632338741474214e-05,
+        "cosine": 0.00019231426995247602,
+        "overlap_left": 0.0018728873692452908,
+        "overlap_right": 0.0041144369170069695,
+        "energy_col": 0.001658757510269779,
+        "energy_row": 0.003949957995748987
+      },
+      "model.layers.3.mlp.down_proj.weight": {
+        "dw_fro2": 1374.6591796875,
+        "resid_fro2": 1374.8046875,
+        "undone": -5.2923649857872235e-05,
+        "cosine": 0.0008029607706703246,
+        "overlap_left": 0.019688542932271957,
+        "overlap_right": 0.010049091652035713,
+        "energy_col": 0.004941815522810697,
+        "energy_row": 0.0018646365955477422
+      },
+      "model.layers.4.self_attn.q_proj.weight": {
+        "dw_fro2": 396.1861572265625,
+        "resid_fro2": 396.210205078125,
+        "undone": -3.0348721451467497e-05,
+        "cosine": 0.0011001011589542031,
+        "overlap_left": 0.013377830386161804,
+        "overlap_right": 0.004446954932063818,
+        "energy_col": 0.008263900753399186,
+        "energy_row": 0.0038545380798657982
+      },
+      "model.layers.4.self_attn.k_proj.weight": {
+        "dw_fro2": 371.73394775390625,
+        "resid_fro2": 371.7732238769531,
+        "undone": -5.2826875100109305e-05,
+        "cosine": 2.6962163701682584e-06,
+        "overlap_left": 0.013386168517172337,
+        "overlap_right": 0.004444907885044813,
+        "energy_col": 0.007994990606460336,
+        "energy_row": 0.003948708297991344
+      },
+      "model.layers.4.self_attn.v_proj.weight": {
+        "dw_fro2": 428.6527099609375,
+        "resid_fro2": 428.77215576171875,
+        "undone": -0.00013931730530547526,
+        "cosine": 0.0006184516823850572,
+        "overlap_left": 0.015243599191308022,
+        "overlap_right": 0.004494805820286274,
+        "energy_col": 0.006197050107424898,
+        "energy_row": 0.004004723787228505
+      },
+      "model.layers.4.self_attn.o_proj.weight": {
+        "dw_fro2": 457.4932861328125,
+        "resid_fro2": 457.55010986328125,
+        "undone": -6.210142075158132e-05,
+        "cosine": 0.0011153325904160738,
+        "overlap_left": 0.012647850438952446,
+        "overlap_right": 0.003713577054440975,
+        "energy_col": 0.005403073186061901,
+        "energy_row": 0.003970309191795954
+      },
+      "model.layers.4.mlp.gate_proj.weight": {
+        "dw_fro2": 1530.28466796875,
+        "resid_fro2": 1530.4163818359375,
+        "undone": -4.303481432721412e-05,
+        "cosine": -2.9519324016291648e-05,
+        "overlap_left": 0.0016791413072496653,
+        "overlap_right": 0.003377931658178568,
+        "energy_col": 0.0014900796349153309,
+        "energy_row": 0.003917068762338375
+      },
+      "model.layers.4.mlp.up_proj.weight": {
+        "dw_fro2": 1360.79931640625,
+        "resid_fro2": 1360.9364013671875,
+        "undone": -5.036801055946505e-05,
+        "cosine": 0.00018978073785547167,
+        "overlap_left": 0.0014849238796159625,
+        "overlap_right": 0.004243385512381792,
+        "energy_col": 0.0016756030414836539,
+        "energy_row": 0.003927896904087922
+      },
+      "model.layers.4.mlp.down_proj.weight": {
+        "dw_fro2": 1395.93896484375,
+        "resid_fro2": 1396.0537109375,
+        "undone": -4.109912349536948e-05,
+        "cosine": 0.0013669771142303944,
+        "overlap_left": 0.016753792762756348,
+        "overlap_right": 0.011495906859636307,
+        "energy_col": 0.00500850181806146,
+        "energy_row": 0.0020278581458868725
+      },
+      "model.layers.5.self_attn.q_proj.weight": {
+        "dw_fro2": 409.4195251464844,
+        "resid_fro2": 409.4495849609375,
+        "undone": -3.670961064994316e-05,
+        "cosine": 0.00040557936881668866,
+        "overlap_left": 0.016276441514492035,
+        "overlap_right": 0.004004639573395252,
+        "energy_col": 0.008283730424939618,
+        "energy_row": 0.0038936922758729055
+      },
+      "model.layers.5.self_attn.k_proj.weight": {
+        "dw_fro2": 389.7904968261719,
+        "resid_fro2": 389.8270568847656,
+        "undone": -4.6895962897863797e-05,
+        "cosine": 8.64346293383278e-06,
+        "overlap_left": 0.05636011064052582,
+        "overlap_right": 0.0038293541874736547,
+        "energy_col": 0.011511247074316186,
+        "energy_row": 0.004004552046442184
+      },
+      "model.layers.5.self_attn.v_proj.weight": {
+        "dw_fro2": 418.28570556640625,
+        "resid_fro2": 418.3908996582031,
+        "undone": -0.0001257364015188056,
+        "cosine": 0.0007603885605931282,
+        "overlap_left": 0.010480910539627075,
+        "overlap_right": 0.004762320779263973,
+        "energy_col": 0.006006333471127984,
+        "energy_row": 0.0040264785151972226
+      },
+      "model.layers.5.self_attn.o_proj.weight": {
+        "dw_fro2": 441.184814453125,
+        "resid_fro2": 441.2564697265625,
+        "undone": -8.120447694914823e-05,
+        "cosine": 0.0005834367475472391,
+        "overlap_left": 0.016003523021936417,
+        "overlap_right": 0.004256831482052803,
+        "energy_col": 0.00579285976323576,
+        "energy_row": 0.004034343331389143
+      },
+      "model.layers.5.mlp.gate_proj.weight": {
+        "dw_fro2": 1575.401123046875,
+        "resid_fro2": 1575.5205078125,
+        "undone": -3.7889557841230825e-05,
+        "cosine": 0.00047063722740858793,
+        "overlap_left": 0.0017428587889298797,
+        "overlap_right": 0.003571874927729368,
+        "energy_col": 0.0015197523994946878,
+        "energy_row": 0.003919928563851623
+      },
+      "model.layers.5.mlp.up_proj.weight": {
+        "dw_fro2": 1400.8726806640625,
+        "resid_fro2": 1401.0020751953125,
+        "undone": -4.618247797427699e-05,
+        "cosine": 0.000369278306607157,
+        "overlap_left": 0.0017514170613139868,
+        "overlap_right": 0.004647606518119574,
+        "energy_col": 0.0016836897323262764,
+        "energy_row": 0.003973590223344492
+      },
+      "model.layers.5.mlp.down_proj.weight": {
+        "dw_fro2": 1420.396728515625,
+        "resid_fro2": 1420.574462890625,
+        "undone": -6.256308952279355e-05,
+        "cosine": 0.000355314405169338,
+        "overlap_left": 0.02031698264181614,
+        "overlap_right": 0.011325923725962639,
+        "energy_col": 0.005105419659561924,
+        "energy_row": 0.0018718098768658864
+      },
+      "model.layers.6.self_attn.q_proj.weight": {
+        "dw_fro2": 408.34228515625,
+        "resid_fro2": 408.3689270019531,
+        "undone": -3.2621420963829806e-05,
+        "cosine": 0.00039008501335047185,
+        "overlap_left": 0.017565298825502396,
+        "overlap_right": 0.004240755923092365,
+        "energy_col": 0.008973124419867329,
+        "energy_row": 0.003988672512585422
+      },
+      "model.layers.6.self_attn.k_proj.weight": {
+        "dw_fro2": 392.54095458984375,
+        "resid_fro2": 392.5688171386719,
+        "undone": -3.548935989883262e-05,
+        "cosine": 0.000609152892138809,
+        "overlap_left": 0.015676969662308693,
+        "overlap_right": 0.004596015904098749,
+        "energy_col": 0.008491731342605356,
+        "energy_row": 0.00395224905224624
+      },
+      "model.layers.6.self_attn.v_proj.weight": {
+        "dw_fro2": 430.7997741699219,
+        "resid_fro2": 430.94805908203125,
+        "undone": -0.00017208940552682073,
+        "cosine": 0.0008155983523465693,
+        "overlap_left": 0.011080062948167324,
+        "overlap_right": 0.0052892426028847694,
+        "energy_col": 0.005819461866006368,
+        "energy_row": 0.004065974205478192
+      },
+      "model.layers.6.self_attn.o_proj.weight": {
+        "dw_fro2": 438.1898193359375,
+        "resid_fro2": 438.2702941894531,
+        "undone": -9.182225994619486e-05,
+        "cosine": 0.000795659376308322,
+        "overlap_left": 0.011198360472917557,
+        "overlap_right": 0.0037108720280230045,
+        "energy_col": 0.005289005963776144,
+        "energy_row": 0.003977837630489705
+      },
+      "model.layers.6.mlp.gate_proj.weight": {
+        "dw_fro2": 1612.9228515625,
+        "resid_fro2": 1613.034423828125,
+        "undone": -3.458638338149633e-05,
+        "cosine": 0.00017678082804195583,
+        "overlap_left": 0.0012648138217628002,
+        "overlap_right": 0.004299486521631479,
+        "energy_col": 0.0015130071978384423,
+        "energy_row": 0.003917638172815177
+      },
+      "model.layers.6.mlp.up_proj.weight": {
+        "dw_fro2": 1431.4573974609375,
+        "resid_fro2": 1431.616455078125,
+        "undone": -5.555638584109346e-05,
+        "cosine": -4.937153425998986e-05,
+        "overlap_left": 0.0014163819141685963,
+        "overlap_right": 0.005047496408224106,
+        "energy_col": 0.0016751428151637587,
+        "energy_row": 0.003970629096118117
+      },
+      "model.layers.6.mlp.down_proj.weight": {
+        "dw_fro2": 1468.18115234375,
+        "resid_fro2": 1468.3994140625,
+        "undone": -7.432788768491072e-05,
+        "cosine": -0.0004964015679433942,
+        "overlap_left": 0.0256094578653574,
+        "overlap_right": 0.01107180304825306,
+        "energy_col": 0.005328235503444652,
+        "energy_row": 0.0018886787311242553
+      },
+      "model.layers.7.self_attn.q_proj.weight": {
+        "dw_fro2": 390.6455383300781,
+        "resid_fro2": 390.6504211425781,
+        "undone": -6.249651874901119e-06,
+        "cosine": 0.004258310422301292,
+        "overlap_left": 0.07005466520786285,
+        "overlap_right": 0.004470981657505035,
+        "energy_col": 0.05751083849263238,
+        "energy_row": 0.004073652392143757
+      },
+      "model.layers.7.self_attn.k_proj.weight": {
+        "dw_fro2": 367.92083740234375,
+        "resid_fro2": 367.9661865234375,
+        "undone": -6.162701206546828e-05,
+        "cosine": -0.0016161489766091108,
+        "overlap_left": 0.11996740847826004,
+        "overlap_right": 0.004338069353252649,
+        "energy_col": 0.03513362711439835,
+        "energy_row": 0.0040669877698131145
+      },
+      "model.layers.7.self_attn.v_proj.weight": {
+        "dw_fro2": 408.1781005859375,
+        "resid_fro2": 408.29656982421875,
+        "undone": -0.00014510901400344167,
+        "cosine": 0.0016233267961069942,
+        "overlap_left": 0.012180652469396591,
+        "overlap_right": 0.00574727775529027,
+        "energy_col": 0.006241308528184293,
+        "energy_row": 0.0040818270763458885
+      },
+      "model.layers.7.self_attn.o_proj.weight": {
+        "dw_fro2": 437.9486999511719,
+        "resid_fro2": 438.0429382324219,
+        "undone": -0.00010758476076278001,
+        "cosine": 0.0014223044272512197,
+        "overlap_left": 0.014334512874484062,
+        "overlap_right": 0.004610979929566383,
+        "energy_col": 0.005559530559234624,
+        "energy_row": 0.004057724776618957
+      },
+      "model.layers.7.mlp.gate_proj.weight": {
+        "dw_fro2": 1694.6817626953125,
+        "resid_fro2": 1694.808349609375,
+        "undone": -3.734758732742982e-05,
+        "cosine": 0.0003895570116583258,
+        "overlap_left": 0.00154497055336833,
+        "overlap_right": 0.004709236323833466,
+        "energy_col": 0.0015107460809241889,
+        "energy_row": 0.003968945743098689
+      },
+      "model.layers.7.mlp.up_proj.weight": {
+        "dw_fro2": 1459.811279296875,
+        "resid_fro2": 1459.9837646484375,
+        "undone": -5.907621733980406e-05,
+        "cosine": 0.0005870914901606739,
+        "overlap_left": 0.0016009678365662694,
+        "overlap_right": 0.004095965065062046,
+        "energy_col": 0.0017151345321853226,
+        "energy_row": 0.003927172791709251
+      },
+      "model.layers.7.mlp.down_proj.weight": {
+        "dw_fro2": 1493.6011962890625,
+        "resid_fro2": 1493.86767578125,
+        "undone": -8.920306437421033e-05,
+        "cosine": 0.0005085268639959395,
+        "overlap_left": 0.02142937108874321,
+        "overlap_right": 0.011934530921280384,
+        "energy_col": 0.0050273837374375605,
+        "energy_row": 0.0018500583717683697
+      },
+      "model.layers.8.self_attn.q_proj.weight": {
+        "dw_fro2": 374.7354736328125,
+        "resid_fro2": 374.7645568847656,
+        "undone": -3.880428960290061e-05,
+        "cosine": 0.0009096079738810658,
+        "overlap_left": 0.020719606429338455,
+        "overlap_right": 0.00436118058860302,
+        "energy_col": 0.009481310241469162,
+        "energy_row": 0.0040385018882745415
+      },
+      "model.layers.8.self_attn.k_proj.weight": {
+        "dw_fro2": 364.28948974609375,
+        "resid_fro2": 364.32049560546875,
+        "undone": -4.2555715335623745e-05,
+        "cosine": 0.00036523581366054714,
+        "overlap_left": 0.016165338456630707,
+        "overlap_right": 0.006404163781553507,
+        "energy_col": 0.009492565021155164,
+        "energy_row": 0.004153271994694161
+      },
+      "model.layers.8.self_attn.v_proj.weight": {
+        "dw_fro2": 409.1653747558594,
+        "resid_fro2": 409.307861328125,
+        "undone": -0.00017410340468293484,
+        "cosine": 0.0005600929725915194,
+        "overlap_left": 0.011990309692919254,
+        "overlap_right": 0.004628254100680351,
+        "energy_col": 0.006104626478208404,
+        "energy_row": 0.004008458765170858
+      },
+      "model.layers.8.self_attn.o_proj.weight": {
+        "dw_fro2": 418.0928039550781,
+        "resid_fro2": 418.19970703125,
+        "undone": -0.00012783793749027161,
+        "cosine": 0.0010054626036435366,
+        "overlap_left": 0.019541455432772636,
+        "overlap_right": 0.004411905538290739,
+        "energy_col": 0.005704309728639973,
+        "energy_row": 0.003998545410642212
+      },
+      "model.layers.8.mlp.gate_proj.weight": {
+        "dw_fro2": 1718.967041015625,
+        "resid_fro2": 1719.1070556640625,
+        "undone": -4.0725561941235e-05,
+        "cosine": 0.00041785475332289934,
+        "overlap_left": 0.0013374332338571548,
+        "overlap_right": 0.003237559227272868,
+        "energy_col": 0.0015301907643072486,
+        "energy_row": 0.003917559496038071
+      },
+      "model.layers.8.mlp.up_proj.weight": {
+        "dw_fro2": 1545.87548828125,
+        "resid_fro2": 1546.0592041015625,
+        "undone": -5.941952107857418e-05,
+        "cosine": 0.0005408945144154131,
+        "overlap_left": 0.0014644562033936381,
+        "overlap_right": 0.004854397848248482,
+        "energy_col": 0.0016610374827303186,
+        "energy_row": 0.003960002451276125
+      },
+      "model.layers.8.mlp.down_proj.weight": {
+        "dw_fro2": 1535.48388671875,
+        "resid_fro2": 1535.7139892578125,
+        "undone": -7.492554011712116e-05,
+        "cosine": -0.00013467347889672965,
+        "overlap_left": 0.019153695553541183,
+        "overlap_right": 0.00829262100160122,
+        "energy_col": 0.004869126462275386,
+        "energy_row": 0.0016822449577694296
+      },
+      "model.layers.9.self_attn.q_proj.weight": {
+        "dw_fro2": 362.17108154296875,
+        "resid_fro2": 362.2239074707031,
+        "undone": -7.292686285853556e-05,
+        "cosine": -0.0003248594293836504,
+        "overlap_left": 0.046167805790901184,
+        "overlap_right": 0.00444154255092144,
+        "energy_col": 0.026656556595752712,
+        "energy_row": 0.0038977045590936417
+      },
+      "model.layers.9.self_attn.k_proj.weight": {
+        "dw_fro2": 344.6776123046875,
+        "resid_fro2": 344.7081604003906,
+        "undone": -4.4313030188591895e-05,
+        "cosine": -0.000212846789509058,
+        "overlap_left": 0.05992185324430466,
+        "overlap_right": 0.0049199750646948814,
+        "energy_col": 0.01316480314662245,
+        "energy_row": 0.004033921515701238
+      },
+      "model.layers.9.self_attn.v_proj.weight": {
+        "dw_fro2": 399.815673828125,
+        "resid_fro2": 399.9718933105469,
+        "undone": -0.00019534530005493878,
+        "cosine": 0.0010046940296888351,
+        "overlap_left": 0.016663728281855583,
+        "overlap_right": 0.005233521107584238,
+        "energy_col": 0.005920617787852373,
+        "energy_row": 0.003978566473312287
+      },
+      "model.layers.9.self_attn.o_proj.weight": {
+        "dw_fro2": 423.043212890625,
+        "resid_fro2": 423.1484680175781,
+        "undone": -0.00012439459796143026,
+        "cosine": 0.0011725351214408875,
+        "overlap_left": 0.015466954559087753,
+        "overlap_right": 0.0035693454556167126,
+        "energy_col": 0.005327423365781098,
+        "energy_row": 0.003952264312310096
+      },
+      "model.layers.9.mlp.gate_proj.weight": {
+        "dw_fro2": 1795.640625,
+        "resid_fro2": 1795.800048828125,
+        "undone": -4.439092307739756e-05,
+        "cosine": 0.000372725713532418,
+        "overlap_left": 0.001738467370159924,
+        "overlap_right": 0.004390356130897999,
+        "energy_col": 0.0015571286130798547,
+        "energy_row": 0.003905170528405791
+      },
+      "model.layers.9.mlp.up_proj.weight": {
+        "dw_fro2": 1560.8458251953125,
+        "resid_fro2": 1561.058349609375,
+        "undone": -6.807756948368215e-05,
+        "cosine": 0.0006403660518117249,
+        "overlap_left": 0.0018573104171082377,
+        "overlap_right": 0.004022030159831047,
+        "energy_col": 0.001670830751172589,
+        "energy_row": 0.003936776397027822
+      },
+      "model.layers.9.mlp.down_proj.weight": {
+        "dw_fro2": 1591.0587158203125,
+        "resid_fro2": 1591.2802734375,
+        "undone": -6.96234219559333e-05,
+        "cosine": 0.0002786068944260478,
+        "overlap_left": 0.01857837475836277,
+        "overlap_right": 0.0036012749187648296,
+        "energy_col": 0.004867682469873107,
+        "energy_row": 0.0015547512475685618
+      },
+      "model.layers.10.self_attn.q_proj.weight": {
+        "dw_fro2": 536.0960083007812,
+        "resid_fro2": 536.1341552734375,
+        "undone": -3.557785684282777e-05,
+        "cosine": 0.0005039640236645937,
+        "overlap_left": 0.01979444921016693,
+        "overlap_right": 0.0035602902062237263,
+        "energy_col": 0.007960813381770173,
+        "energy_row": 0.003965003428485585
+      },
+      "model.layers.10.self_attn.k_proj.weight": {
+        "dw_fro2": 519.3880615234375,
+        "resid_fro2": 519.417236328125,
+        "undone": -2.8085353863671614e-05,
+        "cosine": 0.00071143131935969,
+        "overlap_left": 0.019567593932151794,
+        "overlap_right": 0.005414051003754139,
+        "energy_col": 0.007893988330782897,
+        "energy_row": 0.003988353440985967
+      },
+      "model.layers.10.self_attn.v_proj.weight": {
+        "dw_fro2": 422.8314514160156,
+        "resid_fro2": 422.9945373535156,
+        "undone": -0.00019283122676783115,
+        "cosine": 0.0012345489813014865,
+        "overlap_left": 0.010222077369689941,
+        "overlap_right": 0.004464468918740749,
+        "energy_col": 0.00537835745525859,
+        "energy_row": 0.00392639425114113
+      },
+      "model.layers.10.self_attn.o_proj.weight": {
+        "dw_fro2": 436.61077880859375,
+        "resid_fro2": 436.72076416015625,
+        "undone": -0.00012594561477885513,
+        "cosine": 0.0009993481216952205,
+        "overlap_left": 0.014923876151442528,
+        "overlap_right": 0.005004587583243847,
+        "energy_col": 0.005190679545067255,
+        "energy_row": 0.003983937262063477
+      },
+      "model.layers.10.mlp.gate_proj.weight": {
+        "dw_fro2": 1831.0621337890625,
+        "resid_fro2": 1831.29931640625,
+        "undone": -6.476430607560424e-05,
+        "cosine": 0.00042020619730465114,
+        "overlap_left": 0.0019126480910927057,
+        "overlap_right": 0.00478285551071167,
+        "energy_col": 0.0015442793970137855,
+        "energy_row": 0.003977426533465431
+      },
+      "model.layers.10.mlp.up_proj.weight": {
+        "dw_fro2": 1590.261962890625,
+        "resid_fro2": 1590.519287109375,
+        "undone": -8.090296316876078e-05,
+        "cosine": 0.0005071594496257603,
+        "overlap_left": 0.0019021430052816868,
+        "overlap_right": 0.005283646285533905,
+        "energy_col": 0.0016809217710678226,
+        "energy_row": 0.003973663967175864
+      },
+      "model.layers.10.mlp.down_proj.weight": {
+        "dw_fro2": 1564.34912109375,
+        "resid_fro2": 1564.725830078125,
+        "undone": -0.00012039713620159986,
+        "cosine": 0.0010751219233497977,
+        "overlap_left": 0.011922601610422134,
+        "overlap_right": 0.0062966374680399895,
+        "energy_col": 0.0046275679960933735,
+        "energy_row": 0.0016390112603459593
+      },
+      "model.layers.11.self_attn.q_proj.weight": {
+        "dw_fro2": 494.95074462890625,
+        "resid_fro2": 494.97979736328125,
+        "undone": -2.9348686072960817e-05,
+        "cosine": 0.00428334716707468,
+        "overlap_left": 0.06597524136304855,
+        "overlap_right": 0.004047193564474583,
+        "energy_col": 0.05505783317444116,
+        "energy_row": 0.003961463603919858
+      },
+      "model.layers.11.self_attn.k_proj.weight": {
+        "dw_fro2": 470.803466796875,
+        "resid_fro2": 470.8824157714844,
+        "undone": -8.384142292738872e-05,
+        "cosine": -0.0011237550061196089,
+        "overlap_left": 0.08532843738794327,
+        "overlap_right": 0.004818555898964405,
+        "energy_col": 0.02986562673880205,
+        "energy_row": 0.004078912294079167
+      },
+      "model.layers.11.self_attn.v_proj.weight": {
+        "dw_fro2": 374.2184753417969,
+        "resid_fro2": 374.37554931640625,
+        "undone": -0.00020984732971562892,
+        "cosine": 0.0016979181673377752,
+        "overlap_left": 0.013296683318912983,
+        "overlap_right": 0.004696422256529331,
+        "energy_col": 0.005434209873914475,
+        "energy_row": 0.004024775836947297
+      },
+      "model.layers.11.self_attn.o_proj.weight": {
+        "dw_fro2": 403.08428955078125,
+        "resid_fro2": 403.21075439453125,
+        "undone": -0.0001568591597604918,
+        "cosine": 0.0008911173208616674,
+        "overlap_left": 0.013796869665384293,
+        "overlap_right": 0.00429882574826479,
+        "energy_col": 0.005280352233593721,
+        "energy_row": 0.003923679603836719
+      },
+      "model.layers.11.mlp.gate_proj.weight": {
+        "dw_fro2": 1859.26806640625,
+        "resid_fro2": 1859.521240234375,
+        "undone": -6.808195512730819e-05,
+        "cosine": 0.0004774440312758088,
+        "overlap_left": 0.0016948252450674772,
+        "overlap_right": 0.003872065804898739,
+        "energy_col": 0.0015446414197665254,
+        "energy_row": 0.003922049012518709
+      },
+      "model.layers.11.mlp.up_proj.weight": {
+        "dw_fro2": 1654.0068359375,
+        "resid_fro2": 1654.352294921875,
+        "undone": -0.0001044254898012742,
+        "cosine": 0.0002633916155900806,
+        "overlap_left": 0.0016925042727962136,
+        "overlap_right": 0.004275290295481682,
+        "energy_col": 0.0016574793998896204,
+        "energy_row": 0.003959454601378607
+      },
+      "model.layers.11.mlp.down_proj.weight": {
+        "dw_fro2": 1617.896484375,
+        "resid_fro2": 1618.193115234375,
+        "undone": -9.16675656161825e-05,
+        "cosine": 0.0007498922059312463,
+        "overlap_left": 0.010209169238805771,
+        "overlap_right": 0.003750545671209693,
+        "energy_col": 0.004611697316065692,
+        "energy_row": 0.0015508969962161063
+      },
+      "model.layers.12.self_attn.q_proj.weight": {
+        "dw_fro2": 495.65643310546875,
+        "resid_fro2": 495.7171325683594,
+        "undone": -6.122951362486084e-05,
+        "cosine": 0.0004700615245383233,
+        "overlap_left": 0.018708545714616776,
+        "overlap_right": 0.004242219962179661,
+        "energy_col": 0.008773357935175386,
+        "energy_row": 0.003986355967397441
+      },
+      "model.layers.12.self_attn.k_proj.weight": {
+        "dw_fro2": 498.611572265625,
+        "resid_fro2": 498.671630859375,
+        "undone": -6.0224018715304695e-05,
+        "cosine": 0.0007867869571782649,
+        "overlap_left": 0.038623444736003876,
+        "overlap_right": 0.006204265169799328,
+        "energy_col": 0.011651697884947116,
+        "energy_row": 0.004286735416535075
+      },
+      "model.layers.12.self_attn.v_proj.weight": {
+        "dw_fro2": 399.2790222167969,
+        "resid_fro2": 399.45074462890625,
+        "undone": -0.0002150174976374153,
+        "cosine": 0.0010437044547870755,
+        "overlap_left": 0.007536059245467186,
+        "overlap_right": 0.0041556269861757755,
+        "energy_col": 0.005275141613626245,
+        "energy_row": 0.003950673841056439
+      },
+      "model.layers.12.self_attn.o_proj.weight": {
+        "dw_fro2": 411.0247802734375,
+        "resid_fro2": 411.15692138671875,
+        "undone": -0.00016073300291985504,
+        "cosine": 0.0011360239004716277,
+        "overlap_left": 0.0102517856284976,
+        "overlap_right": 0.004470757208764553,
+        "energy_col": 0.0050304058750963365,
+        "energy_row": 0.003966278264645698
+      },
+      "model.layers.12.mlp.gate_proj.weight": {
+        "dw_fro2": 1866.6947021484375,
+        "resid_fro2": 1866.96826171875,
+        "undone": -7.327110007859794e-05,
+        "cosine": 0.00036326891859062016,
+        "overlap_left": 0.0017384730745106936,
+        "overlap_right": 0.0052816420793533325,
+        "energy_col": 0.0015388338969709121,
+        "energy_row": 0.003933015234048108
+      },
+      "model.layers.12.mlp.up_proj.weight": {
+        "dw_fro2": 1691.1763916015625,
+        "resid_fro2": 1691.494873046875,
+        "undone": -9.415530344480949e-05,
+        "cosine": 0.0006966901710256934,
+        "overlap_left": 0.0017774521838873625,
+        "overlap_right": 0.004907202906906605,
+        "energy_col": 0.0016382497640412593,
+        "energy_row": 0.003946968097100667
+      },
+      "model.layers.12.mlp.down_proj.weight": {
+        "dw_fro2": 1632.0823974609375,
+        "resid_fro2": 1632.3245849609375,
+        "undone": -7.41931033594323e-05,
+        "cosine": 0.000934409152250737,
+        "overlap_left": 0.012335022911429405,
+        "overlap_right": 0.0027339691296219826,
+        "energy_col": 0.004795986721765317,
+        "energy_row": 0.0015289018860500498
+      },
+      "model.layers.13.self_attn.q_proj.weight": {
+        "dw_fro2": 452.693603515625,
+        "resid_fro2": 452.77899169921875,
+        "undone": -9.430678584587682e-05,
+        "cosine": -1.9224948118790053e-05,
+        "overlap_left": 0.027462465688586235,
+        "overlap_right": 0.004530024714767933,
+        "energy_col": 0.01148618037080561,
+        "energy_row": 0.004171239115445578
+      },
+      "model.layers.13.self_attn.k_proj.weight": {
+        "dw_fro2": 446.944580078125,
+        "resid_fro2": 447.02105712890625,
+        "undone": -8.555174730529025e-05,
+        "cosine": 0.0006451715598814189,
+        "overlap_left": 0.06619558483362198,
+        "overlap_right": 0.0056160083040595055,
+        "energy_col": 0.022120220709734333,
+        "energy_row": 0.004040204245183497
+      },
+      "model.layers.13.self_attn.v_proj.weight": {
+        "dw_fro2": 407.2983093261719,
+        "resid_fro2": 407.46734619140625,
+        "undone": -0.00020748837718076452,
+        "cosine": 0.0009460221626795828,
+        "overlap_left": 0.008842664770781994,
+        "overlap_right": 0.0037905899807810783,
+        "energy_col": 0.005265184468773524,
+        "energy_row": 0.003969315868622068
+      },
+      "model.layers.13.self_attn.o_proj.weight": {
+        "dw_fro2": 435.4462585449219,
+        "resid_fro2": 435.5865478515625,
+        "undone": -0.00016107384818275783,
+        "cosine": 0.0011704425560310483,
+        "overlap_left": 0.009749626740813255,
+        "overlap_right": 0.003711909055709839,
+        "energy_col": 0.005011913136043269,
+        "energy_row": 0.0039605709739350525
+      },
+      "model.layers.13.mlp.gate_proj.weight": {
+        "dw_fro2": 1859.16748046875,
+        "resid_fro2": 1859.5087890625,
+        "undone": -9.178649430308106e-05,
+        "cosine": 0.0001951463200384751,
+        "overlap_left": 0.001871500164270401,
+        "overlap_right": 0.005280628334730864,
+        "energy_col": 0.001548539086147351,
+        "energy_row": 0.003994375110798868
+      },
+      "model.layers.13.mlp.up_proj.weight": {
+        "dw_fro2": 1645.0546875,
+        "resid_fro2": 1645.45166015625,
+        "undone": -0.00012064909255471434,
+        "cosine": 0.00038030953146517277,
+        "overlap_left": 0.0018577100709080696,
+        "overlap_right": 0.004733208566904068,
+        "energy_col": 0.0016439789929541429,
+        "energy_row": 0.0039027145656689737
+      },
+      "model.layers.13.mlp.down_proj.weight": {
+        "dw_fro2": 1588.564697265625,
+        "resid_fro2": 1588.8975830078125,
+        "undone": -0.00010477014421583775,
+        "cosine": 0.0010564288822934031,
+        "overlap_left": 0.011336884461343288,
+        "overlap_right": 0.0024696728214621544,
+        "energy_col": 0.004721994348935669,
+        "energy_row": 0.0015316421329867502
+      },
+      "model.layers.14.self_attn.q_proj.weight": {
+        "dw_fro2": 572.3551635742188,
+        "resid_fro2": 572.4968872070312,
+        "undone": -0.000123799757300036,
+        "cosine": -0.00020257150754332542,
+        "overlap_left": 0.047327324748039246,
+        "overlap_right": 0.004643903113901615,
+        "energy_col": 0.026611094045972117,
+        "energy_row": 0.004110556237494624
+      },
+      "model.layers.14.self_attn.k_proj.weight": {
+        "dw_fro2": 556.5189208984375,
+        "resid_fro2": 556.611083984375,
+        "undone": -8.279976393765764e-05,
+        "cosine": 0.00033368091681040823,
+        "overlap_left": 0.018845193088054657,
+        "overlap_right": 0.004758330062031746,
+        "energy_col": 0.007504740140004295,
+        "energy_row": 0.004093277768187474
+      },
+      "model.layers.14.self_attn.v_proj.weight": {
+        "dw_fro2": 413.28289794921875,
+        "resid_fro2": 413.48431396484375,
+        "undone": -0.00024364845758495512,
+        "cosine": 0.0013964452082291245,
+        "overlap_left": 0.00705697201192379,
+        "overlap_right": 0.004176764748990536,
+        "energy_col": 0.004970025650447105,
+        "energy_row": 0.0039040278215085687
+      },
+      "model.layers.14.self_attn.o_proj.weight": {
+        "dw_fro2": 418.7357177734375,
+        "resid_fro2": 418.8766784667969,
+        "undone": -0.0001683028534842368,
+        "cosine": 0.0007869399269111454,
+        "overlap_left": 0.010351546108722687,
+        "overlap_right": 0.004457955714315176,
+        "energy_col": 0.005076535412675864,
+        "energy_row": 0.003955272239928892
+      },
+      "model.layers.14.mlp.gate_proj.weight": {
+        "dw_fro2": 1855.0030517578125,
+        "resid_fro2": 1855.358642578125,
+        "undone": -9.584183178401595e-05,
+        "cosine": 0.0005671334220096469,
+        "overlap_left": 0.001969653647392988,
+        "overlap_right": 0.004403663799166679,
+        "energy_col": 0.0015395865341778217,
+        "energy_row": 0.003972221790370412
+      },
+      "model.layers.14.mlp.up_proj.weight": {
+        "dw_fro2": 1654.8486328125,
+        "resid_fro2": 1655.3165283203125,
+        "undone": -0.0001413610978555635,
+        "cosine": 6.981519254622981e-05,
+        "overlap_left": 0.0019378524739295244,
+        "overlap_right": 0.005475835409015417,
+        "energy_col": 0.0016172296326324898,
+        "energy_row": 0.003954107506941309
+      },
+      "model.layers.14.mlp.down_proj.weight": {
+        "dw_fro2": 1573.66259765625,
+        "resid_fro2": 1574.0035400390625,
+        "undone": -0.00010832179609998605,
+        "cosine": 0.0008206589263863862,
+        "overlap_left": 0.015175962820649147,
+        "overlap_right": 0.0032324790954589844,
+        "energy_col": 0.004888382449146115,
+        "energy_row": 0.001545715430036387
+      },
+      "model.layers.15.self_attn.q_proj.weight": {
+        "dw_fro2": 496.9273681640625,
+        "resid_fro2": 497.0265197753906,
+        "undone": -9.975971566311692e-05,
+        "cosine": 0.0006611542194150388,
+        "overlap_left": 0.04698450490832329,
+        "overlap_right": 0.0052355313673615456,
+        "energy_col": 0.021718313164836942,
+        "energy_row": 0.004217326169159893
+      },
+      "model.layers.15.self_attn.k_proj.weight": {
+        "dw_fro2": 504.943603515625,
+        "resid_fro2": 505.08319091796875,
+        "undone": -0.00013821123365564958,
+        "cosine": -0.00030264785164035857,
+        "overlap_left": 0.11227003484964371,
+        "overlap_right": 0.004144953563809395,
+        "energy_col": 0.037067028075439656,
+        "energy_row": 0.004069331884875805
+      },
+      "model.layers.15.self_attn.v_proj.weight": {
+        "dw_fro2": 377.43743896484375,
+        "resid_fro2": 377.63201904296875,
+        "undone": -0.0002577314629748084,
+        "cosine": 0.001406481838785112,
+        "overlap_left": 0.0076338741928339005,
+        "overlap_right": 0.004073972813785076,
+        "energy_col": 0.0053034559002479815,
+        "energy_row": 0.003983793730751536
+      },
+      "model.layers.15.self_attn.o_proj.weight": {
+        "dw_fro2": 412.6152038574219,
+        "resid_fro2": 412.7474670410156,
+        "undone": -0.00016026140683211842,
+        "cosine": 0.0016960279317572713,
+        "overlap_left": 0.012799444608390331,
+        "overlap_right": 0.004565369337797165,
+        "energy_col": 0.005367705792837953,
+        "energy_row": 0.003941380775225906
+      },
+      "model.layers.15.mlp.gate_proj.weight": {
+        "dw_fro2": 1881.048583984375,
+        "resid_fro2": 1881.40673828125,
+        "undone": -9.519617230435706e-05,
+        "cosine": 0.00044787052320316434,
+        "overlap_left": 0.0016706368187442422,
+        "overlap_right": 0.004709989298135042,
+        "energy_col": 0.0015175342259345665,
+        "energy_row": 0.003984635086277666
+      },
+      "model.layers.15.mlp.up_proj.weight": {
+        "dw_fro2": 1674.1080322265625,
+        "resid_fro2": 1674.4967041015625,
+        "undone": -0.0001160765347831827,
+        "cosine": 0.00047192780766636133,
+        "overlap_left": 0.0017322067869827151,
+        "overlap_right": 0.004416645970195532,
+        "energy_col": 0.0016295826710680601,
+        "energy_row": 0.00394928647616031
+      },
+      "model.layers.15.mlp.down_proj.weight": {
+        "dw_fro2": 1589.55908203125,
+        "resid_fro2": 1589.832763671875,
+        "undone": -8.608357640760289e-05,
+        "cosine": 0.001620645634829998,
+        "overlap_left": 0.01268436387181282,
+        "overlap_right": 0.002971973270177841,
+        "energy_col": 0.004790413922970544,
+        "energy_row": 0.001533526897245422
+      },
+      "model.layers.16.self_attn.q_proj.weight": {
+        "dw_fro2": 576.84814453125,
+        "resid_fro2": 577.0277099609375,
+        "undone": -0.00015563147724440007,
+        "cosine": -0.0025943212676793337,
+        "overlap_left": 0.03817985579371452,
+        "overlap_right": 0.004154819063842297,
+        "energy_col": 0.017354405528257087,
+        "energy_row": 0.004075145628198047
+      },
+      "model.layers.16.self_attn.k_proj.weight": {
+        "dw_fro2": 564.4075927734375,
+        "resid_fro2": 564.4970703125,
+        "undone": -7.92636334019381e-05,
+        "cosine": 0.001142888329923153,
+        "overlap_left": 0.028149224817752838,
+        "overlap_right": 0.007127684541046619,
+        "energy_col": 0.008247444998266512,
+        "energy_row": 0.004107738446597228
+      },
+      "model.layers.16.self_attn.v_proj.weight": {
+        "dw_fro2": 400.4162902832031,
+        "resid_fro2": 400.62945556640625,
+        "undone": -0.0002661441677087595,
+        "cosine": 0.0012315079802647233,
+        "overlap_left": 0.0057065049186348915,
+        "overlap_right": 0.00519711896777153,
+        "energy_col": 0.00504815678354764,
+        "energy_row": 0.003958730915666915
+      },
+      "model.layers.16.self_attn.o_proj.weight": {
+        "dw_fro2": 410.16461181640625,
+        "resid_fro2": 410.331298828125,
+        "undone": -0.00020317462227592564,
+        "cosine": 0.0014617996057495475,
+        "overlap_left": 0.010366681963205338,
+        "overlap_right": 0.003343307413160801,
+        "energy_col": 0.005091705859196025,
+        "energy_row": 0.003932410297215667
+      },
+      "model.layers.16.mlp.gate_proj.weight": {
+        "dw_fro2": 1881.527587890625,
+        "resid_fro2": 1881.82421875,
+        "undone": -7.882402865755367e-05,
+        "cosine": 0.00041753106052055955,
+        "overlap_left": 0.0015427228063344955,
+        "overlap_right": 0.005277210846543312,
+        "energy_col": 0.0015295685348903174,
+        "energy_row": 0.003993003438906764
+      },
+      "model.layers.16.mlp.up_proj.weight": {
+        "dw_fro2": 1687.0775146484375,
+        "resid_fro2": 1687.54150390625,
+        "undone": -0.00013750327295469766,
+        "cosine": 0.0004310105287004262,
+        "overlap_left": 0.0015365401050075889,
+        "overlap_right": 0.005154476035386324,
+        "energy_col": 0.0016359375754086002,
+        "energy_row": 0.003932753522673754
+      },
+      "model.layers.16.mlp.down_proj.weight": {
+        "dw_fro2": 1596.2852783203125,
+        "resid_fro2": 1596.6234130859375,
+        "undone": -0.00010590740442117941,
+        "cosine": 0.002456033369526267,
+        "overlap_left": 0.014084243215620518,
+        "overlap_right": 0.003224253421649337,
+        "energy_col": 0.004977160917482752,
+        "energy_row": 0.001562932810706146
+      },
+      "model.layers.17.self_attn.q_proj.weight": {
+        "dw_fro2": 588.4613037109375,
+        "resid_fro2": 588.6270751953125,
+        "undone": -0.00014084172602402134,
+        "cosine": 0.0004957164637744427,
+        "overlap_left": 0.043445274233818054,
+        "overlap_right": 0.004865569993853569,
+        "energy_col": 0.017494890173575278,
+        "energy_row": 0.00423361111903416
+      },
+      "model.layers.17.self_attn.k_proj.weight": {
+        "dw_fro2": 572.2742919921875,
+        "resid_fro2": 572.398681640625,
+        "undone": -0.00010867418960902597,
+        "cosine": 4.730536602437496e-06,
+        "overlap_left": 0.018031451851129532,
+        "overlap_right": 0.0061810254119336605,
+        "energy_col": 0.00708353796396215,
+        "energy_row": 0.00410758922419797
+      },
+      "model.layers.17.self_attn.v_proj.weight": {
+        "dw_fro2": 413.4471435546875,
+        "resid_fro2": 413.6687316894531,
+        "undone": -0.0002679404803980212,
+        "cosine": 0.0021095804404467344,
+        "overlap_left": 0.0063080573454499245,
+        "overlap_right": 0.0040476443246006966,
+        "energy_col": 0.005000645259877666,
+        "energy_row": 0.003951606355712455
+      },
+      "model.layers.17.self_attn.o_proj.weight": {
+        "dw_fro2": 425.24456787109375,
+        "resid_fro2": 425.40692138671875,
+        "undone": -0.00019087606834800042,
+        "cosine": 0.0017416866030544043,
+        "overlap_left": 0.011368443258106709,
+        "overlap_right": 0.004219693597406149,
+        "energy_col": 0.0053457054912750546,
+        "energy_row": 0.0039062157996023372
+      },
+      "model.layers.17.mlp.gate_proj.weight": {
+        "dw_fro2": 1846.393798828125,
+        "resid_fro2": 1846.8016357421875,
+        "undone": -0.00011043537834476425,
+        "cosine": 0.00042480023694224656,
+        "overlap_left": 0.001673439284786582,
+        "overlap_right": 0.004993371665477753,
+        "energy_col": 0.001505408165548897,
+        "energy_row": 0.003944671365701908
+      },
+      "model.layers.17.mlp.up_proj.weight": {
+        "dw_fro2": 1647.452880859375,
+        "resid_fro2": 1647.89501953125,
+        "undone": -0.0001341795616782715,
+        "cosine": 0.0005982483271509409,
+        "overlap_left": 0.0019258889369666576,
+        "overlap_right": 0.004226028919219971,
+        "energy_col": 0.001600415036345391,
+        "energy_row": 0.003955940892086461
+      },
+      "model.layers.17.mlp.down_proj.weight": {
+        "dw_fro2": 1541.4658203125,
+        "resid_fro2": 1541.8623046875,
+        "undone": -0.00012859801296394302,
+        "cosine": 0.0017752308631315827,
+        "overlap_left": 0.014862040057778358,
+        "overlap_right": 0.004550343845039606,
+        "energy_col": 0.004837255986606575,
+        "energy_row": 0.0015744256168468845
+      },
+      "model.layers.18.self_attn.q_proj.weight": {
+        "dw_fro2": 552.0809326171875,
+        "resid_fro2": 552.197265625,
+        "undone": -0.0001053531042651823,
+        "cosine": 8.375729521503672e-05,
+        "overlap_left": 0.03565457463264465,
+        "overlap_right": 0.004627977963536978,
+        "energy_col": 0.013510506126169034,
+        "energy_row": 0.0040014052300290075
+      },
+      "model.layers.18.self_attn.k_proj.weight": {
+        "dw_fro2": 531.171875,
+        "resid_fro2": 531.260498046875,
+        "undone": -8.341871509931487e-05,
+        "cosine": 0.0007357121794484556,
+        "overlap_left": 0.02055472508072853,
+        "overlap_right": 0.007945884019136429,
+        "energy_col": 0.007720321563258384,
+        "energy_row": 0.004307092710669768
+      },
+      "model.layers.18.self_attn.v_proj.weight": {
+        "dw_fro2": 423.22369384765625,
+        "resid_fro2": 423.44842529296875,
+        "undone": -0.00026546436723928757,
+        "cosine": 0.0015654772287234664,
+        "overlap_left": 0.009529134258627892,
+        "overlap_right": 0.004229574464261532,
+        "energy_col": 0.005012691383066894,
+        "energy_row": 0.003981818599631646
+      },
+      "model.layers.18.self_attn.o_proj.weight": {
+        "dw_fro2": 439.8802490234375,
+        "resid_fro2": 439.99835205078125,
+        "undone": -0.00013423551219649,
+        "cosine": 0.0012772256741300225,
+        "overlap_left": 0.009663714095950127,
+        "overlap_right": 0.00431657861918211,
+        "energy_col": 0.0052373650842556085,
+        "energy_row": 0.003958705526559047
+      },
+      "model.layers.18.mlp.gate_proj.weight": {
+        "dw_fro2": 1846.905029296875,
+        "resid_fro2": 1847.154541015625,
+        "undone": -6.754632433092489e-05,
+        "cosine": 0.0004052830918226391,
+        "overlap_left": 0.0015729127917438745,
+        "overlap_right": 0.004882245324552059,
+        "energy_col": 0.0014836473199231505,
+        "energy_row": 0.003943503559950313
+      },
+      "model.layers.18.mlp.up_proj.weight": {
+        "dw_fro2": 1638.5008544921875,
+        "resid_fro2": 1638.85595703125,
+        "undone": -0.00010835615384596764,
+        "cosine": 0.0005105290911160409,
+        "overlap_left": 0.0018602004274725914,
+        "overlap_right": 0.0042091719806194305,
+        "energy_col": 0.001603313106966095,
+        "energy_row": 0.0039430893981486
+      },
+      "model.layers.18.mlp.down_proj.weight": {
+        "dw_fro2": 1543.0860595703125,
+        "resid_fro2": 1543.409912109375,
+        "undone": -0.00010493113680798416,
+        "cosine": 0.0008609066135250032,
+        "overlap_left": 0.011763468384742737,
+        "overlap_right": 0.003931427840143442,
+        "energy_col": 0.004673542954428069,
+        "energy_row": 0.0015528063763308817
+      },
+      "model.layers.19.self_attn.q_proj.weight": {
+        "dw_fro2": 541.0823974609375,
+        "resid_fro2": 541.1780395507812,
+        "undone": -8.837643233827741e-05,
+        "cosine": -0.0009071805397979915,
+        "overlap_left": 0.03365987539291382,
+        "overlap_right": 0.004293099977076054,
+        "energy_col": 0.012047574770498767,
+        "energy_row": 0.003936847972931815
+      },
+      "model.layers.19.self_attn.k_proj.weight": {
+        "dw_fro2": 498.87249755859375,
+        "resid_fro2": 498.9442443847656,
+        "undone": -7.19063960108457e-05,
+        "cosine": 0.0008773955632932484,
+        "overlap_left": 0.08971305191516876,
+        "overlap_right": 0.003656192682683468,
+        "energy_col": 0.014650854673875795,
+        "energy_row": 0.004003332668534649
+      },
+      "model.layers.19.self_attn.v_proj.weight": {
+        "dw_fro2": 423.634521484375,
+        "resid_fro2": 423.80902099609375,
+        "undone": -0.0002059340504896312,
+        "cosine": 0.0011166759068146348,
+        "overlap_left": 0.011621680110692978,
+        "overlap_right": 0.0038061870727688074,
+        "energy_col": 0.005016761193693317,
+        "energy_row": 0.0039546518936573564
+      },
+      "model.layers.19.self_attn.o_proj.weight": {
+        "dw_fro2": 463.13897705078125,
+        "resid_fro2": 463.2799377441406,
+        "undone": -0.0001521681139984299,
+        "cosine": 0.0008049292955547571,
+        "overlap_left": 0.012399330735206604,
+        "overlap_right": 0.003991414327174425,
+        "energy_col": 0.005166698619240284,
+        "energy_row": 0.003941520728132546
+      },
+      "model.layers.19.mlp.gate_proj.weight": {
+        "dw_fro2": 1865.6533203125,
+        "resid_fro2": 1865.86865234375,
+        "undone": -5.770788600090171e-05,
+        "cosine": 0.0003204659733455628,
+        "overlap_left": 0.001392486970871687,
+        "overlap_right": 0.004328575916588306,
+        "energy_col": 0.0014498026972933828,
+        "energy_row": 0.003921149457383002
+      },
+      "model.layers.19.mlp.up_proj.weight": {
+        "dw_fro2": 1647.201904296875,
+        "resid_fro2": 1647.479736328125,
+        "undone": -8.43309845912632e-05,
+        "cosine": 0.0005052833585068583,
+        "overlap_left": 0.0015654296148568392,
+        "overlap_right": 0.004011443350464106,
+        "energy_col": 0.001593227562852947,
+        "energy_row": 0.003960002963936683
+      },
+      "model.layers.19.mlp.down_proj.weight": {
+        "dw_fro2": 1581.744140625,
+        "resid_fro2": 1582.006591796875,
+        "undone": -8.295914592748588e-05,
+        "cosine": 0.0004457847971934825,
+        "overlap_left": 0.010506492108106613,
+        "overlap_right": 0.0032317382283508778,
+        "energy_col": 0.004624130812551784,
+        "energy_row": 0.001525867375294498
+      },
+      "model.layers.20.self_attn.q_proj.weight": {
+        "dw_fro2": 553.3582763671875,
+        "resid_fro2": 553.4837646484375,
+        "undone": -0.00011338148627060285,
+        "cosine": 0.000652211019769311,
+        "overlap_left": 0.02802414447069168,
+        "overlap_right": 0.004618159495294094,
+        "energy_col": 0.010216200722858981,
+        "energy_row": 0.004042141602643306
+      },
+      "model.layers.20.self_attn.k_proj.weight": {
+        "dw_fro2": 524.372314453125,
+        "resid_fro2": 524.4563598632812,
+        "undone": -8.013585047250693e-05,
+        "cosine": 3.7940542824799195e-05,
+        "overlap_left": 0.02397528663277626,
+        "overlap_right": 0.007409248501062393,
+        "energy_col": 0.00794556041385278,
+        "energy_row": 0.0041681305358224514
+      },
+      "model.layers.20.self_attn.v_proj.weight": {
+        "dw_fro2": 452.00079345703125,
+        "resid_fro2": 452.18499755859375,
+        "undone": -0.00020374448546900403,
+        "cosine": 0.0012755593052133918,
+        "overlap_left": 0.010551368817687035,
+        "overlap_right": 0.004948124289512634,
+        "energy_col": 0.0050504182251196765,
+        "energy_row": 0.003978111976460726
+      },
+      "model.layers.20.self_attn.o_proj.weight": {
+        "dw_fro2": 482.596923828125,
+        "resid_fro2": 482.755859375,
+        "undone": -0.00016465341516402887,
+        "cosine": 0.0010797983268275857,
+        "overlap_left": 0.008561396971344948,
+        "overlap_right": 0.004371662624180317,
+        "energy_col": 0.005000020235572417,
+        "energy_row": 0.003964095280836862
+      },
+      "model.layers.20.mlp.gate_proj.weight": {
+        "dw_fro2": 1868.724365234375,
+        "resid_fro2": 1868.939697265625,
+        "undone": -5.761305210838508e-05,
+        "cosine": 7.299307617358863e-05,
+        "overlap_left": 0.0018210189882665873,
+        "overlap_right": 0.0035409661941230297,
+        "energy_col": 0.0014766566515923413,
+        "energy_row": 0.0039037863607131683
+      },
+      "model.layers.20.mlp.up_proj.weight": {
+        "dw_fro2": 1655.589599609375,
+        "resid_fro2": 1655.90087890625,
+        "undone": -9.400417436156161e-05,
+        "cosine": 0.00038937560748308897,
+        "overlap_left": 0.0016672848723828793,
+        "overlap_right": 0.004272988997399807,
+        "energy_col": 0.0015460693774658823,
+        "energy_row": 0.003923703225195188
+      },
+      "model.layers.20.mlp.down_proj.weight": {
+        "dw_fro2": 1585.828369140625,
+        "resid_fro2": 1586.113037109375,
+        "undone": -8.974968553721041e-05,
+        "cosine": 0.00043003997416235507,
+        "overlap_left": 0.010419461876153946,
+        "overlap_right": 0.006204626988619566,
+        "energy_col": 0.004617191321123852,
+        "energy_row": 0.001608302850619493
+      },
+      "model.layers.21.self_attn.q_proj.weight": {
+        "dw_fro2": 538.5579833984375,
+        "resid_fro2": 538.6398315429688,
+        "undone": -7.598535119934802e-05,
+        "cosine": 0.0010286875767633319,
+        "overlap_left": 0.014453129842877388,
+        "overlap_right": 0.004450312349945307,
+        "energy_col": 0.007423890781385749,
+        "energy_row": 0.004015314424284549
+      },
+      "model.layers.21.self_attn.k_proj.weight": {
+        "dw_fro2": 509.5297546386719,
+        "resid_fro2": 509.5999755859375,
+        "undone": -6.890522821745293e-05,
+        "cosine": 0.0012274517212063074,
+        "overlap_left": 0.022231902927160263,
+        "overlap_right": 0.006099223159253597,
+        "energy_col": 0.00770427738774724,
+        "energy_row": 0.004113441895199233
+      },
+      "model.layers.21.self_attn.v_proj.weight": {
+        "dw_fro2": 443.14752197265625,
+        "resid_fro2": 443.35736083984375,
+        "undone": -0.00023673158708992226,
+        "cosine": 0.0006721654790453613,
+        "overlap_left": 0.006695121992379427,
+        "overlap_right": 0.004952843300998211,
+        "energy_col": 0.0045378569781210154,
+        "energy_row": 0.003975187868111952
+      },
+      "model.layers.21.self_attn.o_proj.weight": {
+        "dw_fro2": 495.2560119628906,
+        "resid_fro2": 495.4059143066406,
+        "undone": -0.00015132678742646455,
+        "cosine": 0.001114271697588265,
+        "overlap_left": 0.009403901174664497,
+        "overlap_right": 0.003803230356425047,
+        "energy_col": 0.00505926507970614,
+        "energy_row": 0.003923888187338868
+      },
+      "model.layers.21.mlp.gate_proj.weight": {
+        "dw_fro2": 1867.344482421875,
+        "resid_fro2": 1867.54052734375,
+        "undone": -5.2491593945491744e-05,
+        "cosine": 9.227354166796431e-05,
+        "overlap_left": 0.0016945297829806805,
+        "overlap_right": 0.004887697286903858,
+        "energy_col": 0.0014606750034777411,
+        "energy_row": 0.003933088911163719
+      },
+      "model.layers.21.mlp.up_proj.weight": {
+        "dw_fro2": 1643.769775390625,
+        "resid_fro2": 1644.082763671875,
+        "undone": -9.519988395600976e-05,
+        "cosine": 0.00037397630512714386,
+        "overlap_left": 0.0016849806997925043,
+        "overlap_right": 0.004254890605807304,
+        "energy_col": 0.0015738958576016716,
+        "energy_row": 0.00394715176534384
+      },
+      "model.layers.21.mlp.down_proj.weight": {
+        "dw_fro2": 1597.791748046875,
+        "resid_fro2": 1598.076904296875,
+        "undone": -8.923050472575689e-05,
+        "cosine": -0.000274736899882555,
+        "overlap_left": 0.010851051658391953,
+        "overlap_right": 0.004827439785003662,
+        "energy_col": 0.004605059091107035,
+        "energy_row": 0.0015608850183950627
+      },
+      "model.layers.22.self_attn.q_proj.weight": {
+        "dw_fro2": 534.5608520507812,
+        "resid_fro2": 534.682861328125,
+        "undone": -0.00011411452574328074,
+        "cosine": -0.0009895602706819773,
+        "overlap_left": 0.020846350118517876,
+        "overlap_right": 0.004643692634999752,
+        "energy_col": 0.008555327722620229,
+        "energy_row": 0.00403916493472722
+      },
+      "model.layers.22.self_attn.k_proj.weight": {
+        "dw_fro2": 500.8243713378906,
+        "resid_fro2": 500.92138671875,
+        "undone": -9.68510006904566e-05,
+        "cosine": 0.0016628062585368752,
+        "overlap_left": 0.05436424911022186,
+        "overlap_right": 0.007703022100031376,
+        "energy_col": 0.010193188371430819,
+        "energy_row": 0.004220020573988943
+      },
+      "model.layers.22.self_attn.v_proj.weight": {
+        "dw_fro2": 453.05194091796875,
+        "resid_fro2": 453.21124267578125,
+        "undone": -0.00017579414466495358,
+        "cosine": 0.0015297654317691922,
+        "overlap_left": 0.011039316654205322,
+        "overlap_right": 0.00502802012488246,
+        "energy_col": 0.005001937736660935,
+        "energy_row": 0.004020588072069944
+      },
+      "model.layers.22.self_attn.o_proj.weight": {
+        "dw_fro2": 485.2178955078125,
+        "resid_fro2": 485.38909912109375,
+        "undone": -0.0001764037515084027,
+        "cosine": 0.0007968375575728714,
+        "overlap_left": 0.009646469727158546,
+        "overlap_right": 0.003914663568139076,
+        "energy_col": 0.0051703618742146035,
+        "energy_row": 0.003960772480332863
+      },
+      "model.layers.22.mlp.gate_proj.weight": {
+        "dw_fro2": 1858.542236328125,
+        "resid_fro2": 1858.722412109375,
+        "undone": -4.847116497241899e-05,
+        "cosine": 0.0003554334689397365,
+        "overlap_left": 0.0016158231301233172,
+        "overlap_right": 0.004188705235719681,
+        "energy_col": 0.0014591406275348635,
+        "energy_row": 0.003966423762828914
+      },
+      "model.layers.22.mlp.up_proj.weight": {
+        "dw_fro2": 1653.209228515625,
+        "resid_fro2": 1653.474853515625,
+        "undone": -8.033294474407704e-05,
+        "cosine": 0.0006746493163518608,
+        "overlap_left": 0.001781970844604075,
+        "overlap_right": 0.004032462369650602,
+        "energy_col": 0.0015544957451549093,
+        "energy_row": 0.003916527381306629
+      },
+      "model.layers.22.mlp.down_proj.weight": {
+        "dw_fro2": 1623.576171875,
+        "resid_fro2": 1623.8687744140625,
+        "undone": -9.010644589313443e-05,
+        "cosine": -0.00018523106700740755,
+        "overlap_left": 0.011119532398879528,
+        "overlap_right": 0.007120834663510323,
+        "energy_col": 0.004604827863935167,
+        "energy_row": 0.0016462216278784235
+      },
+      "model.layers.23.self_attn.q_proj.weight": {
+        "dw_fro2": 480.45465087890625,
+        "resid_fro2": 480.5534973144531,
+        "undone": -0.00010286231160527848,
+        "cosine": 0.0002909387112595141,
+        "overlap_left": 0.06272416561841965,
+        "overlap_right": 0.004121711943298578,
+        "energy_col": 0.02637675653020306,
+        "energy_row": 0.003938059678040603
+      },
+      "model.layers.23.self_attn.k_proj.weight": {
+        "dw_fro2": 438.5814514160156,
+        "resid_fro2": 438.68756103515625,
+        "undone": -0.00012096179806619922,
+        "cosine": -0.0008868664153851569,
+        "overlap_left": 0.08249624818563461,
+        "overlap_right": 0.005494000855833292,
+        "energy_col": 0.0233799384501355,
+        "energy_row": 0.004134143170582037
+      },
+      "model.layers.23.self_attn.v_proj.weight": {
+        "dw_fro2": 444.9824523925781,
+        "resid_fro2": 445.18243408203125,
+        "undone": -0.0002246821472891014,
+        "cosine": 0.0006908203940838575,
+        "overlap_left": 0.00865450594574213,
+        "overlap_right": 0.004130030982196331,
+        "energy_col": 0.004725863330037991,
+        "energy_row": 0.0039759727711602315
+      },
+      "model.layers.23.self_attn.o_proj.weight": {
+        "dw_fro2": 514.1063842773438,
+        "resid_fro2": 514.3011474609375,
+        "undone": -0.00018940120868449206,
+        "cosine": 0.00037975001032464206,
+        "overlap_left": 0.006601171568036079,
+        "overlap_right": 0.004540707916021347,
+        "energy_col": 0.005085533135795659,
+        "energy_row": 0.0039228862253994036
+      },
+      "model.layers.23.mlp.gate_proj.weight": {
+        "dw_fro2": 1874.1512451171875,
+        "resid_fro2": 1874.30078125,
+        "undone": -3.989356528633081e-05,
+        "cosine": 0.00029606735915876925,
+        "overlap_left": 0.0017962355632334948,
+        "overlap_right": 0.003995267674326897,
+        "energy_col": 0.0014529719654346137,
+        "energy_row": 0.0038982235496966824
+      },
+      "model.layers.23.mlp.up_proj.weight": {
+        "dw_fro2": 1695.58447265625,
+        "resid_fro2": 1695.7979736328125,
+        "undone": -6.29559481224451e-05,
+        "cosine": 0.0004146476276218891,
+        "overlap_left": 0.0012677840422838926,
+        "overlap_right": 0.003835681825876236,
+        "energy_col": 0.0015138632893570932,
+        "energy_row": 0.003940744236703674
+      },
+      "model.layers.23.mlp.down_proj.weight": {
+        "dw_fro2": 1672.21923828125,
+        "resid_fro2": 1672.470458984375,
+        "undone": -7.511313790109497e-05,
+        "cosine": -0.0002510237682145089,
+        "overlap_left": 0.016347365453839302,
+        "overlap_right": 0.005608832463622093,
+        "energy_col": 0.004632557425566582,
+        "energy_row": 0.0016052084002490725
+      },
+      "model.layers.24.self_attn.q_proj.weight": {
+        "dw_fro2": 559.1165771484375,
+        "resid_fro2": 559.1884155273438,
+        "undone": -6.424069187249692e-05,
+        "cosine": 0.0008934045908972621,
+        "overlap_left": 0.040206171572208405,
+        "overlap_right": 0.0048335338942706585,
+        "energy_col": 0.011139337965034038,
+        "energy_row": 0.003920008446394033
+      },
+      "model.layers.24.self_attn.k_proj.weight": {
+        "dw_fro2": 508.28765869140625,
+        "resid_fro2": 508.3741149902344,
+        "undone": -8.504300788580998e-05,
+        "cosine": -0.00010461780038895085,
+        "overlap_left": 0.030461829155683517,
+        "overlap_right": 0.005260869394987822,
+        "energy_col": 0.008329877595002753,
+        "energy_row": 0.004070159599761521
+      },
+      "model.layers.24.self_attn.v_proj.weight": {
+        "dw_fro2": 460.9422912597656,
+        "resid_fro2": 461.1114501953125,
+        "undone": -0.00018347569956222998,
+        "cosine": 0.0007217670208774507,
+        "overlap_left": 0.006661803461611271,
+        "overlap_right": 0.00505621125921607,
+        "energy_col": 0.004616516747674167,
+        "energy_row": 0.003952437615766971
+      },
+      "model.layers.24.self_attn.o_proj.weight": {
+        "dw_fro2": 511.6571044921875,
+        "resid_fro2": 511.82464599609375,
+        "undone": -0.0001637109984053975,
+        "cosine": 0.001128924312070012,
+        "overlap_left": 0.009588660672307014,
+        "overlap_right": 0.003922753967344761,
+        "energy_col": 0.005007377197008466,
+        "energy_row": 0.003934032729521328
+      },
+      "model.layers.24.mlp.gate_proj.weight": {
+        "dw_fro2": 1890.887451171875,
+        "resid_fro2": 1891.0595703125,
+        "undone": -4.551175795386442e-05,
+        "cosine": 0.00024292018497362733,
+        "overlap_left": 0.001743323402479291,
+        "overlap_right": 0.004280068911612034,
+        "energy_col": 0.0014703055752365213,
+        "energy_row": 0.003933531197648183
+      },
+      "model.layers.24.mlp.up_proj.weight": {
+        "dw_fro2": 1737.639404296875,
+        "resid_fro2": 1737.843994140625,
+        "undone": -5.886831913781698e-05,
+        "cosine": 0.00044549425365403295,
+        "overlap_left": 0.0015598827740177512,
+        "overlap_right": 0.004313328303396702,
+        "energy_col": 0.0014960001228859646,
+        "energy_row": 0.003920726026330509
+      },
+      "model.layers.24.mlp.down_proj.weight": {
+        "dw_fro2": 1715.910400390625,
+        "resid_fro2": 1716.162841796875,
+        "undone": -7.355632386252253e-05,
+        "cosine": 0.0001905518292915076,
+        "overlap_left": 0.014039929024875164,
+        "overlap_right": 0.0053326841443777084,
+        "energy_col": 0.0046582517379743435,
+        "energy_row": 0.0015371942978520336
+      },
+      "model.layers.25.self_attn.q_proj.weight": {
+        "dw_fro2": 520.9981079101562,
+        "resid_fro2": 521.1104736328125,
+        "undone": -0.00010783116388868308,
+        "cosine": -0.00175464095082134,
+        "overlap_left": 0.029892602935433388,
+        "overlap_right": 0.004897232633084059,
+        "energy_col": 0.009844777281203107,
+        "energy_row": 0.0040651082812707025
+      },
+      "model.layers.25.self_attn.k_proj.weight": {
+        "dw_fro2": 480.6007080078125,
+        "resid_fro2": 480.7190856933594,
+        "undone": -0.00012314837973947945,
+        "cosine": -0.0017137546092271805,
+        "overlap_left": 0.03307998925447464,
+        "overlap_right": 0.0065382374450564384,
+        "energy_col": 0.008931634963187194,
+        "energy_row": 0.004126667800491024
+      },
+      "model.layers.25.self_attn.v_proj.weight": {
+        "dw_fro2": 470.8402404785156,
+        "resid_fro2": 471.02581787109375,
+        "undone": -0.00019705103166467453,
+        "cosine": 0.0012961538741365075,
+        "overlap_left": 0.010199619457125664,
+        "overlap_right": 0.004800880793482065,
+        "energy_col": 0.005126113803694243,
+        "energy_row": 0.003982605784553942
+      },
+      "model.layers.25.self_attn.o_proj.weight": {
+        "dw_fro2": 502.4755859375,
+        "resid_fro2": 502.6404113769531,
+        "undone": -0.00016399993302496085,
+        "cosine": 0.0009396802634000778,
+        "overlap_left": 0.009136134758591652,
+        "overlap_right": 0.004871132783591747,
+        "energy_col": 0.005309151254287852,
+        "energy_row": 0.00399547839614895
+      },
+      "model.layers.25.mlp.gate_proj.weight": {
+        "dw_fro2": 1898.2125244140625,
+        "resid_fro2": 1898.3826904296875,
+        "undone": -4.4821694082486374e-05,
+        "cosine": 0.0002821764792315662,
+        "overlap_left": 0.001645146170631051,
+        "overlap_right": 0.004407431930303574,
+        "energy_col": 0.001446753881648912,
+        "energy_row": 0.003928906272457571
+      },
+      "model.layers.25.mlp.up_proj.weight": {
+        "dw_fro2": 1760.1796875,
+        "resid_fro2": 1760.39453125,
+        "undone": -6.102706334010222e-05,
+        "cosine": 0.00018213840667158365,
+        "overlap_left": 0.0015843259170651436,
+        "overlap_right": 0.0038184074219316244,
+        "energy_col": 0.0014709916123717282,
+        "energy_row": 0.003929051867270132
+      },
+      "model.layers.25.mlp.down_proj.weight": {
+        "dw_fro2": 1747.9990234375,
+        "resid_fro2": 1748.232666015625,
+        "undone": -6.682920533118697e-05,
+        "cosine": 0.00013512368605006486,
+        "overlap_left": 0.018195781856775284,
+        "overlap_right": 0.002119921613484621,
+        "energy_col": 0.004642169455686217,
+        "energy_row": 0.0014905950168555592
+      },
+      "model.layers.26.self_attn.q_proj.weight": {
+        "dw_fro2": 524.5419921875,
+        "resid_fro2": 524.6456909179688,
+        "undone": -9.884204445897993e-05,
+        "cosine": -0.0009707338758744299,
+        "overlap_left": 0.01680712401866913,
+        "overlap_right": 0.003987748175859451,
+        "energy_col": 0.007797735139914658,
+        "energy_row": 0.003984910469350122
+      },
+      "model.layers.26.self_attn.k_proj.weight": {
+        "dw_fro2": 490.98712158203125,
+        "resid_fro2": 491.09869384765625,
+        "undone": -0.000113613904520804,
+        "cosine": -0.0016127553535625339,
+        "overlap_left": 0.038622718304395676,
+        "overlap_right": 0.006545513868331909,
+        "energy_col": 0.00852854270204876,
+        "energy_row": 0.004108630436637817
+      },
+      "model.layers.26.self_attn.v_proj.weight": {
+        "dw_fro2": 483.7794189453125,
+        "resid_fro2": 483.99566650390625,
+        "undone": -0.00022347312645676354,
+        "cosine": 0.001294750371016562,
+        "overlap_left": 0.006483023054897785,
+        "overlap_right": 0.004279653541743755,
+        "energy_col": 0.004586967450968567,
+        "energy_row": 0.003961556789775028
+      },
+      "model.layers.26.self_attn.o_proj.weight": {
+        "dw_fro2": 531.834716796875,
+        "resid_fro2": 532.021240234375,
+        "undone": -0.00017534309085598387,
+        "cosine": 0.00079412164632231,
+        "overlap_left": 0.012469768524169922,
+        "overlap_right": 0.004873641766607761,
+        "energy_col": 0.005034311385217098,
+        "energy_row": 0.003962948495337164
+      },
+      "model.layers.26.mlp.gate_proj.weight": {
+        "dw_fro2": 1898.749755859375,
+        "resid_fro2": 1898.921875,
+        "undone": -4.532330805506746e-05,
+        "cosine": 0.00021871004719287157,
+        "overlap_left": 0.0017803047085180879,
+        "overlap_right": 0.0038409330882132053,
+        "energy_col": 0.0014443379916356351,
+        "energy_row": 0.003959230350679203
+      },
+      "model.layers.26.mlp.up_proj.weight": {
+        "dw_fro2": 1771.99755859375,
+        "resid_fro2": 1772.189453125,
+        "undone": -5.414492119437675e-05,
+        "cosine": 0.00041776825673878193,
+        "overlap_left": 0.001618263777345419,
+        "overlap_right": 0.004178766161203384,
+        "energy_col": 0.0014535388995291056,
+        "energy_row": 0.003946583428853025
+      },
+      "model.layers.26.mlp.down_proj.weight": {
+        "dw_fro2": 1765.8319091796875,
+        "resid_fro2": 1766.11328125,
+        "undone": -7.966807630732653e-05,
+        "cosine": 0.00021473626838997006,
+        "overlap_left": 0.01792810671031475,
+        "overlap_right": 0.0025997066404670477,
+        "energy_col": 0.004766136474085759,
+        "energy_row": 0.0015057895917721202
+      },
+      "model.layers.27.self_attn.q_proj.weight": {
+        "dw_fro2": 485.94635009765625,
+        "resid_fro2": 486.0086669921875,
+        "undone": -6.411705406872414e-05,
+        "cosine": 0.0019455928122624755,
+        "overlap_left": 0.05327613279223442,
+        "overlap_right": 0.004010009113699198,
+        "energy_col": 0.024481477521573473,
+        "energy_row": 0.003997446098107262
+      },
+      "model.layers.27.self_attn.k_proj.weight": {
+        "dw_fro2": 450.24566650390625,
+        "resid_fro2": 450.30859375,
+        "undone": -6.987857098783579e-05,
+        "cosine": 0.0019996881019324064,
+        "overlap_left": 0.054283350706100464,
+        "overlap_right": 0.005689993500709534,
+        "energy_col": 0.012736807925496403,
+        "energy_row": 0.004076544458913557
+      },
+      "model.layers.27.self_attn.v_proj.weight": {
+        "dw_fro2": 461.691650390625,
+        "resid_fro2": 461.8811950683594,
+        "undone": -0.00020525087194545044,
+        "cosine": 0.0012668399140238762,
+        "overlap_left": 0.007683655247092247,
+        "overlap_right": 0.004203496966511011,
+        "energy_col": 0.00486057054129922,
+        "energy_row": 0.003955153803740861
+      },
+      "model.layers.27.self_attn.o_proj.weight": {
+        "dw_fro2": 518.1236572265625,
+        "resid_fro2": 518.2880859375,
+        "undone": -0.00015866450525758857,
+        "cosine": 0.0003817087272182107,
+        "overlap_left": 0.010330313816666603,
+        "overlap_right": 0.004322578199207783,
+        "energy_col": 0.005711236898832339,
+        "energy_row": 0.003922576854578276
+      },
+      "model.layers.27.mlp.gate_proj.weight": {
+        "dw_fro2": 1887.522705078125,
+        "resid_fro2": 1887.704345703125,
+        "undone": -4.8114985530700594e-05,
+        "cosine": 0.00046533861313946545,
+        "overlap_left": 0.0016120276413857937,
+        "overlap_right": 0.004790851846337318,
+        "energy_col": 0.0014486297764164417,
+        "energy_row": 0.0039025384199965
+      },
+      "model.layers.27.mlp.up_proj.weight": {
+        "dw_fro2": 1758.656494140625,
+        "resid_fro2": 1758.8585205078125,
+        "undone": -5.743605025454457e-05,
+        "cosine": 0.0005306121311150491,
+        "overlap_left": 0.00174911436624825,
+        "overlap_right": 0.005104671232402325,
+        "energy_col": 0.001464912686627407,
+        "energy_row": 0.003968192915047595
+      },
+      "model.layers.27.mlp.down_proj.weight": {
+        "dw_fro2": 1773.236328125,
+        "resid_fro2": 1773.523193359375,
+        "undone": -8.08842083992456e-05,
+        "cosine": 0.0003330803301651031,
+        "overlap_left": 0.025271374732255936,
+        "overlap_right": 0.002194842090830207,
+        "energy_col": 0.004937744994407405,
+        "energy_row": 0.0014778314610578071
+      },
+      "model.layers.28.self_attn.q_proj.weight": {
+        "dw_fro2": 488.4419250488281,
+        "resid_fro2": 488.53765869140625,
+        "undone": -9.799420077172272e-05,
+        "cosine": -0.00013990789011586457,
+        "overlap_left": 0.0231783427298069,
+        "overlap_right": 0.004479013383388519,
+        "energy_col": 0.008836426247862813,
+        "energy_row": 0.003965184220239402
+      },
+      "model.layers.28.self_attn.k_proj.weight": {
+        "dw_fro2": 445.5754699707031,
+        "resid_fro2": 445.67974853515625,
+        "undone": -0.00011700875730902283,
+        "cosine": 0.0009558950550854206,
+        "overlap_left": 0.049135200679302216,
+        "overlap_right": 0.005959935486316681,
+        "energy_col": 0.010161014299943625,
+        "energy_row": 0.004156728498614134
+      },
+      "model.layers.28.self_attn.v_proj.weight": {
+        "dw_fro2": 471.41119384765625,
+        "resid_fro2": 471.61163330078125,
+        "undone": -0.00021257254180917506,
+        "cosine": 0.0014267961960285902,
+        "overlap_left": 0.00573335075750947,
+        "overlap_right": 0.005084370728582144,
+        "energy_col": 0.004970287256552999,
+        "energy_row": 0.004017581347418128
+      },
+      "model.layers.28.self_attn.o_proj.weight": {
+        "dw_fro2": 532.94189453125,
+        "resid_fro2": 533.134033203125,
+        "undone": -0.00018024606367705864,
+        "cosine": 0.000687452033162117,
+        "overlap_left": 0.01322998572140932,
+        "overlap_right": 0.0037298528477549553,
+        "energy_col": 0.006371099869928261,
+        "energy_row": 0.003922266496463469
+      },
+      "model.layers.28.mlp.gate_proj.weight": {
+        "dw_fro2": 1878.8135986328125,
+        "resid_fro2": 1879.021728515625,
+        "undone": -5.5387112182669895e-05,
+        "cosine": 0.0005798240890726447,
+        "overlap_left": 0.0020293169654905796,
+        "overlap_right": 0.0048399316146969795,
+        "energy_col": 0.0014727631348082978,
+        "energy_row": 0.003910983566887166
+      },
+      "model.layers.28.mlp.up_proj.weight": {
+        "dw_fro2": 1748.3291015625,
+        "resid_fro2": 1748.5703125,
+        "undone": -6.89808967024863e-05,
+        "cosine": 0.0006625734968110919,
+        "overlap_left": 0.0019967597909271717,
+        "overlap_right": 0.006006292533129454,
+        "energy_col": 0.0014576115355886675,
+        "energy_row": 0.00400254751991159
+      },
+      "model.layers.28.mlp.down_proj.weight": {
+        "dw_fro2": 1759.3165283203125,
+        "resid_fro2": 1759.561279296875,
+        "undone": -6.955612050330018e-05,
+        "cosine": 0.0014017054345458746,
+        "overlap_left": 0.02563025802373886,
+        "overlap_right": 0.006975729018449783,
+        "energy_col": 0.005071444165724591,
+        "energy_row": 0.001603568539116635
+      },
+      "model.layers.29.self_attn.q_proj.weight": {
+        "dw_fro2": 545.9593505859375,
+        "resid_fro2": 546.084716796875,
+        "undone": -0.00011480617999137799,
+        "cosine": -0.00015717917995061725,
+        "overlap_left": 0.017621425911784172,
+        "overlap_right": 0.0053423927165567875,
+        "energy_col": 0.008266660945592162,
+        "energy_row": 0.0040090212988309224
+      },
+      "model.layers.29.self_attn.k_proj.weight": {
+        "dw_fro2": 509.6544189453125,
+        "resid_fro2": 509.7386474609375,
+        "undone": -8.262955520010884e-05,
+        "cosine": 0.0012232866138219833,
+        "overlap_left": 0.031197138130664825,
+        "overlap_right": 0.00845281220972538,
+        "energy_col": 0.008995357456751221,
+        "energy_row": 0.004233471692160335
+      },
+      "model.layers.29.self_attn.v_proj.weight": {
+        "dw_fro2": 450.70245361328125,
+        "resid_fro2": 450.90863037109375,
+        "undone": -0.00022870208751690768,
+        "cosine": 0.0015176644083112478,
+        "overlap_left": 0.014229311607778072,
+        "overlap_right": 0.005596940405666828,
+        "energy_col": 0.005355884729701858,
+        "energy_row": 0.004019157801359613
+      },
+      "model.layers.29.self_attn.o_proj.weight": {
+        "dw_fro2": 504.5531921386719,
+        "resid_fro2": 504.7098083496094,
+        "undone": -0.0001551908318293549,
+        "cosine": 0.0018512322567403316,
+        "overlap_left": 0.024352408945560455,
+        "overlap_right": 0.005217703524976969,
+        "energy_col": 0.00672033339555158,
+        "energy_row": 0.004000231594623642
+      },
+      "model.layers.29.mlp.gate_proj.weight": {
+        "dw_fro2": 1832.8447265625,
+        "resid_fro2": 1833.039306640625,
+        "undone": -5.308003217163737e-05,
+        "cosine": 0.0008851523161865771,
+        "overlap_left": 0.002646554261445999,
+        "overlap_right": 0.008565416559576988,
+        "energy_col": 0.0014762177869914372,
+        "energy_row": 0.004053002628380495
+      },
+      "model.layers.29.mlp.up_proj.weight": {
+        "dw_fro2": 1682.353759765625,
+        "resid_fro2": 1682.60791015625,
+        "undone": -7.553131776094624e-05,
+        "cosine": 0.0009225699468515813,
+        "overlap_left": 0.002352008828893304,
+        "overlap_right": 0.010205697268247604,
+        "energy_col": 0.0015110564048695378,
+        "energy_row": 0.004182791692050308
+      },
+      "model.layers.29.mlp.down_proj.weight": {
+        "dw_fro2": 1699.04443359375,
+        "resid_fro2": 1699.297607421875,
+        "undone": -7.450199432490479e-05,
+        "cosine": 0.0021565547212958336,
+        "overlap_left": 0.040222302079200745,
+        "overlap_right": 0.00952919851988554,
+        "energy_col": 0.005510815872490368,
+        "energy_row": 0.001815357606144869
+      },
+      "model.layers.30.self_attn.q_proj.weight": {
+        "dw_fro2": 481.5078125,
+        "resid_fro2": 481.5948486328125,
+        "undone": -9.037465000649725e-05,
+        "cosine": 0.0027323972899466753,
+        "overlap_left": 0.02663862332701683,
+        "overlap_right": 0.006363588850945234,
+        "energy_col": 0.009115792159461044,
+        "energy_row": 0.004144624851169803
+      },
+      "model.layers.30.self_attn.k_proj.weight": {
+        "dw_fro2": 462.10540771484375,
+        "resid_fro2": 462.1923522949219,
+        "undone": -9.406997773853121e-05,
+        "cosine": 0.0015518197324126959,
+        "overlap_left": 0.031872838735580444,
+        "overlap_right": 0.005239065736532211,
+        "energy_col": 0.009737094818016058,
+        "energy_row": 0.0040651909357051486
+      },
+      "model.layers.30.self_attn.v_proj.weight": {
+        "dw_fro2": 456.1668701171875,
+        "resid_fro2": 456.4078369140625,
+        "undone": -0.0002640864547882593,
+        "cosine": 0.002269591437652707,
+        "overlap_left": 0.017969921231269836,
+        "overlap_right": 0.006326825357973576,
+        "energy_col": 0.005438017170695967,
+        "energy_row": 0.004039245172627504
+      },
+      "model.layers.30.self_attn.o_proj.weight": {
+        "dw_fro2": 520.8487548828125,
+        "resid_fro2": 521.0064086914062,
+        "undone": -0.0001513317244277168,
+        "cosine": 0.0025288022588938475,
+        "overlap_left": 0.028706874698400497,
+        "overlap_right": 0.005287909880280495,
+        "energy_col": 0.0070788492375889805,
+        "energy_row": 0.004007238831072893
+      },
+      "model.layers.30.mlp.gate_proj.weight": {
+        "dw_fro2": 1758.04248046875,
+        "resid_fro2": 1758.2928466796875,
+        "undone": -7.120342670052793e-05,
+        "cosine": 0.0010950363939628005,
+        "overlap_left": 0.004243344068527222,
+        "overlap_right": 0.011378733441233635,
+        "energy_col": 0.0015873762755188835,
+        "energy_row": 0.004302892984348437
+      },
+      "model.layers.30.mlp.up_proj.weight": {
+        "dw_fro2": 1586.55322265625,
+        "resid_fro2": 1586.80712890625,
+        "undone": -8.001499370680065e-05,
+        "cosine": 0.0022322917357087135,
+        "overlap_left": 0.0035437019541859627,
+        "overlap_right": 0.013794663362205029,
+        "energy_col": 0.001670827035747513,
+        "energy_row": 0.004826384705245285
+      },
+      "model.layers.30.mlp.down_proj.weight": {
+        "dw_fro2": 1603.346923828125,
+        "resid_fro2": 1603.530517578125,
+        "undone": -5.72516440140447e-05,
+        "cosine": 0.0039907838217914104,
+        "overlap_left": 0.034688159823417664,
+        "overlap_right": 0.008523823693394661,
+        "energy_col": 0.006116710531665253,
+        "energy_row": 0.0019231532133252753
+      },
+      "model.layers.31.self_attn.q_proj.weight": {
+        "dw_fro2": 432.1867980957031,
+        "resid_fro2": 432.5172424316406,
+        "undone": -0.000382220371123676,
+        "cosine": -0.003419160610064864,
+        "overlap_left": 0.06343744695186615,
+        "overlap_right": 0.010637134313583374,
+        "energy_col": 0.024021296370111998,
+        "energy_row": 0.005025413107615456
+      },
+      "model.layers.31.self_attn.k_proj.weight": {
+        "dw_fro2": 390.46234130859375,
+        "resid_fro2": 390.6572265625,
+        "undone": -0.0002495259105219638,
+        "cosine": 0.004125427920371294,
+        "overlap_left": 0.07222659885883331,
+        "overlap_right": 0.010249457322061062,
+        "energy_col": 0.017107074664684592,
+        "energy_row": 0.004511792373797057
+      },
+      "model.layers.31.self_attn.v_proj.weight": {
+        "dw_fro2": 419.12945556640625,
+        "resid_fro2": 419.40478515625,
+        "undone": -0.0003284001929053648,
+        "cosine": 0.001941606984473765,
+        "overlap_left": 0.025438208132982254,
+        "overlap_right": 0.006799681577831507,
+        "energy_col": 0.007474463165738486,
+        "energy_row": 0.0043265394452751465
+      },
+      "model.layers.31.self_attn.o_proj.weight": {
+        "dw_fro2": 461.6885986328125,
+        "resid_fro2": 461.82916259765625,
+        "undone": -0.00015221652429264765,
+        "cosine": 0.002884940942749381,
+        "overlap_left": 0.02662712335586548,
+        "overlap_right": 0.004559837747365236,
+        "energy_col": 0.009460550644037932,
+        "energy_row": 0.00405507964395544
+      },
+      "model.layers.31.mlp.gate_proj.weight": {
+        "dw_fro2": 1675.652099609375,
+        "resid_fro2": 1675.849609375,
+        "undone": -5.893345816709861e-05,
+        "cosine": 0.001106747891753912,
+        "overlap_left": 0.008913546800613403,
+        "overlap_right": 0.010443956591188908,
+        "energy_col": 0.002068632620433597,
+        "energy_row": 0.004942373886878811
+      },
+      "model.layers.31.mlp.up_proj.weight": {
+        "dw_fro2": 1493.867919921875,
+        "resid_fro2": 1494.016845703125,
+        "undone": -4.98444567267331e-05,
+        "cosine": 0.00303219654597342,
+        "overlap_left": 0.011822788044810295,
+        "overlap_right": 0.013541370630264282,
+        "energy_col": 0.0028990298096482642,
+        "energy_row": 0.006596393900651475
+      },
+      "model.layers.31.mlp.down_proj.weight": {
+        "dw_fro2": 1416.511474609375,
+        "resid_fro2": 1416.68798828125,
+        "undone": -6.23038275620047e-05,
+        "cosine": 0.0007421672926284373,
+        "overlap_left": 0.04356525093317032,
+        "overlap_right": 0.008332876488566399,
+        "energy_col": 0.011533399360499798,
+        "energy_row": 0.0023699452991116387
+      }
+    }
+  },
+  "tok_0003997696": {
+    "undone_all": -9.8916444441155e-05,
+    "mean_cosine": 0.0008184062919310366,
+    "mean_overlap_left": 0.019248039895111497,
+    "mean_overlap_right": 0.00521283510793832,
+    "mean_energy_col": 0.007487182522141187,
+    "mean_energy_row": 0.003708655362580068,
+    "matrices": {
+      "model.layers.0.self_attn.q_proj.weight": {
+        "dw_fro2": 83.09562683105469,
+        "resid_fro2": 83.19799041748047,
+        "undone": -0.0006157488961535673,
+        "cosine": 0.0012306661810725927,
+        "overlap_left": 0.06889382004737854,
+        "overlap_right": 0.0038857210893183947,
+        "energy_col": 0.023676529356351873,
+        "energy_row": 0.0039856467044055415
+      },
+      "model.layers.0.self_attn.k_proj.weight": {
+        "dw_fro2": 88.42601013183594,
+        "resid_fro2": 88.6513900756836,
+        "undone": -0.0012735874564053784,
+        "cosine": 0.00110761693213135,
+        "overlap_left": 0.15547369420528412,
+        "overlap_right": 0.004468458704650402,
+        "energy_col": 0.06083632782389634,
+        "energy_row": 0.004006300401529779
+      },
+      "model.layers.0.self_attn.v_proj.weight": {
+        "dw_fro2": 263.06353759765625,
+        "resid_fro2": 263.1556396484375,
+        "undone": -0.0001750413445631427,
+        "cosine": 0.0003052779065910727,
+        "overlap_left": 0.05977249890565872,
+        "overlap_right": 0.005381590686738491,
+        "energy_col": 0.018619031600222085,
+        "energy_row": 0.004145798720537638
+      },
+      "model.layers.0.self_attn.o_proj.weight": {
+        "dw_fro2": 310.26470947265625,
+        "resid_fro2": 310.3442077636719,
+        "undone": -0.00012810544807817514,
+        "cosine": -0.0001155891441158019,
+        "overlap_left": 0.018210671842098236,
+        "overlap_right": 0.004935689270496368,
+        "energy_col": 0.008028968427385968,
+        "energy_row": 0.004047906570032087
+      },
+      "model.layers.0.mlp.gate_proj.weight": {
+        "dw_fro2": 1057.0399169921875,
+        "resid_fro2": 1057.1561279296875,
+        "undone": -5.4968474582084426e-05,
+        "cosine": 0.00011615231051109731,
+        "overlap_left": 0.0020476742647588253,
+        "overlap_right": 0.0041540456004440784,
+        "energy_col": 0.0016161208848802053,
+        "energy_row": 0.003943208220847922
+      },
+      "model.layers.0.mlp.up_proj.weight": {
+        "dw_fro2": 1234.95556640625,
+        "resid_fro2": 1235.07666015625,
+        "undone": -4.9026371868432506e-05,
+        "cosine": 0.00033941533183678985,
+        "overlap_left": 0.0028602788224816322,
+        "overlap_right": 0.004296875558793545,
+        "energy_col": 0.0019690310838029502,
+        "energy_row": 0.003969638803930825
+      },
+      "model.layers.0.mlp.down_proj.weight": {
+        "dw_fro2": 1292.693359375,
+        "resid_fro2": 1292.817138671875,
+        "undone": -4.787536543715554e-05,
+        "cosine": -5.912065535085276e-05,
+        "overlap_left": 0.01956305280327797,
+        "overlap_right": 0.0021226825192570686,
+        "energy_col": 0.0057472337740175775,
+        "energy_row": 0.001497894227306156
+      },
+      "model.layers.1.self_attn.q_proj.weight": {
+        "dw_fro2": 280.964111328125,
+        "resid_fro2": 281.00860595703125,
+        "undone": -7.917891585407233e-05,
+        "cosine": 0.0008489326573908329,
+        "overlap_left": 0.029286392033100128,
+        "overlap_right": 0.004052294883877039,
+        "energy_col": 0.010890456127170066,
+        "energy_row": 0.003993508769004778
+      },
+      "model.layers.1.self_attn.k_proj.weight": {
+        "dw_fro2": 258.10418701171875,
+        "resid_fro2": 258.14666748046875,
+        "undone": -8.228987188774184e-05,
+        "cosine": 0.0005575979594141245,
+        "overlap_left": 0.05351853370666504,
+        "overlap_right": 0.003704346250742674,
+        "energy_col": 0.016579686033486262,
+        "energy_row": 0.0039373695397654975
+      },
+      "model.layers.1.self_attn.v_proj.weight": {
+        "dw_fro2": 398.94244384765625,
+        "resid_fro2": 399.05108642578125,
+        "undone": -0.00013615395434296573,
+        "cosine": -0.00047610022011213005,
+        "overlap_left": 0.02123074233531952,
+        "overlap_right": 0.004193073604255915,
+        "energy_col": 0.007962059619067319,
+        "energy_row": 0.003975145578948431
+      },
+      "model.layers.1.self_attn.o_proj.weight": {
+        "dw_fro2": 411.4300537109375,
+        "resid_fro2": 411.52032470703125,
+        "undone": -0.00010969792347537144,
+        "cosine": 0.00025959566119126976,
+        "overlap_left": 0.014887752942740917,
+        "overlap_right": 0.004503930918872356,
+        "energy_col": 0.00606096074208522,
+        "energy_row": 0.0040427071403617044
+      },
+      "model.layers.1.mlp.gate_proj.weight": {
+        "dw_fro2": 1214.4453125,
+        "resid_fro2": 1214.5673828125,
+        "undone": -5.025637791788995e-05,
+        "cosine": 0.00036468825419433415,
+        "overlap_left": 0.0020018029026687145,
+        "overlap_right": 0.0042061274871230125,
+        "energy_col": 0.0015351203244248818,
+        "energy_row": 0.003928003705696885
+      },
+      "model.layers.1.mlp.up_proj.weight": {
+        "dw_fro2": 1224.43994140625,
+        "resid_fro2": 1224.5826416015625,
+        "undone": -5.8269921228371047e-05,
+        "cosine": 0.0002219668822363019,
+        "overlap_left": 0.0023378287442028522,
+        "overlap_right": 0.004516512155532837,
+        "energy_col": 0.0018259919141773203,
+        "energy_row": 0.003927304298581184
+      },
+      "model.layers.1.mlp.down_proj.weight": {
+        "dw_fro2": 1297.37548828125,
+        "resid_fro2": 1297.4949951171875,
+        "undone": -4.605608980257081e-05,
+        "cosine": 2.7130028684041463e-05,
+        "overlap_left": 0.0202938262373209,
+        "overlap_right": 0.002507883356884122,
+        "energy_col": 0.005247660094466556,
+        "energy_row": 0.0015258285303229176
+      },
+      "model.layers.2.self_attn.q_proj.weight": {
+        "dw_fro2": 324.0694274902344,
+        "resid_fro2": 324.1015625,
+        "undone": -4.95792111894211e-05,
+        "cosine": 0.0015910064103081822,
+        "overlap_left": 0.01680603064596653,
+        "overlap_right": 0.004419256001710892,
+        "energy_col": 0.009150556103728873,
+        "energy_row": 0.004066665074803371
+      },
+      "model.layers.2.self_attn.k_proj.weight": {
+        "dw_fro2": 306.47430419921875,
+        "resid_fro2": 306.5264587402344,
+        "undone": -8.508433109777336e-05,
+        "cosine": 0.000343581399647519,
+        "overlap_left": 0.021031785756349564,
+        "overlap_right": 0.004851302597671747,
+        "energy_col": 0.009771887804890193,
+        "energy_row": 0.003970877743327143
+      },
+      "model.layers.2.self_attn.v_proj.weight": {
+        "dw_fro2": 406.63873291015625,
+        "resid_fro2": 406.7713623046875,
+        "undone": -0.00016306683420941326,
+        "cosine": -0.0005130233475938439,
+        "overlap_left": 0.011526815593242645,
+        "overlap_right": 0.004190453328192234,
+        "energy_col": 0.00635539231615661,
+        "energy_row": 0.004058913648996325
+      },
+      "model.layers.2.self_attn.o_proj.weight": {
+        "dw_fro2": 430.4046325683594,
+        "resid_fro2": 430.48602294921875,
+        "undone": -9.454653515961198e-05,
+        "cosine": 0.001108158496208489,
+        "overlap_left": 0.011115113273262978,
+        "overlap_right": 0.003773887176066637,
+        "energy_col": 0.005627288727251301,
+        "energy_row": 0.003970619830759728
+      },
+      "model.layers.2.mlp.gate_proj.weight": {
+        "dw_fro2": 1332.189453125,
+        "resid_fro2": 1332.318603515625,
+        "undone": -4.847180718980937e-05,
+        "cosine": 0.00032854132587090135,
+        "overlap_left": 0.0017410691361874342,
+        "overlap_right": 0.004028491210192442,
+        "energy_col": 0.0014883424475692312,
+        "energy_row": 0.003915974376576975
+      },
+      "model.layers.2.mlp.up_proj.weight": {
+        "dw_fro2": 1275.224853515625,
+        "resid_fro2": 1275.3778076171875,
+        "undone": -5.996962613230572e-05,
+        "cosine": 0.0003704757255036384,
+        "overlap_left": 0.0015036922413855791,
+        "overlap_right": 0.004091187845915556,
+        "energy_col": 0.0016148445715857785,
+        "energy_row": 0.003928851461311683
+      },
+      "model.layers.2.mlp.down_proj.weight": {
+        "dw_fro2": 1364.324462890625,
+        "resid_fro2": 1364.4716796875,
+        "undone": -5.395081219794484e-05,
+        "cosine": 0.0006226697587408125,
+        "overlap_left": 0.019092705100774765,
+        "overlap_right": 0.008229272440075874,
+        "energy_col": 0.00487167048019576,
+        "energy_row": 0.001780521991096355
+      },
+      "model.layers.3.self_attn.q_proj.weight": {
+        "dw_fro2": 385.21087646484375,
+        "resid_fro2": 385.2803955078125,
+        "undone": -9.023097603400032e-05,
+        "cosine": 0.00021515277330763638,
+        "overlap_left": 0.06270932406187057,
+        "overlap_right": 0.004054212011396885,
+        "energy_col": 0.04468795627521768,
+        "energy_row": 0.0039304996785525
+      },
+      "model.layers.3.self_attn.k_proj.weight": {
+        "dw_fro2": 345.5626525878906,
+        "resid_fro2": 345.639892578125,
+        "undone": -0.0001117535039989459,
+        "cosine": -9.92696950561367e-05,
+        "overlap_left": 0.08890114724636078,
+        "overlap_right": 0.004040434956550598,
+        "energy_col": 0.027478994377747243,
+        "energy_row": 0.003964088967736448
+      },
+      "model.layers.3.self_attn.v_proj.weight": {
+        "dw_fro2": 429.48699951171875,
+        "resid_fro2": 429.64056396484375,
+        "undone": -0.00017876062475408183,
+        "cosine": 0.0002587894559837878,
+        "overlap_left": 0.010468637570738792,
+        "overlap_right": 0.005048064514994621,
+        "energy_col": 0.005936299377621518,
+        "energy_row": 0.004044741802460381
+      },
+      "model.layers.3.self_attn.o_proj.weight": {
+        "dw_fro2": 460.13043212890625,
+        "resid_fro2": 460.23193359375,
+        "undone": -0.00011029032286358209,
+        "cosine": 0.00039424069109372795,
+        "overlap_left": 0.01090160384774208,
+        "overlap_right": 0.004575095605105162,
+        "energy_col": 0.005346669832852199,
+        "energy_row": 0.004031910458171796
+      },
+      "model.layers.3.mlp.gate_proj.weight": {
+        "dw_fro2": 1467.4078369140625,
+        "resid_fro2": 1467.539306640625,
+        "undone": -4.479558398484684e-05,
+        "cosine": 0.0005023212288506329,
+        "overlap_left": 0.0016192819457501173,
+        "overlap_right": 0.004317400977015495,
+        "energy_col": 0.0014833101646867296,
+        "energy_row": 0.003942148100865943
+      },
+      "model.layers.3.mlp.up_proj.weight": {
+        "dw_fro2": 1324.7647705078125,
+        "resid_fro2": 1324.9207763671875,
+        "undone": -5.8878855423882825e-05,
+        "cosine": 0.0003541520272847265,
+        "overlap_left": 0.00189772283192724,
+        "overlap_right": 0.0041759139858186245,
+        "energy_col": 0.0016589020265818676,
+        "energy_row": 0.003951842646832662
+      },
+      "model.layers.3.mlp.down_proj.weight": {
+        "dw_fro2": 1374.6591796875,
+        "resid_fro2": 1374.844970703125,
+        "undone": -6.757483643338169e-05,
+        "cosine": 0.0012442002771422267,
+        "overlap_left": 0.019534528255462646,
+        "overlap_right": 0.011094781570136547,
+        "energy_col": 0.004970153956840155,
+        "energy_row": 0.0019149945852833905
+      },
+      "model.layers.4.self_attn.q_proj.weight": {
+        "dw_fro2": 396.1861572265625,
+        "resid_fro2": 396.2139892578125,
+        "undone": -3.512432471497462e-05,
+        "cosine": 0.001552089350298047,
+        "overlap_left": 0.012760237790644169,
+        "overlap_right": 0.004562556743621826,
+        "energy_col": 0.008221241473343405,
+        "energy_row": 0.003868040914279121
+      },
+      "model.layers.4.self_attn.k_proj.weight": {
+        "dw_fro2": 371.73394775390625,
+        "resid_fro2": 371.78076171875,
+        "undone": -6.29650471140053e-05,
+        "cosine": 0.00025798482238315046,
+        "overlap_left": 0.012857509776949883,
+        "overlap_right": 0.004505094140768051,
+        "energy_col": 0.008041036401182236,
+        "energy_row": 0.003960244920399659
+      },
+      "model.layers.4.self_attn.v_proj.weight": {
+        "dw_fro2": 428.6527099609375,
+        "resid_fro2": 428.79229736328125,
+        "undone": -0.00016280783611510863,
+        "cosine": 0.0010573738254606724,
+        "overlap_left": 0.016329698264598846,
+        "overlap_right": 0.004598146770149469,
+        "energy_col": 0.006328973478886512,
+        "energy_row": 0.004017282051210401
+      },
+      "model.layers.4.self_attn.o_proj.weight": {
+        "dw_fro2": 457.4932861328125,
+        "resid_fro2": 457.56451416015625,
+        "undone": -7.784295126356255e-05,
+        "cosine": 0.0012258465867489576,
+        "overlap_left": 0.012964834459125996,
+        "overlap_right": 0.003794820047914982,
+        "energy_col": 0.00545085922418175,
+        "energy_row": 0.003985934045876431
+      },
+      "model.layers.4.mlp.gate_proj.weight": {
+        "dw_fro2": 1530.28466796875,
+        "resid_fro2": 1530.430908203125,
+        "undone": -4.778089455337309e-05,
+        "cosine": 7.52808409743011e-05,
+        "overlap_left": 0.001756354235112667,
+        "overlap_right": 0.0034168867859989405,
+        "energy_col": 0.0014972469091643552,
+        "energy_row": 0.003919244667217663
+      },
+      "model.layers.4.mlp.up_proj.weight": {
+        "dw_fro2": 1360.79931640625,
+        "resid_fro2": 1360.95458984375,
+        "undone": -5.705066372674317e-05,
+        "cosine": 0.00035800502519123256,
+        "overlap_left": 0.0015138066373765469,
+        "overlap_right": 0.004263624548912048,
+        "energy_col": 0.0016679975760961845,
+        "energy_row": 0.003931566743936938
+      },
+      "model.layers.4.mlp.down_proj.weight": {
+        "dw_fro2": 1395.93896484375,
+        "resid_fro2": 1396.103759765625,
+        "undone": -5.902480791575293e-05,
+        "cosine": 0.0016665169969201088,
+        "overlap_left": 0.01639368385076523,
+        "overlap_right": 0.012945791706442833,
+        "energy_col": 0.005000815727790364,
+        "energy_row": 0.0021119542416128956
+      },
+      "model.layers.5.self_attn.q_proj.weight": {
+        "dw_fro2": 409.4195251464844,
+        "resid_fro2": 409.4551696777344,
+        "undone": -4.352962338272093e-05,
+        "cosine": 0.0006184345111250877,
+        "overlap_left": 0.016436757519841194,
+        "overlap_right": 0.004038929007947445,
+        "energy_col": 0.008278929670101631,
+        "energy_row": 0.003899745629407703
+      },
+      "model.layers.5.self_attn.k_proj.weight": {
+        "dw_fro2": 389.7904968261719,
+        "resid_fro2": 389.83221435546875,
+        "undone": -5.351132657960278e-05,
+        "cosine": 0.00010490428394405171,
+        "overlap_left": 0.05564307048916817,
+        "overlap_right": 0.00387710053473711,
+        "energy_col": 0.011413376858609272,
+        "energy_row": 0.004012256493951336
+      },
+      "model.layers.5.self_attn.v_proj.weight": {
+        "dw_fro2": 418.28570556640625,
+        "resid_fro2": 418.4075622558594,
+        "undone": -0.0001456514221951366,
+        "cosine": 0.0010331773664802313,
+        "overlap_left": 0.010635767132043839,
+        "overlap_right": 0.004793670028448105,
+        "energy_col": 0.0060702162161856525,
+        "energy_row": 0.004038147346061901
+      },
+      "model.layers.5.self_attn.o_proj.weight": {
+        "dw_fro2": 441.184814453125,
+        "resid_fro2": 441.2669677734375,
+        "undone": -9.310100157700063e-05,
+        "cosine": 0.0009353359928354621,
+        "overlap_left": 0.01626591384410858,
+        "overlap_right": 0.004367344081401825,
+        "energy_col": 0.005824286488714195,
+        "energy_row": 0.004053120251351203
+      },
+      "model.layers.5.mlp.gate_proj.weight": {
+        "dw_fro2": 1575.401123046875,
+        "resid_fro2": 1575.5394287109375,
+        "undone": -4.389441732732813e-05,
+        "cosine": 0.0005745881353504956,
+        "overlap_left": 0.0018184019718319178,
+        "overlap_right": 0.003622903022915125,
+        "energy_col": 0.0015226564307585044,
+        "energy_row": 0.003926532968685276
+      },
+      "model.layers.5.mlp.up_proj.weight": {
+        "dw_fro2": 1400.8726806640625,
+        "resid_fro2": 1401.018798828125,
+        "undone": -5.2151189776417084e-05,
+        "cosine": 0.0005608435021713376,
+        "overlap_left": 0.0018519693985581398,
+        "overlap_right": 0.00472636241465807,
+        "energy_col": 0.0016871102691594394,
+        "energy_row": 0.003979144638713539
+      },
+      "model.layers.5.mlp.down_proj.weight": {
+        "dw_fro2": 1420.396728515625,
+        "resid_fro2": 1420.64111328125,
+        "undone": -8.602323906647946e-05,
+        "cosine": 0.0003932805557269603,
+        "overlap_left": 0.020339203998446465,
+        "overlap_right": 0.012431450188159943,
+        "energy_col": 0.005109610290338771,
+        "energy_row": 0.0019193733515442308
+      },
+      "model.layers.6.self_attn.q_proj.weight": {
+        "dw_fro2": 408.34228515625,
+        "resid_fro2": 408.37359619140625,
+        "undone": -3.8338467625465e-05,
+        "cosine": 0.0005408113356679678,
+        "overlap_left": 0.018084071576595306,
+        "overlap_right": 0.004254876635968685,
+        "energy_col": 0.008988380928189852,
+        "energy_row": 0.003995037273290505
+      },
+      "model.layers.6.self_attn.k_proj.weight": {
+        "dw_fro2": 392.54095458984375,
+        "resid_fro2": 392.5728454589844,
+        "undone": -4.062024748430204e-05,
+        "cosine": 0.00083966925740242,
+        "overlap_left": 0.015589104034006596,
+        "overlap_right": 0.0046492572873830795,
+        "energy_col": 0.008537395428920432,
+        "energy_row": 0.003959414529259689
+      },
+      "model.layers.6.self_attn.v_proj.weight": {
+        "dw_fro2": 430.7997741699219,
+        "resid_fro2": 430.989990234375,
+        "undone": -0.00022074648527015128,
+        "cosine": 0.0008368432172574103,
+        "overlap_left": 0.012137848883867264,
+        "overlap_right": 0.005501113831996918,
+        "energy_col": 0.005889688017813547,
+        "energy_row": 0.004087654922127359
+      },
+      "model.layers.6.self_attn.o_proj.weight": {
+        "dw_fro2": 438.1898193359375,
+        "resid_fro2": 438.2844543457031,
+        "undone": -0.00010797820557040261,
+        "cosine": 0.0009595777373760939,
+        "overlap_left": 0.011383775621652603,
+        "overlap_right": 0.003859318094328046,
+        "energy_col": 0.005313999144694011,
+        "energy_row": 0.003991574494289277
+      },
+      "model.layers.6.mlp.gate_proj.weight": {
+        "dw_fro2": 1612.9228515625,
+        "resid_fro2": 1613.055419921875,
+        "undone": -4.109484696179777e-05,
+        "cosine": 0.000274129823083058,
+        "overlap_left": 0.0013709543272852898,
+        "overlap_right": 0.004342240281403065,
+        "energy_col": 0.0015118384031232272,
+        "energy_row": 0.003921653789007606
+      },
+      "model.layers.6.mlp.up_proj.weight": {
+        "dw_fro2": 1431.4573974609375,
+        "resid_fro2": 1431.64697265625,
+        "undone": -6.621535487627561e-05,
+        "cosine": 0.00011800637730630115,
+        "overlap_left": 0.0014541829004883766,
+        "overlap_right": 0.005112188868224621,
+        "energy_col": 0.0016736363113364014,
+        "energy_row": 0.003979069848021136
+      },
+      "model.layers.6.mlp.down_proj.weight": {
+        "dw_fro2": 1468.18115234375,
+        "resid_fro2": 1468.478271484375,
+        "undone": -0.00010118101213296704,
+        "cosine": -0.000757611240260303,
+        "overlap_left": 0.02605082467198372,
+        "overlap_right": 0.011737177148461342,
+        "energy_col": 0.005342802575216132,
+        "energy_row": 0.001920282508434949
+      },
+      "model.layers.7.self_attn.q_proj.weight": {
+        "dw_fro2": 390.6455383300781,
+        "resid_fro2": 390.6533508300781,
+        "undone": -9.999424252171707e-06,
+        "cosine": 0.004571335390210152,
+        "overlap_left": 0.07080675661563873,
+        "overlap_right": 0.0045198481529951096,
+        "energy_col": 0.05830826238589174,
+        "energy_row": 0.004085658596817527
+      },
+      "model.layers.7.self_attn.k_proj.weight": {
+        "dw_fro2": 367.92083740234375,
+        "resid_fro2": 367.97454833984375,
+        "undone": -7.298985533665814e-05,
+        "cosine": -0.0016408443916589022,
+        "overlap_left": 0.11824363470077515,
+        "overlap_right": 0.0044902111403644085,
+        "energy_col": 0.03471989742892146,
+        "energy_row": 0.004084617692349803
+      },
+      "model.layers.7.self_attn.v_proj.weight": {
+        "dw_fro2": 408.1781005859375,
+        "resid_fro2": 408.3233337402344,
+        "undone": -0.00017788832570375668,
+        "cosine": 0.001656712032854557,
+        "overlap_left": 0.011937301605939865,
+        "overlap_right": 0.00603341031819582,
+        "energy_col": 0.006271215835973796,
+        "energy_row": 0.004104328233806947
+      },
+      "model.layers.7.self_attn.o_proj.weight": {
+        "dw_fro2": 437.9486999511719,
+        "resid_fro2": 438.0546875,
+        "undone": -0.000120997204843043,
+        "cosine": 0.0017171716317534447,
+        "overlap_left": 0.014629138633608818,
+        "overlap_right": 0.004624048247933388,
+        "energy_col": 0.005603664938923201,
+        "energy_row": 0.00406504720753053
+      },
+      "model.layers.7.mlp.gate_proj.weight": {
+        "dw_fro2": 1694.6817626953125,
+        "resid_fro2": 1694.83203125,
+        "undone": -4.433434850126261e-05,
+        "cosine": 0.0004591284960042685,
+        "overlap_left": 0.0015054467367008328,
+        "overlap_right": 0.004732981789857149,
+        "energy_col": 0.0015068416128574044,
+        "energy_row": 0.003975558001201916
+      },
+      "model.layers.7.mlp.up_proj.weight": {
+        "dw_fro2": 1459.811279296875,
+        "resid_fro2": 1460.00439453125,
+        "undone": -6.61417166856193e-05,
+        "cosine": 0.0008163520833477378,
+        "overlap_left": 0.0016288511687889695,
+        "overlap_right": 0.004178205505013466,
+        "energy_col": 0.0017096756741117442,
+        "energy_row": 0.003933112794944532
+      },
+      "model.layers.7.mlp.down_proj.weight": {
+        "dw_fro2": 1493.6011962890625,
+        "resid_fro2": 1493.94287109375,
+        "undone": -0.00011437298907801541,
+        "cosine": 0.0003768164024222642,
+        "overlap_left": 0.021485451608896255,
+        "overlap_right": 0.012377060018479824,
+        "energy_col": 0.005029473569747117,
+        "energy_row": 0.001867416175414964
+      },
+      "model.layers.8.self_attn.q_proj.weight": {
+        "dw_fro2": 374.7354736328125,
+        "resid_fro2": 374.7709655761719,
+        "undone": -4.735487499618607e-05,
+        "cosine": 0.0008144263410940766,
+        "overlap_left": 0.02095567248761654,
+        "overlap_right": 0.0043787118047475815,
+        "energy_col": 0.009566516932680052,
+        "energy_row": 0.004044042511840221
+      },
+      "model.layers.8.self_attn.k_proj.weight": {
+        "dw_fro2": 364.28948974609375,
+        "resid_fro2": 364.3251953125,
+        "undone": -4.900593146439647e-05,
+        "cosine": 0.0005651538376696408,
+        "overlap_left": 0.015216456726193428,
+        "overlap_right": 0.006167269311845303,
+        "energy_col": 0.009420958846742383,
+        "energy_row": 0.004145890818978711
+      },
+      "model.layers.8.self_attn.v_proj.weight": {
+        "dw_fro2": 409.1653747558594,
+        "resid_fro2": 409.3257141113281,
+        "undone": -0.00019591546648212166,
+        "cosine": 0.0006250813603401184,
+        "overlap_left": 0.01255557406693697,
+        "overlap_right": 0.004709607921540737,
+        "energy_col": 0.006204028402022714,
+        "energy_row": 0.004016372636020756
+      },
+      "model.layers.8.self_attn.o_proj.weight": {
+        "dw_fro2": 418.0928039550781,
+        "resid_fro2": 418.21661376953125,
+        "undone": -0.00014805403093443026,
+        "cosine": 0.0011888560838997364,
+        "overlap_left": 0.01852952316403389,
+        "overlap_right": 0.004442731849849224,
+        "energy_col": 0.00567367403913777,
+        "energy_row": 0.004006283455589444
+      },
+      "model.layers.8.mlp.gate_proj.weight": {
+        "dw_fro2": 1718.967041015625,
+        "resid_fro2": 1719.122314453125,
+        "undone": -4.5163731331232526e-05,
+        "cosine": 0.0006418480188585818,
+        "overlap_left": 0.001298420480452478,
+        "overlap_right": 0.0033072717487812042,
+        "energy_col": 0.0015303975641428233,
+        "energy_row": 0.0039234600182413044
+      },
+      "model.layers.8.mlp.up_proj.weight": {
+        "dw_fro2": 1545.87548828125,
+        "resid_fro2": 1546.0799560546875,
+        "undone": -6.613113875197918e-05,
+        "cosine": 0.0006857977714389563,
+        "overlap_left": 0.0015073942486196756,
+        "overlap_right": 0.004933769814670086,
+        "energy_col": 0.0016605692439804066,
+        "energy_row": 0.003962638530562519
+      },
+      "model.layers.8.mlp.down_proj.weight": {
+        "dw_fro2": 1535.48388671875,
+        "resid_fro2": 1535.7479248046875,
+        "undone": -8.597509174790297e-05,
+        "cosine": -0.00021123966143932194,
+        "overlap_left": 0.018662795424461365,
+        "overlap_right": 0.008257283829152584,
+        "energy_col": 0.0048826814499235375,
+        "energy_row": 0.0016832595089537983
+      },
+      "model.layers.9.self_attn.q_proj.weight": {
+        "dw_fro2": 362.17108154296875,
+        "resid_fro2": 362.23193359375,
+        "undone": -8.400656209706092e-05,
+        "cosine": -0.0003638969792518765,
+        "overlap_left": 0.04372108727693558,
+        "overlap_right": 0.004462515935301781,
+        "energy_col": 0.02558974114612009,
+        "energy_row": 0.0039017445691731673
+      },
+      "model.layers.9.self_attn.k_proj.weight": {
+        "dw_fro2": 344.6776123046875,
+        "resid_fro2": 344.71051025390625,
+        "undone": -4.772164348798569e-05,
+        "cosine": 1.805190186132677e-05,
+        "overlap_left": 0.059591956436634064,
+        "overlap_right": 0.004885411821305752,
+        "energy_col": 0.01312963775353724,
+        "energy_row": 0.004032770156544891
+      },
+      "model.layers.9.self_attn.v_proj.weight": {
+        "dw_fro2": 399.815673828125,
+        "resid_fro2": 399.98553466796875,
+        "undone": -0.00021240138085976135,
+        "cosine": 0.0011565882014110684,
+        "overlap_left": 0.01773788407444954,
+        "overlap_right": 0.0053933714516460896,
+        "energy_col": 0.006009535844535904,
+        "energy_row": 0.0039870926744273024
+      },
+      "model.layers.9.self_attn.o_proj.weight": {
+        "dw_fro2": 423.043212890625,
+        "resid_fro2": 423.1562805175781,
+        "undone": -0.0001336270971421527,
+        "cosine": 0.0013607125729322433,
+        "overlap_left": 0.016376912593841553,
+        "overlap_right": 0.003618682036176324,
+        "energy_col": 0.005377191964453178,
+        "energy_row": 0.003958018179549107
+      },
+      "model.layers.9.mlp.gate_proj.weight": {
+        "dw_fro2": 1795.640625,
+        "resid_fro2": 1795.8165283203125,
+        "undone": -4.897945895865341e-05,
+        "cosine": 0.00047610318870283663,
+        "overlap_left": 0.001705689704976976,
+        "overlap_right": 0.004435659386217594,
+        "energy_col": 0.0015547347885568538,
+        "energy_row": 0.003908867287092873
+      },
+      "model.layers.9.mlp.up_proj.weight": {
+        "dw_fro2": 1560.8458251953125,
+        "resid_fro2": 1561.070068359375,
+        "undone": -7.18312811218702e-05,
+        "cosine": 0.0008362280786968768,
+        "overlap_left": 0.0018287865677848458,
+        "overlap_right": 0.004061882384121418,
+        "energy_col": 0.0016712734195201498,
+        "energy_row": 0.003938946968876973
+      },
+      "model.layers.9.mlp.down_proj.weight": {
+        "dw_fro2": 1591.0587158203125,
+        "resid_fro2": 1591.3055419921875,
+        "undone": -7.756363653466103e-05,
+        "cosine": 0.00018435872334521264,
+        "overlap_left": 0.018880672752857208,
+        "overlap_right": 0.003578770440071821,
+        "energy_col": 0.004874400800547616,
+        "energy_row": 0.0015543644872645314
+      },
+      "model.layers.10.self_attn.q_proj.weight": {
+        "dw_fro2": 536.0960083007812,
+        "resid_fro2": 536.1376953125,
+        "undone": -3.887941777747095e-05,
+        "cosine": 0.0006992374546825886,
+        "overlap_left": 0.018708813935518265,
+        "overlap_right": 0.0035704798065125942,
+        "energy_col": 0.007931374849901468,
+        "energy_row": 0.003967233310329705
+      },
+      "model.layers.10.self_attn.k_proj.weight": {
+        "dw_fro2": 519.3880615234375,
+        "resid_fro2": 519.41943359375,
+        "undone": -3.0200536859537053e-05,
+        "cosine": 0.0010146774584427476,
+        "overlap_left": 0.01969231851398945,
+        "overlap_right": 0.005516928154975176,
+        "energy_col": 0.007918034549348306,
+        "energy_row": 0.003998915893055111
+      },
+      "model.layers.10.self_attn.v_proj.weight": {
+        "dw_fro2": 422.8314514160156,
+        "resid_fro2": 422.9949951171875,
+        "undone": -0.00019337242976069646,
+        "cosine": 0.0014596357941627502,
+        "overlap_left": 0.010390263982117176,
+        "overlap_right": 0.004425502382218838,
+        "energy_col": 0.005433502592971187,
+        "energy_row": 0.003924355608155006
+      },
+      "model.layers.10.self_attn.o_proj.weight": {
+        "dw_fro2": 436.61077880859375,
+        "resid_fro2": 436.73291015625,
+        "undone": -0.00013985317581743928,
+        "cosine": 0.0010876436717808247,
+        "overlap_left": 0.014955822378396988,
+        "overlap_right": 0.005002927966415882,
+        "energy_col": 0.005204392916490003,
+        "energy_row": 0.003987201921445108
+      },
+      "model.layers.10.mlp.gate_proj.weight": {
+        "dw_fro2": 1831.0621337890625,
+        "resid_fro2": 1831.328369140625,
+        "undone": -7.269706192314374e-05,
+        "cosine": 0.000491273938678205,
+        "overlap_left": 0.0019634950440376997,
+        "overlap_right": 0.0048706200905144215,
+        "energy_col": 0.0015472541244998938,
+        "energy_row": 0.003981436412991921
+      },
+      "model.layers.10.mlp.up_proj.weight": {
+        "dw_fro2": 1590.261962890625,
+        "resid_fro2": 1590.5521240234375,
+        "undone": -9.12264472778812e-05,
+        "cosine": 0.0006713626789860427,
+        "overlap_left": 0.0018960566958412528,
+        "overlap_right": 0.0054352604784071445,
+        "energy_col": 0.001678864662616391,
+        "energy_row": 0.003982245622139784
+      },
+      "model.layers.10.mlp.down_proj.weight": {
+        "dw_fro2": 1564.34912109375,
+        "resid_fro2": 1564.866943359375,
+        "undone": -0.00016549356344519595,
+        "cosine": 0.001022675889544189,
+        "overlap_left": 0.012277975678443909,
+        "overlap_right": 0.006590930745005608,
+        "energy_col": 0.004648987959405541,
+        "energy_row": 0.001654193336032873
+      },
+      "model.layers.11.self_attn.q_proj.weight": {
+        "dw_fro2": 494.95074462890625,
+        "resid_fro2": 494.9868469238281,
+        "undone": -3.646992857531117e-05,
+        "cosine": 0.004387218039482832,
+        "overlap_left": 0.06506434082984924,
+        "overlap_right": 0.004066810943186283,
+        "energy_col": 0.054401146687255444,
+        "energy_row": 0.003953342114484245
+      },
+      "model.layers.11.self_attn.k_proj.weight": {
+        "dw_fro2": 470.803466796875,
+        "resid_fro2": 470.88568115234375,
+        "undone": -8.730900725728574e-05,
+        "cosine": -0.000794644292909652,
+        "overlap_left": 0.08593601733446121,
+        "overlap_right": 0.005057516507804394,
+        "energy_col": 0.030105578990941247,
+        "energy_row": 0.004095167733385803
+      },
+      "model.layers.11.self_attn.v_proj.weight": {
+        "dw_fro2": 374.2184753417969,
+        "resid_fro2": 374.389892578125,
+        "undone": -0.0002290074140645082,
+        "cosine": 0.001797069446183741,
+        "overlap_left": 0.013289423659443855,
+        "overlap_right": 0.00475023128092289,
+        "energy_col": 0.005458413707816037,
+        "energy_row": 0.004028104740135916
+      },
+      "model.layers.11.self_attn.o_proj.weight": {
+        "dw_fro2": 403.08428955078125,
+        "resid_fro2": 403.2242431640625,
+        "undone": -0.0001735883421971618,
+        "cosine": 0.0010276279645040631,
+        "overlap_left": 0.013613699935376644,
+        "overlap_right": 0.004370005335658789,
+        "energy_col": 0.005287190990853758,
+        "energy_row": 0.0039327142516284875
+      },
+      "model.layers.11.mlp.gate_proj.weight": {
+        "dw_fro2": 1859.26806640625,
+        "resid_fro2": 1859.5418701171875,
+        "undone": -7.36294126308934e-05,
+        "cosine": 0.000544132140930742,
+        "overlap_left": 0.001622854615561664,
+        "overlap_right": 0.003919125534594059,
+        "energy_col": 0.0015470980978652658,
+        "energy_row": 0.003925650806778935
+      },
+      "model.layers.11.mlp.up_proj.weight": {
+        "dw_fro2": 1654.0068359375,
+        "resid_fro2": 1654.3759765625,
+        "undone": -0.00011158358693297288,
+        "cosine": 0.00036253491998650134,
+        "overlap_left": 0.0016598356887698174,
+        "overlap_right": 0.004347789566963911,
+        "energy_col": 0.001656233545438235,
+        "energy_row": 0.003962644553826733
+      },
+      "model.layers.11.mlp.down_proj.weight": {
+        "dw_fro2": 1617.896484375,
+        "resid_fro2": 1618.255126953125,
+        "undone": -0.00011082992902333721,
+        "cosine": 0.0007676516543142498,
+        "overlap_left": 0.01033305749297142,
+        "overlap_right": 0.003945076838135719,
+        "energy_col": 0.004629295442392858,
+        "energy_row": 0.0015598905789471977
+      },
+      "model.layers.12.self_attn.q_proj.weight": {
+        "dw_fro2": 495.65643310546875,
+        "resid_fro2": 495.72161865234375,
+        "undone": -6.575462302738089e-05,
+        "cosine": 0.0005471283802762628,
+        "overlap_left": 0.01854677125811577,
+        "overlap_right": 0.004331110045313835,
+        "energy_col": 0.008705748277424675,
+        "energy_row": 0.003992837174379236
+      },
+      "model.layers.12.self_attn.k_proj.weight": {
+        "dw_fro2": 498.611572265625,
+        "resid_fro2": 498.67449951171875,
+        "undone": -6.310048170421467e-05,
+        "cosine": 0.000954019429627806,
+        "overlap_left": 0.03995279222726822,
+        "overlap_right": 0.006450123153626919,
+        "energy_col": 0.011839196882713374,
+        "energy_row": 0.004304029686561266
+      },
+      "model.layers.12.self_attn.v_proj.weight": {
+        "dw_fro2": 399.2790222167969,
+        "resid_fro2": 399.4600830078125,
+        "undone": -0.00022670896693277598,
+        "cosine": 0.0011933515779674053,
+        "overlap_left": 0.007662375457584858,
+        "overlap_right": 0.004216299392282963,
+        "energy_col": 0.005341144574399581,
+        "energy_row": 0.0039541843255761515
+      },
+      "model.layers.12.self_attn.o_proj.weight": {
+        "dw_fro2": 411.0247802734375,
+        "resid_fro2": 411.1677551269531,
+        "undone": -0.00017390973622322115,
+        "cosine": 0.0013016457669436932,
+        "overlap_left": 0.010455379262566566,
+        "overlap_right": 0.0045012133195996284,
+        "energy_col": 0.0050459984382030315,
+        "energy_row": 0.003972240399978914
+      },
+      "model.layers.12.mlp.gate_proj.weight": {
+        "dw_fro2": 1866.6947021484375,
+        "resid_fro2": 1866.990234375,
+        "undone": -7.915609609221441e-05,
+        "cosine": 0.0004532672755885869,
+        "overlap_left": 0.001729549840092659,
+        "overlap_right": 0.0053566270507872105,
+        "energy_col": 0.0015383113849575755,
+        "energy_row": 0.003935373498974592
+      },
+      "model.layers.12.mlp.up_proj.weight": {
+        "dw_fro2": 1691.1763916015625,
+        "resid_fro2": 1691.5166015625,
+        "undone": -0.0001005787611922937,
+        "cosine": 0.0007943923119455576,
+        "overlap_left": 0.0018347769510000944,
+        "overlap_right": 0.0049932776018977165,
+        "energy_col": 0.0016442462611023856,
+        "energy_row": 0.0039492375601238245
+      },
+      "model.layers.12.mlp.down_proj.weight": {
+        "dw_fro2": 1632.0823974609375,
+        "resid_fro2": 1632.350830078125,
+        "undone": -8.223285205111175e-05,
+        "cosine": 0.000991001375950873,
+        "overlap_left": 0.012899933382868767,
+        "overlap_right": 0.0027945777401328087,
+        "energy_col": 0.004831776627430373,
+        "energy_row": 0.0015323349694753613
+      },
+      "model.layers.13.self_attn.q_proj.weight": {
+        "dw_fro2": 452.693603515625,
+        "resid_fro2": 452.7780456542969,
+        "undone": -9.326197739412123e-05,
+        "cosine": 0.0005499006365425885,
+        "overlap_left": 0.02636469528079033,
+        "overlap_right": 0.004517083056271076,
+        "energy_col": 0.011833607548242319,
+        "energy_row": 0.004169748649104508
+      },
+      "model.layers.13.self_attn.k_proj.weight": {
+        "dw_fro2": 446.944580078125,
+        "resid_fro2": 447.02459716796875,
+        "undone": -8.951166692572343e-05,
+        "cosine": 0.0007609653403051198,
+        "overlap_left": 0.06369928270578384,
+        "overlap_right": 0.005754491314291954,
+        "energy_col": 0.021582748994911742,
+        "energy_row": 0.004055482263128282
+      },
+      "model.layers.13.self_attn.v_proj.weight": {
+        "dw_fro2": 407.2983093261719,
+        "resid_fro2": 407.47723388671875,
+        "undone": -0.0002196239347791451,
+        "cosine": 0.0010381508618593216,
+        "overlap_left": 0.009032350033521652,
+        "overlap_right": 0.0038177138194441795,
+        "energy_col": 0.005328133556880079,
+        "energy_row": 0.003971651186249335
+      },
+      "model.layers.13.self_attn.o_proj.weight": {
+        "dw_fro2": 435.4462585449219,
+        "resid_fro2": 435.59613037109375,
+        "undone": -0.00017207511803629671,
+        "cosine": 0.0012865072349086404,
+        "overlap_left": 0.010615243576467037,
+        "overlap_right": 0.003766037290915847,
+        "energy_col": 0.00508465976199799,
+        "energy_row": 0.0039653172116449545
+      },
+      "model.layers.13.mlp.gate_proj.weight": {
+        "dw_fro2": 1859.16748046875,
+        "resid_fro2": 1859.542236328125,
+        "undone": -0.00010078085491360689,
+        "cosine": 0.00027194677386432886,
+        "overlap_left": 0.0018592127598822117,
+        "overlap_right": 0.005349655635654926,
+        "energy_col": 0.0015531699402260624,
+        "energy_row": 0.003997858606691923
+      },
+      "model.layers.13.mlp.up_proj.weight": {
+        "dw_fro2": 1645.0546875,
+        "resid_fro2": 1645.48876953125,
+        "undone": -0.00013192673864392823,
+        "cosine": 0.0005106969038024545,
+        "overlap_left": 0.0018359292298555374,
+        "overlap_right": 0.004844727925956249,
+        "energy_col": 0.0016473448586138853,
+        "energy_row": 0.003906518411264289
+      },
+      "model.layers.13.mlp.down_proj.weight": {
+        "dw_fro2": 1588.564697265625,
+        "resid_fro2": 1588.931396484375,
+        "undone": -0.0001154117487009998,
+        "cosine": 0.0011147859040647745,
+        "overlap_left": 0.012201523408293724,
+        "overlap_right": 0.0025476189330220222,
+        "energy_col": 0.004770582031424698,
+        "energy_row": 0.0015357016124266743
+      },
+      "model.layers.14.self_attn.q_proj.weight": {
+        "dw_fro2": 572.3551635742188,
+        "resid_fro2": 572.5,
+        "undone": -0.00012651870142832422,
+        "cosine": 0.0001469399139750749,
+        "overlap_left": 0.04715582728385925,
+        "overlap_right": 0.004653762094676495,
+        "energy_col": 0.026566812365215468,
+        "energy_row": 0.004116379288511492
+      },
+      "model.layers.14.self_attn.k_proj.weight": {
+        "dw_fro2": 556.5189208984375,
+        "resid_fro2": 556.6198120117188,
+        "undone": -9.064071074571523e-05,
+        "cosine": 0.0004859350447077304,
+        "overlap_left": 0.018227046355605125,
+        "overlap_right": 0.004889441654086113,
+        "energy_col": 0.0074738465981487616,
+        "energy_row": 0.004104966521737318
+      },
+      "model.layers.14.self_attn.v_proj.weight": {
+        "dw_fro2": 413.28289794921875,
+        "resid_fro2": 413.4949035644531,
+        "undone": -0.00025645681762909156,
+        "cosine": 0.0015197554603219032,
+        "overlap_left": 0.006934252567589283,
+        "overlap_right": 0.00421186164021492,
+        "energy_col": 0.005016089126091918,
+        "energy_row": 0.003907019570640594
+      },
+      "model.layers.14.self_attn.o_proj.weight": {
+        "dw_fro2": 418.7357177734375,
+        "resid_fro2": 418.88507080078125,
+        "undone": -0.00017832215609425717,
+        "cosine": 0.0009775098878890276,
+        "overlap_left": 0.010783692821860313,
+        "overlap_right": 0.0044755758717656136,
+        "energy_col": 0.005104864776280849,
+        "energy_row": 0.003959462002205795
+      },
+      "model.layers.14.mlp.gate_proj.weight": {
+        "dw_fro2": 1855.0030517578125,
+        "resid_fro2": 1855.3914794921875,
+        "undone": -0.00010469185009220894,
+        "cosine": 0.000681437028106302,
+        "overlap_left": 0.0019825310446321964,
+        "overlap_right": 0.004526868462562561,
+        "energy_col": 0.0015362664163324545,
+        "energy_row": 0.00397832169718913
+      },
+      "model.layers.14.mlp.up_proj.weight": {
+        "dw_fro2": 1654.8486328125,
+        "resid_fro2": 1655.34619140625,
+        "undone": -0.00015032226803923798,
+        "cosine": 0.0002170651132473722,
+        "overlap_left": 0.0018776210490614176,
+        "overlap_right": 0.005601171404123306,
+        "energy_col": 0.0016139721479498427,
+        "energy_row": 0.003958125407552971
+      },
+      "model.layers.14.mlp.down_proj.weight": {
+        "dw_fro2": 1573.66259765625,
+        "resid_fro2": 1574.05810546875,
+        "undone": -0.00012565684839871416,
+        "cosine": 0.0009459636639803648,
+        "overlap_left": 0.01590038277208805,
+        "overlap_right": 0.0033124973997473717,
+        "energy_col": 0.004939101650967106,
+        "energy_row": 0.0015504377057663206
+      },
+      "model.layers.15.self_attn.q_proj.weight": {
+        "dw_fro2": 496.9273681640625,
+        "resid_fro2": 497.009521484375,
+        "undone": -8.265787960803905e-05,
+        "cosine": 0.002170869614928961,
+        "overlap_left": 0.045398518443107605,
+        "overlap_right": 0.00523111317306757,
+        "energy_col": 0.020925325498811174,
+        "energy_row": 0.004211206504252574
+      },
+      "model.layers.15.self_attn.k_proj.weight": {
+        "dw_fro2": 504.943603515625,
+        "resid_fro2": 505.093994140625,
+        "undone": -0.00014890715286486333,
+        "cosine": -7.186598668340594e-05,
+        "overlap_left": 0.11668522655963898,
+        "overlap_right": 0.004164672456681728,
+        "energy_col": 0.038214858921725575,
+        "energy_row": 0.004078052841286276
+      },
+      "model.layers.15.self_attn.v_proj.weight": {
+        "dw_fro2": 377.43743896484375,
+        "resid_fro2": 377.6400451660156,
+        "undone": -0.0002683610555007654,
+        "cosine": 0.0016172388568520546,
+        "overlap_left": 0.007518632337450981,
+        "overlap_right": 0.004100857302546501,
+        "energy_col": 0.005334634217533011,
+        "energy_row": 0.003989526200247092
+      },
+      "model.layers.15.self_attn.o_proj.weight": {
+        "dw_fro2": 412.6152038574219,
+        "resid_fro2": 412.758544921875,
+        "undone": -0.00017368315106924825,
+        "cosine": 0.0019521855283528566,
+        "overlap_left": 0.013521208427846432,
+        "overlap_right": 0.004600885324180126,
+        "energy_col": 0.005418540354237893,
+        "energy_row": 0.003950261337812926
+      },
+      "model.layers.15.mlp.gate_proj.weight": {
+        "dw_fro2": 1881.048583984375,
+        "resid_fro2": 1881.4427490234375,
+        "undone": -0.00010476720157992503,
+        "cosine": 0.0005707599921151996,
+        "overlap_left": 0.0017581494757905602,
+        "overlap_right": 0.004804256372153759,
+        "energy_col": 0.0015210663040533306,
+        "energy_row": 0.003988136618201051
+      },
+      "model.layers.15.mlp.up_proj.weight": {
+        "dw_fro2": 1674.1080322265625,
+        "resid_fro2": 1674.534423828125,
+        "undone": -0.00012734078284171169,
+        "cosine": 0.0006531905382871628,
+        "overlap_left": 0.001773431315086782,
+        "overlap_right": 0.004463329911231995,
+        "energy_col": 0.0016284530329963053,
+        "energy_row": 0.003951461727283353
+      },
+      "model.layers.15.mlp.down_proj.weight": {
+        "dw_fro2": 1589.55908203125,
+        "resid_fro2": 1589.8695068359375,
+        "undone": -9.764017392321911e-05,
+        "cosine": 0.0018082328606396914,
+        "overlap_left": 0.013179486617445946,
+        "overlap_right": 0.0030566705390810966,
+        "energy_col": 0.004818604915860242,
+        "energy_row": 0.0015386154710556282
+      },
+      "model.layers.16.self_attn.q_proj.weight": {
+        "dw_fro2": 576.84814453125,
+        "resid_fro2": 577.0274047851562,
+        "undone": -0.00015536699833695877,
+        "cosine": -0.0020718825981020927,
+        "overlap_left": 0.036628156900405884,
+        "overlap_right": 0.004167873878031969,
+        "energy_col": 0.016592379521705457,
+        "energy_row": 0.004072430578039759
+      },
+      "model.layers.16.self_attn.k_proj.weight": {
+        "dw_fro2": 564.4075927734375,
+        "resid_fro2": 564.5073852539062,
+        "undone": -8.840071526150517e-05,
+        "cosine": 0.001363552873954177,
+        "overlap_left": 0.02650514617562294,
+        "overlap_right": 0.006934987846761942,
+        "energy_col": 0.008055720852374122,
+        "energy_row": 0.004100468974357144
+      },
+      "model.layers.16.self_attn.v_proj.weight": {
+        "dw_fro2": 400.4162902832031,
+        "resid_fro2": 400.63385009765625,
+        "undone": -0.0002716301457288406,
+        "cosine": 0.001496354816481471,
+        "overlap_left": 0.005907214712351561,
+        "overlap_right": 0.005205855704843998,
+        "energy_col": 0.005110842123229754,
+        "energy_row": 0.003961486253053444
+      },
+      "model.layers.16.self_attn.o_proj.weight": {
+        "dw_fro2": 410.16461181640625,
+        "resid_fro2": 410.340576171875,
+        "undone": -0.00021448155431880167,
+        "cosine": 0.00162470992654562,
+        "overlap_left": 0.010834039188921452,
+        "overlap_right": 0.0033411202020943165,
+        "energy_col": 0.005137316210964152,
+        "energy_row": 0.003935190246586491
+      },
+      "model.layers.16.mlp.gate_proj.weight": {
+        "dw_fro2": 1881.527587890625,
+        "resid_fro2": 1881.870361328125,
+        "undone": -9.108498585397307e-05,
+        "cosine": 0.0006179146002978086,
+        "overlap_left": 0.0015176772139966488,
+        "overlap_right": 0.005371815990656614,
+        "energy_col": 0.0015322365282884963,
+        "energy_row": 0.003996576560628059
+      },
+      "model.layers.16.mlp.up_proj.weight": {
+        "dw_fro2": 1687.0775146484375,
+        "resid_fro2": 1687.5791015625,
+        "undone": -0.00014864451496943154,
+        "cosine": 0.000629142508842051,
+        "overlap_left": 0.0016532705631107092,
+        "overlap_right": 0.0053022922948002815,
+        "energy_col": 0.0016374183312423633,
+        "energy_row": 0.003936694950446578
+      },
+      "model.layers.16.mlp.down_proj.weight": {
+        "dw_fro2": 1596.2852783203125,
+        "resid_fro2": 1596.6986083984375,
+        "undone": -0.00012945785163154255,
+        "cosine": 0.0025852881371974945,
+        "overlap_left": 0.014578891918063164,
+        "overlap_right": 0.0033258935436606407,
+        "energy_col": 0.005009643676125196,
+        "energy_row": 0.0015683558640326215
+      },
+      "model.layers.17.self_attn.q_proj.weight": {
+        "dw_fro2": 588.4613037109375,
+        "resid_fro2": 588.6344604492188,
+        "undone": -0.00014711587752103128,
+        "cosine": 0.0008871792815625668,
+        "overlap_left": 0.04360990226268768,
+        "overlap_right": 0.00495483260601759,
+        "energy_col": 0.017400116101479565,
+        "energy_row": 0.004255680366986988
+      },
+      "model.layers.17.self_attn.k_proj.weight": {
+        "dw_fro2": 572.2742919921875,
+        "resid_fro2": 572.4075927734375,
+        "undone": -0.00011645903155810267,
+        "cosine": 0.00013120053336024284,
+        "overlap_left": 0.017937839031219482,
+        "overlap_right": 0.006321742199361324,
+        "energy_col": 0.0070817456822859556,
+        "energy_row": 0.004117337203430793
+      },
+      "model.layers.17.self_attn.v_proj.weight": {
+        "dw_fro2": 413.4471435546875,
+        "resid_fro2": 413.678466796875,
+        "undone": -0.00027971035543949974,
+        "cosine": 0.002320482162758708,
+        "overlap_left": 0.006353916600346565,
+        "overlap_right": 0.004063532222062349,
+        "energy_col": 0.005048587648979513,
+        "energy_row": 0.003954278599825832
+      },
+      "model.layers.17.self_attn.o_proj.weight": {
+        "dw_fro2": 425.24456787109375,
+        "resid_fro2": 425.41162109375,
+        "undone": -0.00019640088573358305,
+        "cosine": 0.0019955781754106283,
+        "overlap_left": 0.011983035132288933,
+        "overlap_right": 0.004241392947733402,
+        "energy_col": 0.005357598819727905,
+        "energy_row": 0.003908656923068311
+      },
+      "model.layers.17.mlp.gate_proj.weight": {
+        "dw_fro2": 1846.393798828125,
+        "resid_fro2": 1846.849609375,
+        "undone": -0.00012342502982987114,
+        "cosine": 0.000503801682498306,
+        "overlap_left": 0.0016849852399900556,
+        "overlap_right": 0.005081814713776112,
+        "energy_col": 0.0015109146408704996,
+        "energy_row": 0.003946395980756672
+      },
+      "model.layers.17.mlp.up_proj.weight": {
+        "dw_fro2": 1647.452880859375,
+        "resid_fro2": 1647.9324951171875,
+        "undone": -0.0001455517670863049,
+        "cosine": 0.0007912891451269388,
+        "overlap_left": 0.0018502111779525876,
+        "overlap_right": 0.004231706727296114,
+        "energy_col": 0.0015961656372763826,
+        "energy_row": 0.003957354512292369
+      },
+      "model.layers.17.mlp.down_proj.weight": {
+        "dw_fro2": 1541.4658203125,
+        "resid_fro2": 1541.8582763671875,
+        "undone": -0.00012729152762935847,
+        "cosine": 0.001717041595838964,
+        "overlap_left": 0.015310299582779408,
+        "overlap_right": 0.004294687882065773,
+        "energy_col": 0.004848033394949257,
+        "energy_row": 0.0015663083785111731
+      },
+      "model.layers.18.self_attn.q_proj.weight": {
+        "dw_fro2": 552.0809326171875,
+        "resid_fro2": 552.2042236328125,
+        "undone": -0.00011165403997459578,
+        "cosine": 0.0003938290465157479,
+        "overlap_left": 0.03452245146036148,
+        "overlap_right": 0.004635217599570751,
+        "energy_col": 0.013303416395310092,
+        "energy_row": 0.004003989878604277
+      },
+      "model.layers.18.self_attn.k_proj.weight": {
+        "dw_fro2": 531.171875,
+        "resid_fro2": 531.2734985351562,
+        "undone": -9.565517280107905e-05,
+        "cosine": 0.0007635254878550768,
+        "overlap_left": 0.02011013776063919,
+        "overlap_right": 0.007944810204207897,
+        "energy_col": 0.007697273812095529,
+        "energy_row": 0.0043135054866467034
+      },
+      "model.layers.18.self_attn.v_proj.weight": {
+        "dw_fro2": 423.22369384765625,
+        "resid_fro2": 423.4504089355469,
+        "undone": -0.0002678072344248772,
+        "cosine": 0.0018653037259355187,
+        "overlap_left": 0.009091268293559551,
+        "overlap_right": 0.004238833207637072,
+        "energy_col": 0.005030495724605525,
+        "energy_row": 0.0039836807179976
+      },
+      "model.layers.18.self_attn.o_proj.weight": {
+        "dw_fro2": 439.8802490234375,
+        "resid_fro2": 440.0037841796875,
+        "undone": -0.00014040921864033606,
+        "cosine": 0.0014294483698904514,
+        "overlap_left": 0.009875891730189323,
+        "overlap_right": 0.004335250239819288,
+        "energy_col": 0.005261012889832909,
+        "energy_row": 0.003963546741306158
+      },
+      "model.layers.18.mlp.gate_proj.weight": {
+        "dw_fro2": 1846.905029296875,
+        "resid_fro2": 1847.183837890625,
+        "undone": -7.547710030908483e-05,
+        "cosine": 0.0005790162831544876,
+        "overlap_left": 0.001602887874469161,
+        "overlap_right": 0.004972756840288639,
+        "energy_col": 0.001485530884823613,
+        "energy_row": 0.003949053434681358
+      },
+      "model.layers.18.mlp.up_proj.weight": {
+        "dw_fro2": 1638.5008544921875,
+        "resid_fro2": 1638.901123046875,
+        "undone": -0.00012213729130028383,
+        "cosine": 0.0006183617515489459,
+        "overlap_left": 0.0018908267375081778,
+        "overlap_right": 0.004355334211140871,
+        "energy_col": 0.001606343211270038,
+        "energy_row": 0.0039486257700539215
+      },
+      "model.layers.18.mlp.down_proj.weight": {
+        "dw_fro2": 1543.0860595703125,
+        "resid_fro2": 1543.4833984375,
+        "undone": -0.00012873983589556381,
+        "cosine": 0.0008650130475871265,
+        "overlap_left": 0.011926988139748573,
+        "overlap_right": 0.004054639954119921,
+        "energy_col": 0.004705793024260576,
+        "energy_row": 0.001558683846801679
+      },
+      "model.layers.19.self_attn.q_proj.weight": {
+        "dw_fro2": 541.0823974609375,
+        "resid_fro2": 541.1868896484375,
+        "undone": -9.655381848872047e-05,
+        "cosine": -0.000587017391808331,
+        "overlap_left": 0.03240736573934555,
+        "overlap_right": 0.004326668567955494,
+        "energy_col": 0.01178116737961267,
+        "energy_row": 0.003941558776759727
+      },
+      "model.layers.19.self_attn.k_proj.weight": {
+        "dw_fro2": 498.87249755859375,
+        "resid_fro2": 498.95501708984375,
+        "undone": -8.270261389875522e-05,
+        "cosine": 0.0012804499128833413,
+        "overlap_left": 0.09342724084854126,
+        "overlap_right": 0.003678038250654936,
+        "energy_col": 0.014956448727703475,
+        "energy_row": 0.004014167954207529
+      },
+      "model.layers.19.self_attn.v_proj.weight": {
+        "dw_fro2": 423.634521484375,
+        "resid_fro2": 423.8241882324219,
+        "undone": -0.00022383152706573206,
+        "cosine": 0.0012425280874595046,
+        "overlap_left": 0.011412865482270718,
+        "overlap_right": 0.003841639729216695,
+        "energy_col": 0.005049714979970689,
+        "energy_row": 0.003957060929456111
+      },
+      "model.layers.19.self_attn.o_proj.weight": {
+        "dw_fro2": 463.13897705078125,
+        "resid_fro2": 463.2853698730469,
+        "undone": -0.00015803167416428288,
+        "cosine": 0.0009993941057473421,
+        "overlap_left": 0.012922854162752628,
+        "overlap_right": 0.004026020877063274,
+        "energy_col": 0.005201084426090485,
+        "energy_row": 0.003949762233234173
+      },
+      "model.layers.19.mlp.gate_proj.weight": {
+        "dw_fro2": 1865.6533203125,
+        "resid_fro2": 1865.898193359375,
+        "undone": -6.562446775104647e-05,
+        "cosine": 0.0004957011551596224,
+        "overlap_left": 0.0013847951777279377,
+        "overlap_right": 0.004398452118039131,
+        "energy_col": 0.0014464915647709232,
+        "energy_row": 0.003925763573587399
+      },
+      "model.layers.19.mlp.up_proj.weight": {
+        "dw_fro2": 1647.201904296875,
+        "resid_fro2": 1647.512451171875,
+        "undone": -9.426052711680732e-05,
+        "cosine": 0.0006856716936454177,
+        "overlap_left": 0.0015765560092404485,
+        "overlap_right": 0.004145787097513676,
+        "energy_col": 0.001589558219475528,
+        "energy_row": 0.003966090794099369
+      },
+      "model.layers.19.mlp.down_proj.weight": {
+        "dw_fro2": 1581.744140625,
+        "resid_fro2": 1582.02197265625,
+        "undone": -8.782072427049314e-05,
+        "cosine": 0.0004393988929223269,
+        "overlap_left": 0.010249377228319645,
+        "overlap_right": 0.0032215495593845844,
+        "energy_col": 0.00465878155993279,
+        "energy_row": 0.0015255240090639906
+      },
+      "model.layers.20.self_attn.q_proj.weight": {
+        "dw_fro2": 553.3582763671875,
+        "resid_fro2": 553.498046875,
+        "undone": -0.00012628498468392202,
+        "cosine": 0.000785466399975121,
+        "overlap_left": 0.027636075392365456,
+        "overlap_right": 0.0046144407242536545,
+        "energy_col": 0.010135954369967998,
+        "energy_row": 0.0040431041383610505
+      },
+      "model.layers.20.self_attn.k_proj.weight": {
+        "dw_fro2": 524.372314453125,
+        "resid_fro2": 524.4662475585938,
+        "undone": -8.956317543340475e-05,
+        "cosine": 0.0002040813269559294,
+        "overlap_left": 0.02364330179989338,
+        "overlap_right": 0.007478740066289902,
+        "energy_col": 0.007923114965739823,
+        "energy_row": 0.00417718946521115
+      },
+      "model.layers.20.self_attn.v_proj.weight": {
+        "dw_fro2": 452.00079345703125,
+        "resid_fro2": 452.19427490234375,
+        "undone": -0.0002140048727148347,
+        "cosine": 0.001429396797902882,
+        "overlap_left": 0.010571406222879887,
+        "overlap_right": 0.005092578940093517,
+        "energy_col": 0.00508679018145234,
+        "energy_row": 0.003988765892406011
+      },
+      "model.layers.20.self_attn.o_proj.weight": {
+        "dw_fro2": 482.596923828125,
+        "resid_fro2": 482.75787353515625,
+        "undone": -0.0001667398628519834,
+        "cosine": 0.001186162931844592,
+        "overlap_left": 0.00934575404971838,
+        "overlap_right": 0.004360927734524012,
+        "energy_col": 0.005096692520983024,
+        "energy_row": 0.003966306076407245
+      },
+      "model.layers.20.mlp.gate_proj.weight": {
+        "dw_fro2": 1868.724365234375,
+        "resid_fro2": 1868.974609375,
+        "undone": -6.695363109288088e-05,
+        "cosine": 0.00022046583762858063,
+        "overlap_left": 0.0017936757067218423,
+        "overlap_right": 0.0036287042312324047,
+        "energy_col": 0.0014836867630363083,
+        "energy_row": 0.003909854491824525
+      },
+      "model.layers.20.mlp.up_proj.weight": {
+        "dw_fro2": 1655.589599609375,
+        "resid_fro2": 1655.9351806640625,
+        "undone": -0.00010436252524614886,
+        "cosine": 0.000532484264113009,
+        "overlap_left": 0.001722571556456387,
+        "overlap_right": 0.0044021932408213615,
+        "energy_col": 0.0015505957011160848,
+        "energy_row": 0.003929521734970976
+      },
+      "model.layers.20.mlp.down_proj.weight": {
+        "dw_fro2": 1585.828369140625,
+        "resid_fro2": 1586.1429443359375,
+        "undone": -9.917832304151553e-05,
+        "cosine": 0.0005393968313001096,
+        "overlap_left": 0.010217852890491486,
+        "overlap_right": 0.006203865632414818,
+        "energy_col": 0.004618011293168573,
+        "energy_row": 0.0016099605352115516
+      },
+      "model.layers.21.self_attn.q_proj.weight": {
+        "dw_fro2": 538.5579833984375,
+        "resid_fro2": 538.65185546875,
+        "undone": -8.714751524019348e-05,
+        "cosine": 0.0012833504006266594,
+        "overlap_left": 0.013790618628263474,
+        "overlap_right": 0.004469151608645916,
+        "energy_col": 0.00732576011400049,
+        "energy_row": 0.0040243892919936165
+      },
+      "model.layers.21.self_attn.k_proj.weight": {
+        "dw_fro2": 509.5297546386719,
+        "resid_fro2": 509.61083984375,
+        "undone": -7.956550002807816e-05,
+        "cosine": 0.001511891488917172,
+        "overlap_left": 0.020196150988340378,
+        "overlap_right": 0.006377034820616245,
+        "energy_col": 0.007576725983454629,
+        "energy_row": 0.004134321370322751
+      },
+      "model.layers.21.self_attn.v_proj.weight": {
+        "dw_fro2": 443.14752197265625,
+        "resid_fro2": 443.3616943359375,
+        "undone": -0.0002416198688242055,
+        "cosine": 0.0007930175052024424,
+        "overlap_left": 0.006543216295540333,
+        "overlap_right": 0.005034675821661949,
+        "energy_col": 0.004555003412974454,
+        "energy_row": 0.003980226617268521
+      },
+      "model.layers.21.self_attn.o_proj.weight": {
+        "dw_fro2": 495.2560119628906,
+        "resid_fro2": 495.411376953125,
+        "undone": -0.00015684091019996238,
+        "cosine": 0.0011463513365015388,
+        "overlap_left": 0.009582670405507088,
+        "overlap_right": 0.003799969330430031,
+        "energy_col": 0.005119577869376985,
+        "energy_row": 0.00392554349745008
+      },
+      "model.layers.21.mlp.gate_proj.weight": {
+        "dw_fro2": 1867.344482421875,
+        "resid_fro2": 1867.566162109375,
+        "undone": -5.935517277699809e-05,
+        "cosine": 0.0003148599644191563,
+        "overlap_left": 0.0016245937440544367,
+        "overlap_right": 0.004954998381435871,
+        "energy_col": 0.0014590292356434992,
+        "energy_row": 0.003938574208114433
+      },
+      "model.layers.21.mlp.up_proj.weight": {
+        "dw_fro2": 1643.769775390625,
+        "resid_fro2": 1644.117919921875,
+        "undone": -0.00010589259654048,
+        "cosine": 0.0005001379759050906,
+        "overlap_left": 0.001609876286238432,
+        "overlap_right": 0.004371616989374161,
+        "energy_col": 0.0015688861905382703,
+        "energy_row": 0.003952032198400655
+      },
+      "model.layers.21.mlp.down_proj.weight": {
+        "dw_fro2": 1597.791748046875,
+        "resid_fro2": 1598.07373046875,
+        "undone": -8.823740079710873e-05,
+        "cosine": -0.00017011344607453793,
+        "overlap_left": 0.010482996702194214,
+        "overlap_right": 0.004398947115987539,
+        "energy_col": 0.004608887416715116,
+        "energy_row": 0.001549443463879515
+      },
+      "model.layers.22.self_attn.q_proj.weight": {
+        "dw_fro2": 534.5608520507812,
+        "resid_fro2": 534.6849365234375,
+        "undone": -0.0001160553305257217,
+        "cosine": -0.0004328943614382297,
+        "overlap_left": 0.019989056512713432,
+        "overlap_right": 0.004646527115255594,
+        "energy_col": 0.008336110181035127,
+        "energy_row": 0.0040426692219731235
+      },
+      "model.layers.22.self_attn.k_proj.weight": {
+        "dw_fro2": 500.8243713378906,
+        "resid_fro2": 500.9248962402344,
+        "undone": -0.00010035439995670359,
+        "cosine": 0.0022676715161651373,
+        "overlap_left": 0.054221466183662415,
+        "overlap_right": 0.0077683692798018456,
+        "energy_col": 0.01017771381632566,
+        "energy_row": 0.004226830501718571
+      },
+      "model.layers.22.self_attn.v_proj.weight": {
+        "dw_fro2": 453.05194091796875,
+        "resid_fro2": 453.2233581542969,
+        "undone": -0.00018916266492929878,
+        "cosine": 0.0016482229111716151,
+        "overlap_left": 0.010606876574456692,
+        "overlap_right": 0.005157459992915392,
+        "energy_col": 0.005004102729117289,
+        "energy_row": 0.004031912971841634
+      },
+      "model.layers.22.self_attn.o_proj.weight": {
+        "dw_fro2": 485.2178955078125,
+        "resid_fro2": 485.39361572265625,
+        "undone": -0.00018105711909277566,
+        "cosine": 0.0009259505313821137,
+        "overlap_left": 0.010293537750840187,
+        "overlap_right": 0.0038842593785375357,
+        "energy_col": 0.005239578347627176,
+        "energy_row": 0.003962571118051878
+      },
+      "model.layers.22.mlp.gate_proj.weight": {
+        "dw_fro2": 1858.542236328125,
+        "resid_fro2": 1858.757080078125,
+        "undone": -5.779732558219841e-05,
+        "cosine": 0.0005550220375880599,
+        "overlap_left": 0.0015487776836380363,
+        "overlap_right": 0.004262672737240791,
+        "energy_col": 0.0014600114096367215,
+        "energy_row": 0.003975057693085756
+      },
+      "model.layers.22.mlp.up_proj.weight": {
+        "dw_fro2": 1653.209228515625,
+        "resid_fro2": 1653.514892578125,
+        "undone": -9.244139515884875e-05,
+        "cosine": 0.0008579158456996083,
+        "overlap_left": 0.001788952387869358,
+        "overlap_right": 0.0041435761377215385,
+        "energy_col": 0.0015496638011063206,
+        "energy_row": 0.003925334051811662
+      },
+      "model.layers.22.mlp.down_proj.weight": {
+        "dw_fro2": 1623.576171875,
+        "resid_fro2": 1623.877685546875,
+        "undone": -9.285048644547267e-05,
+        "cosine": -0.00018114843987859786,
+        "overlap_left": 0.011484281159937382,
+        "overlap_right": 0.006910173688083887,
+        "energy_col": 0.0046149647671494915,
+        "energy_row": 0.0016411539105102308
+      },
+      "model.layers.23.self_attn.q_proj.weight": {
+        "dw_fro2": 480.45465087890625,
+        "resid_fro2": 480.56048583984375,
+        "undone": -0.00011013436235018936,
+        "cosine": 0.0010129318106919527,
+        "overlap_left": 0.06260393559932709,
+        "overlap_right": 0.004244970623403788,
+        "energy_col": 0.026273291460915584,
+        "energy_row": 0.003954061282953044
+      },
+      "model.layers.23.self_attn.k_proj.weight": {
+        "dw_fro2": 438.5814514160156,
+        "resid_fro2": 438.69464111328125,
+        "undone": -0.00012903235511285693,
+        "cosine": -0.0007576781790703535,
+        "overlap_left": 0.07844731211662292,
+        "overlap_right": 0.005553483963012695,
+        "energy_col": 0.022391976181644187,
+        "energy_row": 0.004153941284281454
+      },
+      "model.layers.23.self_attn.v_proj.weight": {
+        "dw_fro2": 444.9824523925781,
+        "resid_fro2": 445.1904296875,
+        "undone": -0.0002336642694682478,
+        "cosine": 0.0008477602968923748,
+        "overlap_left": 0.008641389198601246,
+        "overlap_right": 0.004199369344860315,
+        "energy_col": 0.004768148130621757,
+        "energy_row": 0.003983333230461036
+      },
+      "model.layers.23.self_attn.o_proj.weight": {
+        "dw_fro2": 514.1063842773438,
+        "resid_fro2": 514.3079833984375,
+        "undone": -0.00019604829624109144,
+        "cosine": 0.0004318805877119303,
+        "overlap_left": 0.0066134389489889145,
+        "overlap_right": 0.004574195481836796,
+        "energy_col": 0.00511317422916618,
+        "energy_row": 0.003926052269800534
+      },
+      "model.layers.23.mlp.gate_proj.weight": {
+        "dw_fro2": 1874.1512451171875,
+        "resid_fro2": 1874.3255615234375,
+        "undone": -4.6504345250442114e-05,
+        "cosine": 0.00041197511018253863,
+        "overlap_left": 0.0017897854559123516,
+        "overlap_right": 0.004018236882984638,
+        "energy_col": 0.0014458521704600396,
+        "energy_row": 0.0039013245220964935
+      },
+      "model.layers.23.mlp.up_proj.weight": {
+        "dw_fro2": 1695.58447265625,
+        "resid_fro2": 1695.8271484375,
+        "undone": -7.155854005258533e-05,
+        "cosine": 0.0006078816950321198,
+        "overlap_left": 0.0013145043049007654,
+        "overlap_right": 0.0038682182785123587,
+        "energy_col": 0.0015092008951364945,
+        "energy_row": 0.003944244617960915
+      },
+      "model.layers.23.mlp.down_proj.weight": {
+        "dw_fro2": 1672.21923828125,
+        "resid_fro2": 1672.4749755859375,
+        "undone": -7.64635168404304e-05,
+        "cosine": -0.00013674779620487243,
+        "overlap_left": 0.01653343439102173,
+        "overlap_right": 0.005325829144567251,
+        "energy_col": 0.004657741506202724,
+        "energy_row": 0.0015956050411641296
+      },
+      "model.layers.24.self_attn.q_proj.weight": {
+        "dw_fro2": 559.1165771484375,
+        "resid_fro2": 559.1992797851562,
+        "undone": -7.39555774691425e-05,
+        "cosine": 0.0010303659364581108,
+        "overlap_left": 0.038578204810619354,
+        "overlap_right": 0.004868917167186737,
+        "energy_col": 0.010962042697470876,
+        "energy_row": 0.003924737019524776
+      },
+      "model.layers.24.self_attn.k_proj.weight": {
+        "dw_fro2": 508.28765869140625,
+        "resid_fro2": 508.39306640625,
+        "undone": -0.00010368366100954596,
+        "cosine": 9.553521522320807e-05,
+        "overlap_left": 0.03198409825563431,
+        "overlap_right": 0.005382934585213661,
+        "energy_col": 0.008373021007386718,
+        "energy_row": 0.004087604026761018
+      },
+      "model.layers.24.self_attn.v_proj.weight": {
+        "dw_fro2": 460.9422912597656,
+        "resid_fro2": 461.12158203125,
+        "undone": -0.0001944639749709154,
+        "cosine": 0.000901915947906673,
+        "overlap_left": 0.007398902904242277,
+        "overlap_right": 0.005178526509553194,
+        "energy_col": 0.004702236112879388,
+        "energy_row": 0.0039626265015982026
+      },
+      "model.layers.24.self_attn.o_proj.weight": {
+        "dw_fro2": 511.6571044921875,
+        "resid_fro2": 511.8290100097656,
+        "undone": -0.00016797487944275602,
+        "cosine": 0.0011717438464984298,
+        "overlap_left": 0.010393237695097923,
+        "overlap_right": 0.0038793454878032207,
+        "energy_col": 0.005103790346582783,
+        "energy_row": 0.003933589588857913
+      },
+      "model.layers.24.mlp.gate_proj.weight": {
+        "dw_fro2": 1890.887451171875,
+        "resid_fro2": 1891.083984375,
+        "undone": -5.196715872735069e-05,
+        "cosine": 0.0003978847817052156,
+        "overlap_left": 0.001664178678765893,
+        "overlap_right": 0.004303868860006332,
+        "energy_col": 0.0014704591506538025,
+        "energy_row": 0.003936588079763592
+      },
+      "model.layers.24.mlp.up_proj.weight": {
+        "dw_fro2": 1737.639404296875,
+        "resid_fro2": 1737.8709716796875,
+        "undone": -6.663052983491013e-05,
+        "cosine": 0.0005756228347308934,
+        "overlap_left": 0.001555819995701313,
+        "overlap_right": 0.004352765157818794,
+        "energy_col": 0.00149388327296343,
+        "energy_row": 0.003923772874229122
+      },
+      "model.layers.24.mlp.down_proj.weight": {
+        "dw_fro2": 1715.910400390625,
+        "resid_fro2": 1716.159423828125,
+        "undone": -7.256043297676484e-05,
+        "cosine": 0.00030081873410381377,
+        "overlap_left": 0.014602677896618843,
+        "overlap_right": 0.004917261190712452,
+        "energy_col": 0.004686991013669032,
+        "energy_row": 0.00152896828841976
+      },
+      "model.layers.25.self_attn.q_proj.weight": {
+        "dw_fro2": 520.9981079101562,
+        "resid_fro2": 521.1124877929688,
+        "undone": -0.0001097639358258462,
+        "cosine": -0.001121191424317658,
+        "overlap_left": 0.028894618153572083,
+        "overlap_right": 0.0048818523064255714,
+        "energy_col": 0.009701617616169009,
+        "energy_row": 0.004066681117417189
+      },
+      "model.layers.25.self_attn.k_proj.weight": {
+        "dw_fro2": 480.6007080078125,
+        "resid_fro2": 480.7270812988281,
+        "undone": -0.00013146566638555512,
+        "cosine": -0.001405589864589274,
+        "overlap_left": 0.030299831181764603,
+        "overlap_right": 0.006661968305706978,
+        "energy_col": 0.00879280669803339,
+        "energy_row": 0.004137559336472884
+      },
+      "model.layers.25.self_attn.v_proj.weight": {
+        "dw_fro2": 470.8402404785156,
+        "resid_fro2": 471.032470703125,
+        "undone": -0.00020411446558954438,
+        "cosine": 0.0014774833107367158,
+        "overlap_left": 0.0099832434207201,
+        "overlap_right": 0.004906211979687214,
+        "energy_col": 0.005166186273020962,
+        "energy_row": 0.003992373376161884
+      },
+      "model.layers.25.self_attn.o_proj.weight": {
+        "dw_fro2": 502.4755859375,
+        "resid_fro2": 502.6463317871094,
+        "undone": -0.0001698901912818851,
+        "cosine": 0.0009860082063823938,
+        "overlap_left": 0.010350451804697514,
+        "overlap_right": 0.004834386985749006,
+        "energy_col": 0.005432328309784563,
+        "energy_row": 0.003995432845311786
+      },
+      "model.layers.25.mlp.gate_proj.weight": {
+        "dw_fro2": 1898.2125244140625,
+        "resid_fro2": 1898.412353515625,
+        "undone": -5.263473930194884e-05,
+        "cosine": 0.0004417439049575478,
+        "overlap_left": 0.0015820283442735672,
+        "overlap_right": 0.0044850315898656845,
+        "energy_col": 0.0014521684421337354,
+        "energy_row": 0.003934723134949698
+      },
+      "model.layers.25.mlp.up_proj.weight": {
+        "dw_fro2": 1760.1796875,
+        "resid_fro2": 1760.4298095703125,
+        "undone": -7.104762857856883e-05,
+        "cosine": 0.00031496441806666553,
+        "overlap_left": 0.0015882827574387193,
+        "overlap_right": 0.00393195915967226,
+        "energy_col": 0.0014733863908755653,
+        "energy_row": 0.0039359571731595894
+      },
+      "model.layers.25.mlp.down_proj.weight": {
+        "dw_fro2": 1747.9990234375,
+        "resid_fro2": 1748.23583984375,
+        "undone": -6.773699033324476e-05,
+        "cosine": 0.00028765384922735393,
+        "overlap_left": 0.018824588507413864,
+        "overlap_right": 0.002081925980746746,
+        "energy_col": 0.004693919410189162,
+        "energy_row": 0.0014868550619978563
+      },
+      "model.layers.26.self_attn.q_proj.weight": {
+        "dw_fro2": 524.5419921875,
+        "resid_fro2": 524.656005859375,
+        "undone": -0.0001086733557897901,
+        "cosine": -0.0005595445400103927,
+        "overlap_left": 0.01658700779080391,
+        "overlap_right": 0.003999609500169754,
+        "energy_col": 0.007746895368634467,
+        "energy_row": 0.003989355744920699
+      },
+      "model.layers.26.self_attn.k_proj.weight": {
+        "dw_fro2": 490.98712158203125,
+        "resid_fro2": 491.105712890625,
+        "undone": -0.00012076095605539905,
+        "cosine": -0.0011752612190321088,
+        "overlap_left": 0.037691619247198105,
+        "overlap_right": 0.006392384879291058,
+        "energy_col": 0.00842110779259138,
+        "energy_row": 0.004099097328050691
+      },
+      "model.layers.26.self_attn.v_proj.weight": {
+        "dw_fro2": 483.7794189453125,
+        "resid_fro2": 484.00006103515625,
+        "undone": -0.0002280139763408684,
+        "cosine": 0.0013582032406702638,
+        "overlap_left": 0.006687368266284466,
+        "overlap_right": 0.0042825667187571526,
+        "energy_col": 0.004614875636367146,
+        "energy_row": 0.0039629699653852355
+      },
+      "model.layers.26.self_attn.o_proj.weight": {
+        "dw_fro2": 531.834716796875,
+        "resid_fro2": 532.0220336914062,
+        "undone": -0.00017608892185183578,
+        "cosine": 0.0009389777551405132,
+        "overlap_left": 0.011874506250023842,
+        "overlap_right": 0.0048416187055408955,
+        "energy_col": 0.005029402560428664,
+        "energy_row": 0.0039612503557665164
+      },
+      "model.layers.26.mlp.gate_proj.weight": {
+        "dw_fro2": 1898.749755859375,
+        "resid_fro2": 1898.948974609375,
+        "undone": -5.24591310944178e-05,
+        "cosine": 0.00030863669235259295,
+        "overlap_left": 0.0018066952470690012,
+        "overlap_right": 0.003927173092961311,
+        "energy_col": 0.0014407452947232573,
+        "energy_row": 0.0039633403798745035
+      },
+      "model.layers.26.mlp.up_proj.weight": {
+        "dw_fro2": 1771.99755859375,
+        "resid_fro2": 1772.21630859375,
+        "undone": -6.172222085742973e-05,
+        "cosine": 0.0006375028751790524,
+        "overlap_left": 0.001581031596288085,
+        "overlap_right": 0.004210485145449638,
+        "energy_col": 0.001457256458454979,
+        "energy_row": 0.003952178200306361
+      },
+      "model.layers.26.mlp.down_proj.weight": {
+        "dw_fro2": 1765.8319091796875,
+        "resid_fro2": 1766.113037109375,
+        "undone": -7.959895274489703e-05,
+        "cosine": 0.00019769345817621797,
+        "overlap_left": 0.018488381057977676,
+        "overlap_right": 0.002422348130494356,
+        "energy_col": 0.004802307718364033,
+        "energy_row": 0.0014980316092227163
+      },
+      "model.layers.27.self_attn.q_proj.weight": {
+        "dw_fro2": 485.94635009765625,
+        "resid_fro2": 486.016357421875,
+        "undone": -7.202935365646645e-05,
+        "cosine": 0.00212318217381835,
+        "overlap_left": 0.05148649960756302,
+        "overlap_right": 0.004073473624885082,
+        "energy_col": 0.023657029253637236,
+        "energy_row": 0.004011930644601152
+      },
+      "model.layers.27.self_attn.k_proj.weight": {
+        "dw_fro2": 450.24566650390625,
+        "resid_fro2": 450.3192138671875,
+        "undone": -8.167136911940709e-05,
+        "cosine": 0.002248757053166628,
+        "overlap_left": 0.05187411606311798,
+        "overlap_right": 0.005860036704689264,
+        "energy_col": 0.01247346525266629,
+        "energy_row": 0.00408511807883134
+      },
+      "model.layers.27.self_attn.v_proj.weight": {
+        "dw_fro2": 461.691650390625,
+        "resid_fro2": 461.88787841796875,
+        "undone": -0.00021248725357625453,
+        "cosine": 0.001356102293357253,
+        "overlap_left": 0.007824643515050411,
+        "overlap_right": 0.0042487625032663345,
+        "energy_col": 0.00487628672553222,
+        "energy_row": 0.003958653719579697
+      },
+      "model.layers.27.self_attn.o_proj.weight": {
+        "dw_fro2": 518.1236572265625,
+        "resid_fro2": 518.2987060546875,
+        "undone": -0.00016891145873731972,
+        "cosine": 0.00037494522985070944,
+        "overlap_left": 0.010238670744001865,
+        "overlap_right": 0.0043140556663274765,
+        "energy_col": 0.005765350521466878,
+        "energy_row": 0.003923418943129282
+      },
+      "model.layers.27.mlp.gate_proj.weight": {
+        "dw_fro2": 1887.522705078125,
+        "resid_fro2": 1887.7298583984375,
+        "undone": -5.487288612759933e-05,
+        "cosine": 0.0005592408124357462,
+        "overlap_left": 0.001626408426091075,
+        "overlap_right": 0.005018114112317562,
+        "energy_col": 0.0014501126905615918,
+        "energy_row": 0.003909330015205736
+      },
+      "model.layers.27.mlp.up_proj.weight": {
+        "dw_fro2": 1758.656494140625,
+        "resid_fro2": 1758.8896484375,
+        "undone": -6.628542030306939e-05,
+        "cosine": 0.0006596109597012401,
+        "overlap_left": 0.0017767163226380944,
+        "overlap_right": 0.005307094193994999,
+        "energy_col": 0.001468285226411083,
+        "energy_row": 0.003976373123696026
+      },
+      "model.layers.27.mlp.down_proj.weight": {
+        "dw_fro2": 1773.236328125,
+        "resid_fro2": 1773.53564453125,
+        "undone": -8.439477910093807e-05,
+        "cosine": 0.00025266860029660165,
+        "overlap_left": 0.026338625699281693,
+        "overlap_right": 0.0020605046302080154,
+        "energy_col": 0.004991071571169417,
+        "energy_row": 0.0014714828157647564
+      },
+      "model.layers.28.self_attn.q_proj.weight": {
+        "dw_fro2": 488.4419250488281,
+        "resid_fro2": 488.548095703125,
+        "undone": -0.00010867708115069874,
+        "cosine": 8.448579319519922e-05,
+        "overlap_left": 0.02222626283764839,
+        "overlap_right": 0.004501019604504108,
+        "energy_col": 0.008794861800163884,
+        "energy_row": 0.003972414507038778
+      },
+      "model.layers.28.self_attn.k_proj.weight": {
+        "dw_fro2": 445.5754699707031,
+        "resid_fro2": 445.68353271484375,
+        "undone": -0.00012125464737766656,
+        "cosine": 0.001258632866665721,
+        "overlap_left": 0.04792802035808563,
+        "overlap_right": 0.005959572270512581,
+        "energy_col": 0.010131474666447315,
+        "energy_row": 0.004156708433109368
+      },
+      "model.layers.28.self_attn.v_proj.weight": {
+        "dw_fro2": 471.41119384765625,
+        "resid_fro2": 471.619873046875,
+        "undone": -0.00022131009306769478,
+        "cosine": 0.0017172094667330384,
+        "overlap_left": 0.0060327136889100075,
+        "overlap_right": 0.005128779448568821,
+        "energy_col": 0.004997651132062622,
+        "energy_row": 0.004024560260978007
+      },
+      "model.layers.28.self_attn.o_proj.weight": {
+        "dw_fro2": 532.94189453125,
+        "resid_fro2": 533.1424560546875,
+        "undone": -0.00018814683154255718,
+        "cosine": 0.0008183558820746839,
+        "overlap_left": 0.013581045903265476,
+        "overlap_right": 0.0037486660294234753,
+        "energy_col": 0.006443302944608852,
+        "energy_row": 0.003924162421607656
+      },
+      "model.layers.28.mlp.gate_proj.weight": {
+        "dw_fro2": 1878.8135986328125,
+        "resid_fro2": 1879.058349609375,
+        "undone": -6.51323277625071e-05,
+        "cosine": 0.0006301229586824775,
+        "overlap_left": 0.002018066355958581,
+        "overlap_right": 0.0053131841123104095,
+        "energy_col": 0.0014766360762429747,
+        "energy_row": 0.003926244884996603
+      },
+      "model.layers.28.mlp.up_proj.weight": {
+        "dw_fro2": 1748.3291015625,
+        "resid_fro2": 1748.6087646484375,
+        "undone": -7.99769056183397e-05,
+        "cosine": 0.0008437898359261453,
+        "overlap_left": 0.0020157252438366413,
+        "overlap_right": 0.0066071199253201485,
+        "energy_col": 0.001458924636478035,
+        "energy_row": 0.004022256715605693
+      },
+      "model.layers.28.mlp.down_proj.weight": {
+        "dw_fro2": 1759.3165283203125,
+        "resid_fro2": 1759.59130859375,
+        "undone": -7.808985496859933e-05,
+        "cosine": 0.0013158185174688697,
+        "overlap_left": 0.02695733867585659,
+        "overlap_right": 0.0071880025789141655,
+        "energy_col": 0.0051258767585040605,
+        "energy_row": 0.0016109691622536023
+      },
+      "model.layers.29.self_attn.q_proj.weight": {
+        "dw_fro2": 545.9593505859375,
+        "resid_fro2": 546.0955810546875,
+        "undone": -0.00012475468314576688,
+        "cosine": 8.444241393590346e-05,
+        "overlap_left": 0.0176556296646595,
+        "overlap_right": 0.0055081602185964584,
+        "energy_col": 0.0081942487927331,
+        "energy_row": 0.004024297381760175
+      },
+      "model.layers.29.self_attn.k_proj.weight": {
+        "dw_fro2": 509.6544189453125,
+        "resid_fro2": 509.751708984375,
+        "undone": -9.544251247972646e-05,
+        "cosine": 0.0013914010487496853,
+        "overlap_left": 0.03170875832438469,
+        "overlap_right": 0.008665437810122967,
+        "energy_col": 0.009003732091100334,
+        "energy_row": 0.00425005863273214
+      },
+      "model.layers.29.self_attn.v_proj.weight": {
+        "dw_fro2": 450.70245361328125,
+        "resid_fro2": 450.93109130859375,
+        "undone": -0.0002536137803563765,
+        "cosine": 0.0016062665963545442,
+        "overlap_left": 0.014663949608802795,
+        "overlap_right": 0.005749478470534086,
+        "energy_col": 0.005398840043800984,
+        "energy_row": 0.0040283117659519665
+      },
+      "model.layers.29.self_attn.o_proj.weight": {
+        "dw_fro2": 504.5531921386719,
+        "resid_fro2": 504.72332763671875,
+        "undone": -0.00016858594958768514,
+        "cosine": 0.0018662697402760386,
+        "overlap_left": 0.024794386699795723,
+        "overlap_right": 0.005242533050477505,
+        "energy_col": 0.006767930335956157,
+        "energy_row": 0.004002340514228372
+      },
+      "model.layers.29.mlp.gate_proj.weight": {
+        "dw_fro2": 1832.8447265625,
+        "resid_fro2": 1833.08984375,
+        "undone": -6.686572769987187e-05,
+        "cosine": 0.0009955440182238817,
+        "overlap_left": 0.0025977962650358677,
+        "overlap_right": 0.009891635738313198,
+        "energy_col": 0.0014718975313067278,
+        "energy_row": 0.004101034058271301
+      },
+      "model.layers.29.mlp.up_proj.weight": {
+        "dw_fro2": 1682.353759765625,
+        "resid_fro2": 1682.6773681640625,
+        "undone": -9.617264982719753e-05,
+        "cosine": 0.0010564049007371068,
+        "overlap_left": 0.0022850544191896915,
+        "overlap_right": 0.011884549632668495,
+        "energy_col": 0.001507487964054442,
+        "energy_row": 0.004250975554465071
+      },
+      "model.layers.29.mlp.down_proj.weight": {
+        "dw_fro2": 1699.04443359375,
+        "resid_fro2": 1699.3245849609375,
+        "undone": -8.244040421456766e-05,
+        "cosine": 0.0020835059694945812,
+        "overlap_left": 0.04147778078913689,
+        "overlap_right": 0.009615657851099968,
+        "energy_col": 0.00559942499848404,
+        "energy_row": 0.001823130073077899
+      },
+      "model.layers.30.self_attn.q_proj.weight": {
+        "dw_fro2": 481.5078125,
+        "resid_fro2": 481.60247802734375,
+        "undone": -9.829630224000852e-05,
+        "cosine": 0.00271806912496686,
+        "overlap_left": 0.02584896795451641,
+        "overlap_right": 0.006322227418422699,
+        "energy_col": 0.009084760120516809,
+        "energy_row": 0.004144578554647571
+      },
+      "model.layers.30.self_attn.k_proj.weight": {
+        "dw_fro2": 462.10540771484375,
+        "resid_fro2": 462.20263671875,
+        "undone": -0.00010519665910524445,
+        "cosine": 0.0014690732350572944,
+        "overlap_left": 0.029737506061792374,
+        "overlap_right": 0.005223511718213558,
+        "energy_col": 0.009556117576823026,
+        "energy_row": 0.004065030478422323
+      },
+      "model.layers.30.self_attn.v_proj.weight": {
+        "dw_fro2": 456.1668701171875,
+        "resid_fro2": 456.42755126953125,
+        "undone": -0.0002856892267260047,
+        "cosine": 0.002143402583897114,
+        "overlap_left": 0.01719442754983902,
+        "overlap_right": 0.0064089298248291016,
+        "energy_col": 0.00539780502500857,
+        "energy_row": 0.004044112149942238
+      },
+      "model.layers.30.self_attn.o_proj.weight": {
+        "dw_fro2": 520.8487548828125,
+        "resid_fro2": 521.0259399414062,
+        "undone": -0.000170078156624065,
+        "cosine": 0.0025734391529113054,
+        "overlap_left": 0.029834717512130737,
+        "overlap_right": 0.005408948287367821,
+        "energy_col": 0.007176120679952133,
+        "energy_row": 0.0040192785746812655
+      },
+      "model.layers.30.mlp.gate_proj.weight": {
+        "dw_fro2": 1758.04248046875,
+        "resid_fro2": 1758.3917236328125,
+        "undone": -9.932234999365797e-05,
+        "cosine": 0.0010829224484041333,
+        "overlap_left": 0.004075228236615658,
+        "overlap_right": 0.01324748620390892,
+        "energy_col": 0.0015817396703098011,
+        "energy_row": 0.0044038934962432694
+      },
+      "model.layers.30.mlp.up_proj.weight": {
+        "dw_fro2": 1586.55322265625,
+        "resid_fro2": 1586.9228515625,
+        "undone": -0.00011648124210661415,
+        "cosine": 0.00250588939525187,
+        "overlap_left": 0.0036755038890987635,
+        "overlap_right": 0.017284095287322998,
+        "energy_col": 0.0016735629342910588,
+        "energy_row": 0.005140869675827827
+      },
+      "model.layers.30.mlp.down_proj.weight": {
+        "dw_fro2": 1603.346923828125,
+        "resid_fro2": 1603.54248046875,
+        "undone": -6.098202303594924e-05,
+        "cosine": 0.004393910989165306,
+        "overlap_left": 0.03586849570274353,
+        "overlap_right": 0.009061992168426514,
+        "energy_col": 0.006254257951201931,
+        "energy_row": 0.0019685178867592493
+      },
+      "model.layers.31.self_attn.q_proj.weight": {
+        "dw_fro2": 432.1867980957031,
+        "resid_fro2": 432.5977783203125,
+        "undone": -0.0004753529831229564,
+        "cosine": -0.0038597045931965113,
+        "overlap_left": 0.0653391033411026,
+        "overlap_right": 0.01128881424665451,
+        "energy_col": 0.024192940924510326,
+        "energy_row": 0.005168803480211726
+      },
+      "model.layers.31.self_attn.k_proj.weight": {
+        "dw_fro2": 390.46234130859375,
+        "resid_fro2": 390.7146911621094,
+        "undone": -0.00032309017737164325,
+        "cosine": 0.004507394507527351,
+        "overlap_left": 0.0738043561577797,
+        "overlap_right": 0.01115360390394926,
+        "energy_col": 0.017214300710764716,
+        "energy_row": 0.00459873439975396
+      },
+      "model.layers.31.self_attn.v_proj.weight": {
+        "dw_fro2": 419.12945556640625,
+        "resid_fro2": 419.50640869140625,
+        "undone": -0.0004495847319412327,
+        "cosine": 0.002030447358265519,
+        "overlap_left": 0.0278179831802845,
+        "overlap_right": 0.007576344534754753,
+        "energy_col": 0.007704001287968269,
+        "energy_row": 0.00443779249190369
+      },
+      "model.layers.31.self_attn.o_proj.weight": {
+        "dw_fro2": 461.6885986328125,
+        "resid_fro2": 461.842529296875,
+        "undone": -0.00016669009829217707,
+        "cosine": 0.0032746978104114532,
+        "overlap_left": 0.02800377830862999,
+        "overlap_right": 0.004782749805599451,
+        "energy_col": 0.009604855025695682,
+        "energy_row": 0.004112017492913428
+      },
+      "model.layers.31.mlp.gate_proj.weight": {
+        "dw_fro2": 1675.652099609375,
+        "resid_fro2": 1675.958251953125,
+        "undone": -9.134902200202966e-05,
+        "cosine": 0.0009663313976489007,
+        "overlap_left": 0.007959067821502686,
+        "overlap_right": 0.014176832512021065,
+        "energy_col": 0.0020092004274786766,
+        "energy_row": 0.005560839998085517
+      },
+      "model.layers.31.mlp.up_proj.weight": {
+        "dw_fro2": 1493.867919921875,
+        "resid_fro2": 1494.1334228515625,
+        "undone": -8.886031031751784e-05,
+        "cosine": 0.0028018606826663017,
+        "overlap_left": 0.01118786633014679,
+        "overlap_right": 0.017568521201610565,
+        "energy_col": 0.0027912346552875747,
+        "energy_row": 0.0077303861056013
+      },
+      "model.layers.31.mlp.down_proj.weight": {
+        "dw_fro2": 1416.511474609375,
+        "resid_fro2": 1416.69970703125,
+        "undone": -6.644004385814029e-05,
+        "cosine": 0.0016392499674111605,
+        "overlap_left": 0.0438341461122036,
+        "overlap_right": 0.008771024644374847,
+        "energy_col": 0.011464199454466893,
+        "energy_row": 0.0024116654352911077
+      }
+    }
+  }
+}
